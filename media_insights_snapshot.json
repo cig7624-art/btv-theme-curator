@@ -286,7 +286,15 @@
       "image_kind": "article_image",
       "image_recorded_at": "2026-12-04T11:57:07+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-04T11:57:07+00:00"
+      "last_checked_at": "2026-12-04T11:57:07+00:00",
+      "localization": {
+        "title": "ESPN과 Disney, 슈퍼볼 LXI 미디어 데이 개최",
+        "summary": "ESPN과 Disney가 뉴욕에서 슈퍼볼 LXI의 ESPN 첫 중계 준비 과정을 소개하는 미디어 데이를 열었다. Disney와 ESPN 경영진, NFL 커미셔너가 참석해 회사 간 협업과 중계 방향을 설명했다.",
+        "source_hash": "cab07829d366371f861f7ca58e9554c113c62dc318ea1330d174ce37ad0d9434",
+        "generated_at": "2026-12-04T11:57:59+00:00",
+        "model": "gpt-5.6-luna",
+        "language": "ko"
+      }
     },
     {
       "id": "mi-dbaf6ed4dc4ce3b955",
