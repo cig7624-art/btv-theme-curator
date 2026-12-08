@@ -1,18 +1,30 @@
 {
-  "status": "failed",
+  "status": "passed",
   "expected_version": "1.6.4",
-  "expected_revision": "67398ac75ea486b6397ba3809e77145cb493a3f67732105a4007044b53b0f675",
+  "expected_revision": "7c10a7ca8bb0d05931f2fd8b7c8063bef283c75da5eaefa1355bba03d46c2b60",
   "expected_count": 4,
   "collection_state": "partial",
-  "started_at": "2026-12-07T16:48:23.789040+00:00",
+  "started_at": "2026-12-08T05:36:27.059370+00:00",
   "tests": {
-    "desktop_version": true
+    "desktop_version": true,
+    "mobile_version": true
   },
-  "errors": [
-    "news_refresh_timeout"
-  ],
-  "screens": {},
-  "observed_version": "1.6.4",
+  "errors": [],
+  "screens": {
+    "desktop": {
+      "count": 4,
+      "revision_matches": true,
+      "no_overflow": true,
+      "no_exception": true
+    },
+    "mobile": {
+      "count": 4,
+      "revision_matches": true,
+      "no_overflow": true,
+      "no_exception": true
+    }
+  },
   "frame_state": "matched_release",
-  "finished_at": "2026-12-07T16:52:23.984414+00:00"
+  "observed_version": "1.6.4",
+  "finished_at": "2026-12-08T05:38:36.683714+00:00"
 }
