@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-10T11:56:44+00:00",
+  "collected_at": "2026-12-11T12:41:56+00:00",
   "sources": [
     {
       "id": "netflix_ir",
@@ -8,8 +8,8 @@
       "company": "Netflix",
       "url": "https://ir.netflix.net/rss/pressrelease.aspx",
       "status": "ok",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
-      "last_success_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
+      "last_success_at": "2026-12-11T12:41:56+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 4
@@ -20,8 +20,8 @@
       "company": "Disney",
       "url": "https://thewaltdisneycompany.com/investor-relations/",
       "status": "partial",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
-      "last_success_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
+      "last_success_at": "2026-12-11T12:41:56+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 3,
       "retained_item_count": 5
@@ -32,8 +32,8 @@
       "company": "Amazon",
       "url": "https://ir.aboutamazon.com/rss/pressrelease.aspx",
       "status": "ok",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
-      "last_success_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
+      "last_success_at": "2026-12-11T12:41:56+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 5
@@ -44,7 +44,7 @@
       "company": "Comcast",
       "url": "https://www.cmcsa.com/financial-information/quarterly-results",
       "status": "unavailable",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "last_success_at": "2026-12-05T05:04:02+00:00",
       "error_code": "http_403",
       "item_count": 0,
@@ -56,11 +56,11 @@
       "company": "Disney",
       "url": "https://thewaltdisneycompany.com/feed/",
       "status": "ok",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
-      "last_success_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
+      "last_success_at": "2026-12-11T12:41:56+00:00",
       "error_code": "",
       "item_count": 4,
-      "retained_item_count": 11
+      "retained_item_count": 12
     },
     {
       "id": "amazon_news",
@@ -68,8 +68,8 @@
       "company": "Amazon",
       "url": "https://www.aboutamazon.com/news/entertainment",
       "status": "ok",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
-      "last_success_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
+      "last_success_at": "2026-12-11T12:41:56+00:00",
       "error_code": "",
       "item_count": 2,
       "retained_item_count": 3
@@ -80,7 +80,7 @@
       "company": "SKT",
       "url": "https://news.sktelecom.com/feed",
       "status": "unavailable",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "last_success_at": "",
       "error_code": "no_business_documents",
       "item_count": 0,
@@ -92,8 +92,8 @@
       "company": "SK브로드밴드",
       "url": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
       "status": "ok",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
-      "last_success_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
+      "last_success_at": "2026-12-11T12:41:56+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 5
@@ -104,7 +104,7 @@
       "company": "KT",
       "url": "https://corp.kt.com/html/promote/news/report_list.html",
       "status": "unavailable",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "last_success_at": "",
       "error_code": "no_business_documents",
       "item_count": 0,
@@ -116,8 +116,8 @@
       "company": "LG유플러스",
       "url": "https://news.lguplus.com/category/%ED%94%84%EB%A0%88%EC%8A%A4%EC%84%BC%ED%84%B0/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C",
       "status": "partial",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
-      "last_success_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
+      "last_success_at": "2026-12-11T12:41:56+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 2,
       "retained_item_count": 4
@@ -128,7 +128,7 @@
       "company": "쿠팡플레이",
       "url": "https://news.coupang.com/feed/",
       "status": "unavailable",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "last_success_at": "",
       "error_code": "http_403",
       "item_count": 0,
@@ -140,8 +140,8 @@
       "company": "CJ ENM",
       "url": "https://www.cjenm.com/ko/news/",
       "status": "partial",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
-      "last_success_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
+      "last_success_at": "2026-12-11T12:41:56+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 4,
       "retained_item_count": 13
@@ -220,9 +220,103 @@
       "image_source_url": "https://news.lguplus.com/23528",
       "image_attribution": "LG유플러스 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "source_updated_at": "2026-12-10",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
+    },
+    {
+      "id": "mi-20128f77586ddca91b",
+      "source_id": "disney_news",
+      "company": "Disney",
+      "topic": "partnership_distribution",
+      "title": "The Walt Disney Company Names Jennifer Prince Its First Head of Commercial Partnerships",
+      "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/",
+      "published_at": "2026-12-10",
+      "collected_at": "2026-12-11T12:41:56+00:00",
+      "country": "",
+      "period": "",
+      "source_name": "The Walt Disney Company News",
+      "source_type": "official_announcement",
+      "excerpt": "Newly Created Enterprise-Wide Role to Expand Disney’s Global Brand Partnerships Business; Prince to Report to Chief Marketing and Brand Officer Asad Ayaz\nBURBANK, Calif., December 10, 2026 – The Walt Disney Company (NYSE: DIS) today announced the appointment of Jennifer Prince, currently Chief Commercial Officer of the Los Angeles Rams, as its first Head of Commercial Partnerships, a newly created role designed to ex",
+      "body_text": "Newly Created Enterprise-Wide Role to Expand Disney’s Global Brand Partnerships Business; Prince to Report to Chief Marketing and Brand Officer Asad Ayaz\nBURBANK, Calif., December 10, 2026 – The Walt Disney Company (NYSE: DIS) today announced the appointment of Jennifer Prince, currently Chief Commercial Officer of the Los Angeles Rams, as its first Head of Commercial Partnerships, a newly created role designed to expand opportunities for leading brands around the world to partner with Disney across its entire portfolio of businesses. Prince will report to Asad Ayaz, Chief Marketing and Brand Officer of The Walt Disney Company.\nWith an unmatched portfolio of brands, franchises and experiences spanning film, streaming and television, sports, theme parks, cruise lines, gaming and more, Disney is uniquely positioned to forge commercial partnerships of extraordinary scale and creative scope. Prince will bring together capabilities from across the company under a unified strategy, overseeing and building on the success of Disney’s existing partnerships, credit card and loyalty teams.\n“By bringing the full strength of Disney to our partnerships, we will create something even more meaningful for our fans, deliver greater value to the brands we work with, and fuel long-term growth for the company,” said Ayaz. “Jen is one of the most dynamic and accomplished commercial leaders in our industry, with a remarkable ability to bring influential brands together and forge partnerships that are as creatively ambitious as they are commercially successful. Her ability to build businesses and relationships that have lasting impact makes her an exceptional addition to our leadership team.”\nAt the Los Angeles Rams, Prince leads the organization’s commercial partnerships business, overseeing sales, strategy, activation, business marketing, and media distribution and monetization across all platforms. Since joining the Rams in 2021, she has played an integral role in expanding the franchise’s commercial business and helping position the Rams as one of the NFL’s top revenue-generating franchises.\n“The best partnerships grow out of genuine relationships, shared ambition and a willingness to imagine what’s possible together,” said Prince. “It is humbling to join one of the most iconic and storied companies in the world and represent a portfolio that means so much to so many people. Disney has developed extraordinary relationships with some of the world’s most influential brands, and I look forward to working alongside the talented people across the organization to build on that legacy and write our next chapter.”\nPrior to joining the Rams, Prince served as Global Vice President and Head of Content Partnerships and Managing Director of Global Media & Entertainment Partnerships at Twitter. She previously held senior leadership roles at Google and YouTube, overseeing entertainment industry partnerships, and served as Senior Vice President of Advertising at Demand Media, where she built the company’s advertising business and contributed to its initial public offering.\nPrince holds a bachelor’s degree in communication from the University of California, Santa Barbara. She will conclude her tenure with the Rams at the end of the regular season and join Disney in January.\nAbout The Walt Disney Company The Walt Disney Company, together with its subsidiaries and affiliates, is a leading diversified international entertainment and media enterprise that includes three business segments: Entertainment, Sports, and Experiences.\nKatherine Nelson The Walt Disney Company Katherine.Nelson@disney.com\nThe post The Walt Disney Company Names Jennifer Prince Its First Head of Commercial Partnerships appeared first on The Walt Disney Company .",
+      "image_url": "https://thewaltdisneycompany.com/app/themes/twdcus/assets/dist/images/download.svg",
+      "evidence": [
+        {
+          "id": "mi-20128f77586ddca91b-p001",
+          "text": "Newly Created Enterprise-Wide Role to Expand Disney’s Global Brand Partnerships Business; Prince to Report to Chief Marketing and Brand Officer Asad Ayaz",
+          "locator": "p001",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p002",
+          "text": "BURBANK, Calif., December 10, 2026 – The Walt Disney Company (NYSE: DIS) today announced the appointment of Jennifer Prince, currently Chief Commercial Officer of the Los Angeles Rams, as its first Head of Commercial Partnerships, a newly created role designed to expand opportunities for leading brands around the world to partner with Disney across its entire portfolio of businesses. Prince will report to Asad Ayaz, Chief Marketing and Brand Officer of The Walt Disney Company.",
+          "locator": "p002",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p003",
+          "text": "With an unmatched portfolio of brands, franchises and experiences spanning film, streaming and television, sports, theme parks, cruise lines, gaming and more, Disney is uniquely positioned to forge commercial partnerships of extraordinary scale and creative scope. Prince will bring together capabilities from across the company under a unified strategy, overseeing and building on the success of Disney’s existing partnerships, credit card and loyalty teams.",
+          "locator": "p003",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p004",
+          "text": "“By bringing the full strength of Disney to our partnerships, we will create something even more meaningful for our fans, deliver greater value to the brands we work with, and fuel long-term growth for the company,” said Ayaz. “Jen is one of the most dynamic and accomplished commercial leaders in our industry, with a remarkable ability to bring influential brands together and forge partnerships that are as creatively ambitious as they are commercially successful. Her ability to build businesses and relationships that have lasting impact makes her an exceptional addition to our leadership team.”",
+          "locator": "p004",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p005",
+          "text": "At the Los Angeles Rams, Prince leads the organization’s commercial partnerships business, overseeing sales, strategy, activation, business marketing, and media distribution and monetization across all platforms. Since joining the Rams in 2021, she has played an integral role in expanding the franchise’s commercial business and helping position the Rams as one of the NFL’s top revenue-generating franchises.",
+          "locator": "p005",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p006",
+          "text": "“The best partnerships grow out of genuine relationships, shared ambition and a willingness to imagine what’s possible together,” said Prince. “It is humbling to join one of the most iconic and storied companies in the world and represent a portfolio that means so much to so many people. Disney has developed extraordinary relationships with some of the world’s most influential brands, and I look forward to working alongside the talented people across the organization to build on that legacy and write our next chapter.”",
+          "locator": "p006",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p007",
+          "text": "Prior to joining the Rams, Prince served as Global Vice President and Head of Content Partnerships and Managing Director of Global Media & Entertainment Partnerships at Twitter. She previously held senior leadership roles at Google and YouTube, overseeing entertainment industry partnerships, and served as Senior Vice President of Advertising at Demand Media, where she built the company’s advertising business and contributed to its initial public offering.",
+          "locator": "p007",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p008",
+          "text": "Prince holds a bachelor’s degree in communication from the University of California, Santa Barbara. She will conclude her tenure with the Rams at the end of the regular season and join Disney in January.",
+          "locator": "p008",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p009",
+          "text": "About The Walt Disney Company The Walt Disney Company, together with its subsidiaries and affiliates, is a leading diversified international entertainment and media enterprise that includes three business segments: Entertainment, Sports, and Experiences.",
+          "locator": "p009",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p011",
+          "text": "Katherine Nelson The Walt Disney Company Katherine.Nelson@disney.com",
+          "locator": "p011",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        },
+        {
+          "id": "mi-20128f77586ddca91b-p012",
+          "text": "The post The Walt Disney Company Names Jennifer Prince Its First Head of Commercial Partnerships appeared first on The Walt Disney Company .",
+          "locator": "p012",
+          "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/"
+        }
+      ],
+      "content_hash": "cd2021e420040ecae4f4f6169b65fe3f3801d3a22cde7b2b85c0330edc4a8c69",
+      "fetched_from": "https://thewaltdisneycompany.com/feed/",
+      "image_alt": "",
+      "image_source_url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/",
+      "image_attribution": "디즈니 공식 자료",
+      "image_kind": "article_image",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
+      "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-8141fdbdf2b32e3c04",
@@ -296,9 +390,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "source_updated_at": "2026-12-04",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-495a3557c5d04177e0",
@@ -360,9 +454,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/super-bowl-lxi-media-day/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "ESPN과 Disney, 슈퍼볼 LXI 미디어 데이 개최",
         "summary": "ESPN과 Disney가 뉴욕에서 슈퍼볼 LXI의 ESPN 첫 중계 준비 과정을 소개하는 미디어 데이를 열었다. Disney와 ESPN 경영진, NFL 커미셔너가 참석해 회사 간 협업과 중계 방향을 설명했다.",
@@ -468,9 +562,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/cj-enm日-tbs-공동-제작-무한루프-중남미-대표-미디어-기업-텔레비사유니비전과-첫-해외-리메이크-계약/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "source_updated_at": "2026-12-01",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-e136786ca78b28697b",
@@ -556,9 +650,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/움직이는-배우의-의상도-드라마-속-배경도-ai로-구현-cj-enm-ai-기반-광고-기술-고도화-vppl부터-ip-활용한-맞춤형-ai-광고까지/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "source_updated_at": "2026-11-25",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-7fac7da6079f9284d4",
@@ -644,9 +738,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/espn-super-bowl-imax/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "ESPN·Disney·NFL·IMAX, 사상 최초로 슈퍼볼을 IMAX 극장에서 상영",
         "summary": "ESPN, The Walt Disney Company, NFL, IMAX가 슈퍼볼을 처음으로 IMAX 극장에서 선보이는 파트너십을 체결했다. 일일 이벤트에서는 ESPN의 Super Bowl LXI 중계와 하프타임 쇼, 경기 전후 프로그램이 상영된다.",
@@ -752,9 +846,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/cj-enm-소설-창작-브랜드-오펜-노블open-novel-론칭-원천-ip-발굴확장-나선다/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "source_updated_at": "2026-11-20",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-05d2e0c5a77d6c7120",
@@ -922,9 +1016,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/zach-king-original-content-partnership/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "Zach King, The Walt Disney Company와 오리지널 콘텐츠 파트너십 체결",
         "summary": "Zach King은 Disney가 독점 배포하는 10편의 오리지널 Illusion Shorts를 제작한다. 협업에는 Disney+용 콘텐츠, 소셜 플랫폼의 비하인드 영상, Cardboard Wars의 Disney+ 공개가 포함된다.",
@@ -1965,7 +2059,7 @@
         }
       ],
       "content_hash": "f38fda16db5561ae1fec80ef2e28415b18bd6a654b26e6868dadfe57def36c13",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "Amazon, 역대 최고 영업이익률과 AWS 성장 발표",
         "summary": "Amazon은 영업이익 $28.1 billion과 영업이익률 13.9%를 기록했으며, 이는 역대 최고 영업이익률이라고 밝혔다. 또한 Amazon Ads Agent와 미국 내 광고주를 위한 Full-Funnel Campaigns를 출시했다.",
@@ -3197,9 +3291,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/10/19/skb-fall-new-programs-2026/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-525e4bb84089078f44",
@@ -4207,9 +4301,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/09/10/btv-plus-max-2026-kbo-postseason-ticket-event/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-255f40182398aa5f25",
@@ -4278,9 +4372,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/08/20/b-tv-womens-film-festival/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-80a30a5f266d73b1a5",
@@ -5033,7 +5127,7 @@
         }
       ],
       "content_hash": "c2b345f02d73b7330cc03ae0d0a4a354a1091ce21eb936974e40a8821caffcf3",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "아마존 2분기 실적: 프라임 비디오 신작·NBA 시청 성과",
         "summary": "아마존은 회사 전체의 분기 실적과 함께 프라임 비디오의 미디어 성과를 발표했다. 신작 Off Campus의 초기 시청 반응과 NBA 중계 시청 성과를 소개했다.",
@@ -5211,9 +5305,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/07/01/btv-plus-max-all-in-one-ott-subscription/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "source_updated_at": "2026-07-01",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-e0f0c296689441b0ae",
@@ -5317,9 +5411,9 @@
       "image_source_url": "https://news.lguplus.com/22099",
       "image_attribution": "LG유플러스 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "source_updated_at": "2026-06-19",
-      "last_checked_at": "2026-12-10T11:56:44+00:00"
+      "last_checked_at": "2026-12-11T12:41:56+00:00"
     },
     {
       "id": "mi-660f6ebda3c280ab1b",
@@ -5866,7 +5960,7 @@
         }
       ],
       "content_hash": "10f11121079894d5e410635c297e2bd2fe9c2be36687347a7420dfee8c012654",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "아마존 1분기 실적: 넷플릭스 광고 타기팅·NBA 중계",
         "summary": "아마존은 회사 전체의 분기 실적을 발표하며 넷플릭스 광고 구매에 Amazon Audiences를 추가했다고 설명했다. 프라임 비디오의 NBA 플레이인 토너먼트 중계 시청 성과도 함께 소개했다.",
@@ -6279,7 +6373,7 @@
         }
       ],
       "content_hash": "4825da0b4b4b5cddabe6f859cf349400c3e17c6e26260ba335c2060c0cfb356f",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "published_at_source": "official_feed",
       "localization": {
         "title": "Amazon 2025년 주주 서한",
@@ -6382,7 +6476,7 @@
       ],
       "content_hash": "05ac069470d7041d12fa2cd31a7bf06eb3632ffdfb0be9b462915040cb192920",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "versions": [
         {
           "content_hash": "504d2b339cc29a608621f06a549fb39d53e851375fe0edcbe39bce7a1d79c630",
@@ -6469,7 +6563,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-Declines-to-Raise-Offer-for-Warner-Bros-/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "Netflix, Warner Bros. 인수 제안 증액 거부",
         "summary": "Netflix가 Warner Bros.에 대한 제안 금액을 인상하지 않기로 결정했다. Warner Bros. Discovery 이사회가 Paramount Skydance의 최신 제안을 기존 Netflix 합병 계약상 ‘Superior Proposal’로 판단했다는 통지를 받은 데 따른 발표다.",
@@ -6709,7 +6803,7 @@
       ],
       "content_hash": "4a2b8c2217143371b92bc9097abe1eb31059fed756ba2f1ae36438389bc84fc3",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "versions": [
         {
           "content_hash": "8e3908e1efc308b6d1611c3112c14fe94bf0baaad0daad49fac8440701a5157d",
@@ -6934,7 +7028,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/WBD-Files-Definitive-Proxy-Statement-and-Schedules-Special-Meeting-for-March-20-2026-to-Approve-the-WBD-Netflix-Transaction/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "WBD, Netflix 거래 최종 위임장 제출 및 2026년 3월 20일 특별 주주총회 예정",
         "summary": "Warner Bros. Discovery가 Netflix와의 거래 승인을 위한 최종 위임장 설명서를 제출하고 2026년 3월 20일 특별 주주총회를 예정했다. Netflix와 WBD는 미국 DOJ, 주 법무장관, 유럽연합 집행위원회, 영국 CMA 등 경쟁 당국과 규제 절차를 진행 중이라고 밝혔다.",
@@ -7533,7 +7627,7 @@
       ],
       "content_hash": "317445884687100e21d6e4df531c49a79ce80af82bbd250ddf35e1c36f7091f9",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "versions": [
         {
           "content_hash": "5f3f1574ff6ed065c706ddfa634a9ac58e20dfd11ddd04306765dc007e72d50e",
@@ -7704,7 +7798,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-and-Warner-Bros--Discovery-Amend-Agreement-to-All-Cash-Transaction/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "Netflix와 Warner Bros. Discovery, 거래를 전액 현금 방식으로 변경",
         "summary": "Netflix와 Warner Bros. Discovery가 Netflix의 Warner Bros. 인수에 관한 최종 계약을 전액 현금 거래로 수정했다. 변경된 계약은 거래 구조를 단순화하고 WBD 주주에게 가치의 확실성을 높이며 주주 투표 절차를 앞당긴다.",
@@ -7827,8 +7921,8 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-Supports-Warner-Bros--Discovery-Boards-Commitment-to-Merger-Agreement/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "Netflix, Warner Bros. Discovery 이사회의 합병 계약 지지 표명",
         "summary": "Netflix가 Warner Bros. Discovery 이사회의 Netflix 계약 승인 권고를 지지한다고 밝혔다. 양사는 거래와 관련해 SEC 제출 서류와 WBD 주주 대상 위임장·투자설명서 절차를 진행할 예정이다.",
@@ -9504,12 +9598,12 @@
       ],
       "content_hash": "baa38c6950155ed542f0ab2a1c12a07707f1c370fa5bb38ae89fba1ea8c1d38c",
       "source_updated_at": "2026-10-14",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "image_alt": "",
       "image_source_url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video",
       "image_attribution": "아마존 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "Prime Video에서 2026-27 NBA 시즌 시청 방법",
         "summary": "Prime Video는 정규 시즌 67경기를 중계하며 Emirates NBA Cup Championship도 포함한다. AI 기반 Prime 360 하이라이트, Yahoo! Sports와 연동한 맞춤형 판타지 농구 기능이 도입되고, NBA와 AWS는 실시간 통계 제공을 위한 파트너십을 발표했다.",
@@ -9527,13 +9621,13 @@
       "title": "How to watch the NBA, NFL, and more live sports on Prime Video",
       "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video",
       "published_at": "2024-08-22",
-      "collected_at": "2026-12-10T11:56:44+00:00",
+      "collected_at": "2026-12-11T12:41:56+00:00",
       "country": "",
       "period": "",
       "source_name": "About Amazon: Entertainment",
       "source_type": "official_announcement",
       "excerpt": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.\nThursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.\nPrime Video will exclusively stream three Duke men's basketball games and three Arizona men's basketball games as part of a multiyear agreement.\nEsther McGregor and Emilio Sakraya will st",
-      "body_text": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.\nThursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.\nPrime Video will exclusively stream three Duke men's basketball games and three Arizona men's basketball games as part of a multiyear agreement.\nEsther McGregor and Emilio Sakraya will star in Amazon MGM Studios’ series adaptation of the fantasy novels by Rebecca Yarros.\nPrime Video is streaming 17 NFL games this season, including on Black Friday, Christmas Eve, New Year's Eve, and a Wild Card matchup.\nPrime Video’s new studio features two floors, thousands of LED screens, and a regulation half-court set-up.\nThe live-action film adaptation of the classic 1980s toy brand stars Nicholas Galitzine as He-Man.\nWednesday, November 25 at 7 p.m. ET : Duke vs. UConn at T-Mobile Arena in Las Vegas\nMonday, December 21 at 7 p.m. ET : Duke vs. Texas Tech at Madison Square Garden in New York City\nSaturday, February 20, 2027 at 8 p.m. ET : Duke vs. Gonzaga at Little Caesars Arena in Detroit\nAlexa+ is our next-generation AI assistant that gets things done—it solves daily problems, keeps you entertained, helps you stay connected, and can converse about virtually any topic.\nAWS re:Invent 2026: AI innovations, AWS news and launches\nAWS Quick’s new AI-native productivity tools transform how work gets done\nAmazon’s Thank My Driver feature: How it works and how you can show appreciation this holiday season",
+      "body_text": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.\nThursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.\nPrime Video will exclusively stream three Duke men's basketball games and three Arizona men's basketball games as part of a multiyear agreement.\nEsther McGregor and Emilio Sakraya will star in Amazon MGM Studios’ series adaptation of the fantasy novels by Rebecca Yarros.\nPrime Video is streaming 17 NFL games this season, including on Black Friday, Christmas Eve, New Year's Eve, and a Wild Card matchup.\nPrime Video’s new studio features two floors, thousands of LED screens, and a regulation half-court set-up.\nThe live-action film adaptation of the classic 1980s toy brand stars Nicholas Galitzine as He-Man.\nWednesday, November 25 at 7 p.m. ET : Duke vs. UConn at T-Mobile Arena in Las Vegas\nMonday, December 21 at 7 p.m. ET : Duke vs. Texas Tech at Madison Square Garden in New York City\nSaturday, February 20, 2027 at 8 p.m. ET : Duke vs. Gonzaga at Little Caesars Arena in Detroit\nAlexa+ is our next-generation AI assistant that gets things done—it solves daily problems, keeps you entertained, helps you stay connected, and can converse about virtually any topic.\nAWS re:Invent 2026: AI innovations, AWS news and launches\nAmazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches\nAmazon’s Thank My Driver feature: How it works and how you can show appreciation this holiday season",
       "image_url": "https://assets.aboutamazon.com/dims4/default/6120a20/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fc7%2F54%2F3c3a928b4dbd8fa03f9192763938%2Fprime-livesports-hero2-amazon-news-lt-081726.jpg",
       "evidence": [
         {
@@ -9610,7 +9704,7 @@
         },
         {
           "id": "mi-97f6f828617fbae69f-p015",
-          "text": "AWS Quick’s new AI-native productivity tools transform how work gets done",
+          "text": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
           "locator": "p015",
           "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
         },
@@ -9621,113 +9715,15 @@
           "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
         }
       ],
-      "content_hash": "c089cdad202186a9cd99c5c5af2b394c581eb078fd54d38402551df32bb0f9fe",
+      "content_hash": "f1b8ecd67eb7e79a0ebe239155c6e7badd2fe9e3756276137910db186e23929b",
       "image_alt": "",
       "image_source_url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video",
       "image_attribution": "아마존 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-10T11:56:44+00:00",
+      "image_recorded_at": "2026-12-11T12:41:56+00:00",
       "source_updated_at": "2026-12-09",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "versions": [
-        {
-          "content_hash": "6b3840f4d0c699a6fcf0d065965ebc51955ff580c1c55566dc3c57e665a2d63f",
-          "title": "How to watch the NBA, NFL, and more live sports on Prime Video",
-          "published_at": "2024-08-22",
-          "collected_at": "2026-11-13T03:58:12+00:00",
-          "evidence": [
-            {
-              "id": "mi-97f6f828617fbae69f-p001",
-              "text": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.",
-              "locator": "p001",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p002",
-              "text": "Thursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.",
-              "locator": "p002",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p003",
-              "text": "Prime Video will stream three exclusive Duke men's basketball games as part of a new multiyear agreement.",
-              "locator": "p003",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p004",
-              "text": "Esther McGregor and Emilio Sakraya will star in Amazon MGM Studios’ series adaptation of the fantasy novels by Rebecca Yarros.",
-              "locator": "p004",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p005",
-              "text": "Prime Video is streaming 17 NFL games this season, including on Black Friday, Christmas Eve, New Year's Eve, and a Wild Card matchup.",
-              "locator": "p005",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p006",
-              "text": "Prime Video’s new studio features two floors, thousands of LED screens, and a regulation half-court set-up.",
-              "locator": "p006",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p007",
-              "text": "The live-action film adaptation of the classic 1980s toy brand stars Nicholas Galitzine as He-Man.",
-              "locator": "p007",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p008",
-              "text": "Wednesday, November 25 at 7 p.m. ET : Duke vs. UConn at T-Mobile Arena in Las Vegas",
-              "locator": "p008",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p009",
-              "text": "Monday, December 21 at 7 p.m. ET : Duke vs. Texas Tech at Madison Square Garden in New York City",
-              "locator": "p009",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p010",
-              "text": "Saturday, February 20, 2027 at 8 p.m. ET : Duke vs. Gonzaga at Little Caesars Arena in Detroit",
-              "locator": "p010",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p011",
-              "text": "Alexa+ is our next-generation AI assistant that gets things done—it solves daily problems, keeps you entertained, helps you stay connected, and can converse about virtually any topic.",
-              "locator": "p011",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p013",
-              "text": "Ring announces Ring Robotics, ushering in a new era of security",
-              "locator": "p013",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p014",
-              "text": "How we built the agents that built AWS Emulator",
-              "locator": "p014",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p015",
-              "text": "Black Friday and Cyber Monday 2026: a first look at Amazon’s best deals",
-              "locator": "p015",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p016",
-              "text": "Meet Alexa Home Map, an interactive 3D map that lets you see and control your home",
-              "locator": "p016",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            }
-          ]
-        },
         {
           "content_hash": "6f4563ae00190c8e61e4678df43cb950f83a021c84b6d96b1b017c7796808171",
           "title": "How to watch the NBA, NFL, and more live sports on Prime Video",
@@ -9919,6 +9915,98 @@
             {
               "id": "mi-97f6f828617fbae69f-p016",
               "text": "Amazon announces partnership with Uber Eats offering Prime members $0 delivery",
+              "locator": "p016",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            }
+          ]
+        },
+        {
+          "content_hash": "c089cdad202186a9cd99c5c5af2b394c581eb078fd54d38402551df32bb0f9fe",
+          "title": "How to watch the NBA, NFL, and more live sports on Prime Video",
+          "published_at": "2024-08-22",
+          "collected_at": "2026-12-10T11:56:44+00:00",
+          "evidence": [
+            {
+              "id": "mi-97f6f828617fbae69f-p001",
+              "text": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.",
+              "locator": "p001",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p002",
+              "text": "Thursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.",
+              "locator": "p002",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p003",
+              "text": "Prime Video will exclusively stream three Duke men's basketball games and three Arizona men's basketball games as part of a multiyear agreement.",
+              "locator": "p003",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p004",
+              "text": "Esther McGregor and Emilio Sakraya will star in Amazon MGM Studios’ series adaptation of the fantasy novels by Rebecca Yarros.",
+              "locator": "p004",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p005",
+              "text": "Prime Video is streaming 17 NFL games this season, including on Black Friday, Christmas Eve, New Year's Eve, and a Wild Card matchup.",
+              "locator": "p005",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p006",
+              "text": "Prime Video’s new studio features two floors, thousands of LED screens, and a regulation half-court set-up.",
+              "locator": "p006",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p007",
+              "text": "The live-action film adaptation of the classic 1980s toy brand stars Nicholas Galitzine as He-Man.",
+              "locator": "p007",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p008",
+              "text": "Wednesday, November 25 at 7 p.m. ET : Duke vs. UConn at T-Mobile Arena in Las Vegas",
+              "locator": "p008",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p009",
+              "text": "Monday, December 21 at 7 p.m. ET : Duke vs. Texas Tech at Madison Square Garden in New York City",
+              "locator": "p009",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p010",
+              "text": "Saturday, February 20, 2027 at 8 p.m. ET : Duke vs. Gonzaga at Little Caesars Arena in Detroit",
+              "locator": "p010",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p011",
+              "text": "Alexa+ is our next-generation AI assistant that gets things done—it solves daily problems, keeps you entertained, helps you stay connected, and can converse about virtually any topic.",
+              "locator": "p011",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p014",
+              "text": "AWS re:Invent 2026: AI innovations, AWS news and launches",
+              "locator": "p014",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p015",
+              "text": "AWS Quick’s new AI-native productivity tools transform how work gets done",
+              "locator": "p015",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p016",
+              "text": "Amazon’s Thank My Driver feature: How it works and how you can show appreciation this holiday season",
               "locator": "p016",
               "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
             }
@@ -10330,7 +10418,7 @@
       ],
       "content_hash": "4b8f634f3a8f84ff59b6e503774fbc2c3237ebd7ad5e0d3dd710bfb98476c22e",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "디즈니 주주서한, 스트리밍 참여도와 Experiences 방문객 증가 강조",
         "summary": "디즈니는 회계연도 2026년 4분기에 전 세계 Experiences 방문객이 4% 늘고 스트리밍 플랫폼과 ESPN 네트워크 참여도가 증가했다고 밝혔다. 회사는 어려운 거시경제 환경에서도 이러한 흐름이 매출 성장과 사업 목표를 뒷받침한다고 설명했다.",
@@ -10564,7 +10652,7 @@
       ],
       "content_hash": "862037af3c5b663c00c917c2f9663eb92af4fe4cc3a19df52306bc28ee8d7064",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "디즈니 회계연도 2026년 4분기 재무조정표",
         "summary": "이 문서는 GAAP 기준 재무지표와 대응하는 비GAAP 재무지표의 조정 내용을 제시한다. 조정 대상에는 조정 EPS, 총 부문 영업이익, 잉여현금흐름, Entertainment SVOD 영업이익 및 영업이익률 등이 포함된다.",
@@ -10744,7 +10832,7 @@
       ],
       "content_hash": "986ff62a20903e8a961b8fef318249bc8fd0fc111aad679240649467d79b7f46",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-10T11:56:44+00:00",
+      "last_checked_at": "2026-12-11T12:41:56+00:00",
       "localization": {
         "title": "디즈니 회계연도 2026년 4분기 재편 부문 재무정보",
         "summary": "디즈니가 미국 증권거래위원회에 제출한 Form 8-K 문서로, 재편된 부문별 재무정보와 사업별 수익·비용 항목을 설명한다. Entertainment 수익에는 극장 배급, 상품 라이선싱, 음악·공연·출판물 등 기타 수익이 포함된다.",
