@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T16:08:39+00:00",
+  "updated_at": "2026-12-12T15:24:55+00:00",
   "observed_environment": "github_actions_global",
   "country_verified": false,
   "locale_requested": "ko-KR",
@@ -17,8 +17,8 @@
       "locale_requested": "ko-KR",
       "last_success_status": "promotion_only",
       "freshness": "current",
-      "checked_at": "2026-12-11T16:08:39+00:00",
-      "last_success_at": "2026-12-11T16:08:39+00:00",
+      "checked_at": "2026-12-12T15:24:55+00:00",
+      "last_success_at": "2026-12-12T15:24:55+00:00",
       "complete": false,
       "capture_scope": "공개 홍보 화면의 목록 · 확인한 항목 최대 8개",
       "promotions": [],
@@ -35,42 +35,42 @@
             {
               "title": "천천히 강렬하게",
               "url": "",
-              "image_url": "https://occ-0-3012-114.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXlRFkkh3vq4rtIhEONOhlWvgo9gi7WydTEGsayoSiAym8F8bBsAsjIf2Oj_ecRBOeFjTmrnTvKugnm5ui8oO6J_Jrj-5sKGBEKCarKHxpDxdo8LwtK3BgqjKyGfvi37kzm0.webp?r=0b0"
+              "image_url": "https://occ-0-3012-1009.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXlRFkkh3vq4rtIhEONOhlWvgo9gi7WydTEGsayoSiAym8F8bBsAsjIf2Oj_ecRBOeFjTmrnTvKugnm5ui8oO6J_Jrj-5sKGBEKCarKHxpDxdo8LwtK3BgqjKyGfvi37kzm0.webp?r=0b0"
             },
             {
               "title": "데블스 플랜",
               "url": "",
-              "image_url": "https://occ-0-3012-114.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcJHtU4tOZH7P9GKTLOMkKR8wu7OnfpKaF0CCDObsI2mA_JTgp42ZOY57YLkxCsNFQGWpcZHiXxZy7Za1vQFnh1cZQvlNw3vo9PEZKmGXdpd6c1ep7OcLPTEmI_87gAMR2Un.webp?r=a27"
+              "image_url": "https://occ-0-3012-1009.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcJHtU4tOZH7P9GKTLOMkKR8wu7OnfpKaF0CCDObsI2mA_JTgp42ZOY57YLkxCsNFQGWpcZHiXxZy7Za1vQFnh1cZQvlNw3vo9PEZKmGXdpd6c1ep7OcLPTEmI_87gAMR2Un.webp?r=a27"
             },
             {
               "title": "100일의 거짓말",
               "url": "",
-              "image_url": "https://occ-0-3012-114.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfyUayXt9g-BbYlwRl1QQ-XiZBVo9uQX99l6L22CwVtbeOGfVodXo8avjvkVPEesTPOt_WC8xJe6wcPD5-OiFP57oVbNsM3ruxc.webp?r=0da"
+              "image_url": "https://occ-0-3012-1009.1.nflxso.net/dnm/api/v6/U6_eu_lw5TPOkLCYXBHQsUANDp0/AAAABY_2vlFkOZjB6cWOBSwik4svPpxWmx6pq0YKH8Snbu5IXGZoIzDOldzYFwigCC6S4bWWX9I.webp"
             },
             {
               "title": "푸른길",
               "url": "",
-              "image_url": "https://occ-0-3012-114.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX6dNbkHlJU6NrrVroeXKauH3s-T9OLkRNt6H4au8u4IzjxPYDY7n8MvHxW2H2iAPv8DW2EpuCoy2M09jZYa3EN7VzpbDJjlDzAyHhTf0x3nZlly5NNRpwllW31r1WZdvpe6.webp?r=210"
+              "image_url": "https://occ-0-3012-1009.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX6dNbkHlJU6NrrVroeXKauH3s-T9OLkRNt6H4au8u4IzjxPYDY7n8MvHxW2H2iAPv8DW2EpuCoy2M09jZYa3EN7VzpbDJjlDzAyHhTf0x3nZlly5NNRpwllW31r1WZdvpe6.webp?r=210"
             },
             {
               "title": "호프",
               "url": "",
-              "image_url": "https://occ-0-3012-114.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS2_M8wwv0abvfFNRkVFnwj7HPBKlhLUmxWgXtjU7xN2gbD79wxVK4vfmNJi1TpJtoJLN2rMmA1NjwChOZzXabJZVte7KaCjT-c.webp?r=2dd"
+              "image_url": "https://occ-0-3012-1009.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS2_M8wwv0abvfFNRkVFnwj7HPBKlhLUmxWgXtjU7xN2gbD79wxVK4vfmNJi1TpJtoJLN2rMmA1NjwChOZzXabJZVte7KaCjT-c.webp?r=2dd"
             },
             {
               "title": "닥터X: 하얀 마피아의 시대",
               "url": "",
-              "image_url": "https://occ-0-3012-114.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQvarTBjm0TTXKDMoCfZDXJYdX21QtbhkaGRPbaqQM-EP4o8jhzrxAscS93DSs1PDDazxaLO1vAbV86h8eejaxDjtF9PylwbN-I.webp?r=4a9"
+              "image_url": "https://occ-0-3012-1009.1.nflxso.net/dnm/api/v6/U6_eu_lw5TPOkLCYXBHQsUANDp0/AAAABY_2vlFkOZjB6cWOBSwik4svPpxWmx6pq0YKH8Snbu5IXGZoIzDOldzYFwigCC6S4bWWX9I.webp"
             },
             {
               "title": "스파이더맨: 브랜드 뉴 데이",
               "url": "",
-              "image_url": "https://occ-0-3012-114.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRGSFQjRDH9GTLtF4RBsC_HK7X4yTzqh7Gulq99CND06wVroPdKscHzW9A0Z4UN6llDfeB4YgNmWP8kQmGZqyUmQYHF2K5lN5iY.webp?r=250"
+              "image_url": "https://occ-0-3012-1009.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRGSFQjRDH9GTLtF4RBsC_HK7X4yTzqh7Gulq99CND06wVroPdKscHzW9A0Z4UN6llDfeB4YgNmWP8kQmGZqyUmQYHF2K5lN5iY.webp?r=250"
             },
             {
               "title": "꿀알바",
               "url": "",
-              "image_url": "https://occ-0-3012-114.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeRNtmQdWbE0q9Bk3bN0WQvPQTReDUtzpmHKCjiKNp0n1KCh-28Xyno3wceChhlFB_LU0fN8bp8s7e0YlPgc3H0-gPCu5AEImMmQ1hOULKXbSKDFFM3R8RFFTDSCFxUViAaN.webp?r=fc2"
+              "image_url": "https://occ-0-3012-1009.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeRNtmQdWbE0q9Bk3bN0WQvPQTReDUtzpmHKCjiKNp0n1KCh-28Xyno3wceChhlFB_LU0fN8bp8s7e0YlPgc3H0-gPCu5AEImMmQ1hOULKXbSKDFFM3R8RFFTDSCFxUViAaN.webp?r=fc2"
             }
           ],
           "works_complete": false,
@@ -96,8 +96,8 @@
       "locale_requested": "ko-KR",
       "last_success_status": "ok",
       "freshness": "current",
-      "checked_at": "2026-12-11T16:08:39+00:00",
-      "last_success_at": "2026-12-11T16:08:39+00:00",
+      "checked_at": "2026-12-12T15:24:55+00:00",
+      "last_success_at": "2026-12-12T15:24:55+00:00",
       "complete": false,
       "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
       "promotions": [
@@ -116,23 +116,23 @@
           "placement": "메인 배너"
         },
         {
-          "title": "무쇠소녀단3",
-          "url": "https://www.tving.com/contents/P001794298",
-          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/11/24/1795504150_1.jpg",
+          "title": "나 혼자 산다",
+          "url": "https://www.tving.com/contents/P001782817",
+          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/04/23/1776950709_1.jpg",
           "position": 3,
           "placement": "메인 배너"
         },
         {
-          "title": "뜨거운 안녕",
-          "url": "https://www.tving.com/contents/P001793179",
-          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/11/04/1793769620_1.jpg",
+          "title": "놀면 뭐하니?",
+          "url": "https://www.tving.com/contents/P001781972",
+          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/04/23/1776952492_1.jpg",
           "position": 4,
           "placement": "메인 배너"
         },
         {
-          "title": "그냥사람친구",
-          "url": "https://www.tving.com/contents/P001794074",
-          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/12/11/1796982568_1.jpg",
+          "title": "내 새끼의 연애 3",
+          "url": "https://www.tving.com/contents/P001793786",
+          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/12/11/1796962642_1.jpg",
           "position": 5,
           "placement": "메인 배너"
         }
@@ -169,7 +169,7 @@
             {
               "title": "세이렌",
               "url": "https://www.tving.com/contents/P001783239",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260222/2355/P001783239.jpg"
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1130/ko/20260326/0816/P001783239.jpg"
             },
             {
               "title": "네모바지 스폰지밥 시즌1 (더빙)",
@@ -206,9 +206,14 @@
               "image_url": "https://stillshot.tving.com/thumbnail_current/C00711_640x360.jpg"
             },
             {
-              "title": "투니버스",
-              "url": "https://www.tving.com/live/C06941",
-              "image_url": "https://stillshot.tving.com/thumbnail_current/C06941_640x360.jpg"
+              "title": "JTBC",
+              "url": "https://www.tving.com/live/C01582",
+              "image_url": "https://stillshot.tving.com/thumbnail_current/C01582_640x360.jpg"
+            },
+            {
+              "title": "KBS2",
+              "url": "https://www.tving.com/live/C00710",
+              "image_url": "https://stillshot.tving.com/thumbnail_current/C00710_640x360.jpg"
             },
             {
               "title": "tvN",
@@ -216,9 +221,9 @@
               "image_url": "https://stillshot.tving.com/thumbnail_current/C00551_640x360.jpg"
             },
             {
-              "title": "ANIBOX",
-              "url": "https://www.tving.com/live/C05441",
-              "image_url": "https://stillshot.tving.com/thumbnail_current/C05441_640x360.jpg"
+              "title": "OCN Movies",
+              "url": "https://www.tving.com/live/C04601",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC1500/ko/20251104/0835/C04601.jpg"
             },
             {
               "title": "YTN",
@@ -226,19 +231,14 @@
               "image_url": "https://stillshot.tving.com/thumbnail_current/C00593_640x360.jpg"
             },
             {
-              "title": "KBS 1박 2일",
-              "url": "https://www.tving.com/live/C52381",
-              "image_url": "https://stillshot.tving.com/thumbnail_current/C52381_640x360.jpg"
+              "title": "투니버스",
+              "url": "https://www.tving.com/live/C06941",
+              "image_url": "https://stillshot.tving.com/thumbnail_current/C06941_640x360.jpg"
             },
             {
-              "title": "tvN SHOW",
-              "url": "https://www.tving.com/live/C01141",
-              "image_url": "https://stillshot.tving.com/thumbnail_current/C01141_640x360.jpg"
-            },
-            {
-              "title": "OCN Movies2",
-              "url": "https://www.tving.com/live/C07382",
-              "image_url": "https://stillshot.tving.com/thumbnail_current/C07382_640x360.jpg"
+              "title": "ANIBOX",
+              "url": "https://www.tving.com/live/C05441",
+              "image_url": "https://stillshot.tving.com/thumbnail_current/C05441_640x360.jpg"
             }
           ],
           "works_complete": false,
@@ -319,24 +319,9 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261207/1104/P001794652.jpg"
             },
             {
-              "title": "내 새끼의 연애 3",
-              "url": "https://www.tving.com/contents/P001793786",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261126/0225/P001793786.jpg"
-            },
-            {
-              "title": "유 퀴즈 온 더 블럭",
-              "url": "https://www.tving.com/contents/P000643144",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260106/1356/P000643144.jpg"
-            },
-            {
-              "title": "대리수능",
-              "url": "https://www.tving.com/contents/P001793411",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1110/ko/20261102/0414/P001793411.jpg"
-            },
-            {
-              "title": "100일의 거짓말",
-              "url": "https://www.tving.com/contents/P001791340",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261027/0820/P001791340.jpg"
+              "title": "그냥사람친구",
+              "url": "https://www.tving.com/contents/P001794074",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261201/0259/P001794074.jfif"
             },
             {
               "title": "무쇠소녀단3",
@@ -344,9 +329,24 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261112/0032/P001794298.jpg"
             },
             {
-              "title": "시그널",
-              "url": "https://www.tving.com/contents/P000232417",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1120/ko/20240110/0743/P000232417.jpg"
+              "title": "내 새끼의 연애 3",
+              "url": "https://www.tving.com/contents/P001793786",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261126/0225/P001793786.jpg"
+            },
+            {
+              "title": "이혼숙려캠프",
+              "url": "https://www.tving.com/contents/P001760343",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20240814/1707/P001760343.jpg"
+            },
+            {
+              "title": "100일의 거짓말",
+              "url": "https://www.tving.com/contents/P001791340",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261027/0820/P001791340.jpg"
+            },
+            {
+              "title": "대리수능",
+              "url": "https://www.tving.com/contents/P001793411",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1110/ko/20261102/0414/P001793411.jpg"
             }
           ],
           "works_complete": false,
@@ -363,44 +363,44 @@
           "url": "",
           "works": [
             {
-              "title": "어르신도 인정한다는 얼굴 맛집 박보검💙 #보검매직컬2",
-              "url": "https://www.tving.com/shorts/VT0000344027?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121115002&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000344027/20261211052559/46a80422c8a846dfb6fd891d275d7808.webp"
+              "title": "경상도 사람이 친구 부를 때 특 #보검매직컬2",
+              "url": "https://www.tving.com/shorts/VT0000344007?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121214040&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000344007/20261211051302/49d5893637ce4e148d558311ae47c2d9.webp"
             },
             {
-              "title": "오래 볼수록 좋은 박보검 얼굴 ㅋㅋ #보검매직컬2",
-              "url": "https://www.tving.com/shorts/VT0000343917?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121115061&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000343917/20261211045237/17cfdae8ad694ea0b251ba37347c28e5.webp"
+              "title": "역시 상남자 이상이❤ #보검매직컬2",
+              "url": "https://www.tving.com/shorts/VT0000344051?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121214041&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000344051/20261211054202/55e925bb0ff34987bd8b3a7825940231.webp"
             },
             {
-              "title": "형님, 오늘부로 남 합시다",
-              "url": "https://www.tving.com/shorts/VT0000344322?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121115042&",
-              "image_url": "https://image.tving.com/ntgs/clip/shorts/AI/202612/VT0000344322/20261211170501/33a9cce5e7c749d093d95a0491fee64a.webp"
+              "title": "한층 업그레이드된 미용실✨ #보검매직컬2",
+              "url": "https://www.tving.com/shorts/VT0000344021?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121214047&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000344021/20261211052331/a725464fe70b45e2bd631882b90a6714.webp"
             },
             {
-              "title": "숨 쉬듯 무례한 빌런에게는 떡으로 응징🔥 #기프트",
-              "url": "https://www.tving.com/shorts/VT0000344151?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121115032&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000344151/20261211070028/99ac4b7e769142498f5eb7823f7b6046.webp"
+              "title": "갓생 다짐하게 되는 보검이의 연습량😮 #보검매직컬2",
+              "url": "https://www.tving.com/shorts/VT0000343832?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121214049&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000343832/20261211043214/216371361ac3405fbe2e8d8aa8a84bbe.webp"
             },
             {
-              "title": "상탈한 상남자 이상이 #보검매직컬2",
-              "url": "https://www.tving.com/shorts/VT0000343846?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121115027&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000343846/20261211044325/84826c507e634f77aea79ed38586b58a.webp"
+              "title": "아침부터 붓지도 않는 박보검..😲 #보검매직컬2",
+              "url": "https://www.tving.com/shorts/VT0000343998?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121214039&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000343998/20261211050831/44f9e551ee6e40949339bc5024124f29.webp"
             },
             {
-              "title": "걸어 다니는 자기 계발서 박보검 ㄷㄷ #보검매직컬2",
-              "url": "https://www.tving.com/shorts/VT0000344031?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121115016&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000344031/20261211052741/d2129353bb384f789054b8a8d1eee5f7.webp"
+              "title": "피지컬까지 완벽한 이상이 ㄷㄷ #보검매직컬2",
+              "url": "https://www.tving.com/shorts/VT0000343922?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121214035&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000343922/20261211045624/f7dc043ebe8b4cefb052ab1368e74e48.webp"
             },
             {
-              "title": "혼자 뜰 바엔 다 같이 망하겠다는 찐광기",
-              "url": "https://www.tving.com/shorts/VT0000344324?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121115031&",
-              "image_url": "https://image.tving.com/ntgs/clip/shorts/AI/202612/VT0000344324/20261211170536/7a6f9bd62a9144c2a7af9def9e3cd209.webp"
+              "title": "벌칙 정하다 난감해진 박보검 ㅋㅋ #보검매직컬2",
+              "url": "https://www.tving.com/shorts/VT0000344042?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121214054&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000344042/20261211053604/f57aea0bd03f4dbbaae261fcce05bbd8.webp"
             },
             {
-              "title": "셀프로 다 하시는 손님 ㅋㅋ #보검매직컬2",
-              "url": "https://www.tving.com/shorts/VT0000344046?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121115043&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000344046/20261211053837/50156a23364149b5a9f59441cdd6881b.webp"
+              "title": "이제 파마도 잘하는 보검 #보검매직컬2",
+              "url": "https://www.tving.com/shorts/VT0000343994?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026121214057&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000343994/20261211050556/7dd13dd515cf4c5a8f6708b7eb735081.webp"
             }
           ],
           "works_complete": false,
@@ -471,14 +471,19 @@
           "url": "",
           "works": [
             {
+              "title": "반딧불이의 혼례(자막)",
+              "url": "https://www.tving.com/contents/P001792812",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261103/0739/P001792812.jpg"
+            },
+            {
               "title": "짱구는못말려 26",
               "url": "https://www.tving.com/contents/P001791455",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260904/0529/P001791455.jpg"
             },
             {
-              "title": "명탐정 코난 24기 (더빙)",
-              "url": "https://www.tving.com/contents/P001784913",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260410/1640/P001784913.jpg"
+              "title": "명탐정 코난 25기 (더빙)",
+              "url": "https://www.tving.com/contents/P001794363",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261120/1733/P001794363.jpg"
             },
             {
               "title": "오니의 신부",
@@ -486,24 +491,19 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260706/1455/P001789173.jpg"
             },
             {
-              "title": "반딧불이의 혼례(자막)",
-              "url": "https://www.tving.com/contents/P001792812",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261103/0739/P001792812.jpg"
-            },
-            {
               "title": "먼작귀 몰아보기",
               "url": "https://www.tving.com/contents/P001780494",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20251219/0831/P001780494.jpg"
             },
             {
-              "title": "빌려준 마력은 리볼빙으로 강제징수",
-              "url": "https://www.tving.com/contents/P001793751",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261027/0025/P001793751.jpg"
-            },
-            {
               "title": "먼작귀 몰아보기 2기",
               "url": "https://www.tving.com/contents/P001792929",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261019/0013/P001792929.jpg"
+            },
+            {
+              "title": "빌려준 마력은 리볼빙으로 강제징수",
+              "url": "https://www.tving.com/contents/P001793751",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261027/0025/P001793751.jpg"
             },
             {
               "title": "꿈빛파티시엘",
@@ -565,52 +565,52 @@
           "works_status": ""
         },
         {
-          "id": "c71ff138ce290dc8",
-          "title": "장사, 이렇게 어려운 거였나요",
+          "id": "4e1727c22cbd8b75",
+          "title": "김우빈이라서, 한 편 더",
           "description": "",
           "position": 10,
           "kind": "theme",
           "url": "",
           "works": [
             {
-              "title": "보검 매직컬",
-              "url": "https://www.tving.com/contents/P001781828",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260119/0541/P001781828.jpg"
+              "title": "기프트",
+              "url": "https://www.tving.com/contents/P001793412",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261207/1102/P001793412.jpg"
             },
             {
-              "title": "보검매직컬 시즌2",
-              "url": "https://www.tving.com/contents/P001793657",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261118/0432/P001793657.jpg"
+              "title": "마스터",
+              "url": "https://www.tving.com/contents/M000365648",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM1180/ko/20220203/M000365648.jpg"
             },
             {
-              "title": "우주떡집",
-              "url": "https://www.tving.com/contents/P001789273",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260709/0629/P001789273.jpg"
+              "title": "기술자들",
+              "url": "https://www.tving.com/contents/M000282240",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM1130/ko/20240425/0527/M000282240.jpg"
             },
             {
-              "title": "맛따라 길따라 대명이따라",
-              "url": "https://www.tving.com/contents/P001792810",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261013/1044/P001792810.jpg"
+              "title": "우리들의 블루스",
+              "url": "https://www.tving.com/contents/P001584192",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1140/ko/20240110/0746/P001584192.jpg"
             },
             {
-              "title": "스트릿 레스토랑 파이터",
-              "url": "https://www.tving.com/contents/P001787512",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260529/0800/P001787512.jpg"
+              "title": "콩콩팡팡 (콩 심은 데 콩 나서 웃음팡 행복팡 해외탐방)",
+              "url": "https://www.tving.com/contents/P001777791",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20251016/0740/P001777791.jpg"
             },
             {
-              "title": "현지에서 먹힐까? 중국편",
-              "url": "https://www.tving.com/contents/P000651864",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20180901/P000651864.jpg"
+              "title": "콩콩팜팜",
+              "url": "https://www.tving.com/contents/P001787527",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260529/0801/P001787527.jpg"
             },
             {
-              "title": "신서유기 외전 강식당",
-              "url": "https://www.tving.com/contents/P000420858",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20231218/1033/P000420858.jpg"
+              "title": "친구 2",
+              "url": "https://www.tving.com/contents/M000296234",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM1130/ko/20200325/M000296234.jpg"
             },
             {
-              "title": "스페인 하숙",
-              "url": "https://www.tving.com/contents/P000820455",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20231116/0720/P000820455.jpg"
+              "title": "외계+인 1부",
+              "url": "https://www.tving.com/contents/M000368943",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM1180/ko/20220822/M000368943.jpg"
             }
           ],
           "works_complete": false,
@@ -637,7 +637,7 @@
       "status": "unavailable",
       "last_success_status": "",
       "freshness": "none",
-      "checked_at": "2026-12-11T16:08:39+00:00",
+      "checked_at": "2026-12-12T15:24:55+00:00",
       "last_success_at": "",
       "complete": false,
       "promotions": [],
@@ -655,7 +655,7 @@
           "image_url": "https://i.ytimg.com/vi/WO8MxjWT0eY/hqdefault.jpg",
           "published_at": "2026-12-11T13:00:33Z",
           "position": 1,
-          "source_position": "1",
+          "source_position": "10",
           "update_kind": "trailer"
         },
         {
@@ -666,7 +666,7 @@
           "image_url": "https://i.ytimg.com/vi/0w7MvaiLtts/hqdefault.jpg",
           "published_at": "2026-12-11T12:00:14Z",
           "position": 2,
-          "source_position": "3",
+          "source_position": "12",
           "update_kind": "announcement"
         },
         {
@@ -677,7 +677,7 @@
           "image_url": "https://i.ytimg.com/vi/ND58BcFUzUw/hqdefault.jpg",
           "published_at": "2026-12-11T03:00:31Z",
           "position": 3,
-          "source_position": "10",
+          "source_position": "19",
           "update_kind": "announcement"
         },
         {
@@ -688,7 +688,7 @@
           "image_url": "https://i.ytimg.com/vi/hoRvnUf050k/hqdefault.jpg",
           "published_at": "2026-12-10T10:00:00Z",
           "position": 4,
-          "source_position": "13",
+          "source_position": "22",
           "update_kind": "announcement"
         },
         {
@@ -699,15 +699,15 @@
           "image_url": "https://i.ytimg.com/vi/J5ZZSfNE0Gs/hqdefault.jpg",
           "published_at": "2026-12-07T09:00:11Z",
           "position": 5,
-          "source_position": "20",
+          "source_position": "29",
           "update_kind": "announcement"
         }
       ],
       "official_updates_scope": "official_channel",
       "official_updates_source_url": "https://www.youtube.com/channel/UCjn-VbcIkAeXQKCmLJV8YwQ",
       "official_updates_source_method": "youtube_api",
-      "official_updates_checked_at": "2026-12-11T16:08:39+00:00",
-      "official_updates_last_success_at": "2026-12-11T16:08:39+00:00",
+      "official_updates_checked_at": "2026-12-12T15:24:55+00:00",
+      "official_updates_last_success_at": "2026-12-12T15:24:55+00:00",
       "official_updates_freshness": "current",
       "capture_scope": "",
       "page_title": "",
@@ -725,8 +725,8 @@
       "locale_requested": "ko-KR",
       "last_success_status": "promotion_only",
       "freshness": "current",
-      "checked_at": "2026-12-11T16:08:39+00:00",
-      "last_success_at": "2026-12-11T16:08:39+00:00",
+      "checked_at": "2026-12-12T15:24:55+00:00",
+      "last_success_at": "2026-12-12T15:24:55+00:00",
       "complete": false,
       "capture_scope": "공개 홍보 화면의 목록 · 확인한 항목 최대 8개",
       "promotions": [
@@ -797,24 +797,24 @@
               "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a0a419-579f-7e4e-b6a0-b71d0f92e19d/compose?format=webp&width=467&label=top_ranked_4_hulu-original-series_067"
             },
             {
+              "title": "티처스3 : 재수전쟁",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-9518d3eb-33fc-4e3c-afc3-7528a6a60cd2",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a12de6-11e2-71ce-871f-6721de0ba3e2/compose?format=webp&width=467&label=top_ranked_5_067"
+            },
+            {
               "title": "쥬얼스타 캐치! 티니핑",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_5_067"
-            },
-            {
-              "title": "스타일 워즈",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-48718a21-c9c9-487a-a655-d81a9f44c7de",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c673-3d52-7bf4-9129-c896248acc4b/compose?format=webp&width=467&label=top_ranked_6_hulu-original-series_067"
-            },
-            {
-              "title": "강매강",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-91d27a50-be0d-4d3c-834b-a636deafff3c",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_7_hulu-original-series_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_6_067"
             },
             {
               "title": "로키",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_8_disney-original_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_7_disney-original_067"
+            },
+            {
+              "title": "스타일 워즈",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-48718a21-c9c9-487a-a655-d81a9f44c7de",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c673-3d52-7bf4-9129-c896248acc4b/compose?format=webp&width=467&label=top_ranked_8_hulu-original-series_067"
             }
           ],
           "works_complete": false,
@@ -851,24 +851,24 @@
               "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a0a419-579f-7e4e-b6a0-b71d0f92e19d/compose?format=webp&width=467&label=top_ranked_4_hulu-original-series_067"
             },
             {
+              "title": "티처스3 : 재수전쟁",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-9518d3eb-33fc-4e3c-afc3-7528a6a60cd2",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a12de6-11e2-71ce-871f-6721de0ba3e2/compose?format=webp&width=467&label=top_ranked_5_067"
+            },
+            {
               "title": "쥬얼스타 캐치! 티니핑",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_5_067"
-            },
-            {
-              "title": "스타일 워즈",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-48718a21-c9c9-487a-a655-d81a9f44c7de",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c673-3d52-7bf4-9129-c896248acc4b/compose?format=webp&width=467&label=top_ranked_6_hulu-original-series_067"
-            },
-            {
-              "title": "강매강",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-91d27a50-be0d-4d3c-834b-a636deafff3c",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_7_hulu-original-series_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_6_067"
             },
             {
               "title": "로키",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_8_disney-original_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_7_disney-original_067"
+            },
+            {
+              "title": "스타일 워즈",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-48718a21-c9c9-487a-a655-d81a9f44c7de",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c673-3d52-7bf4-9129-c896248acc4b/compose?format=webp&width=467&label=top_ranked_8_hulu-original-series_067"
             }
           ],
           "works_complete": false,
@@ -948,29 +948,29 @@
       "locale_requested": "ko-KR",
       "last_success_status": "ok",
       "freshness": "current",
-      "checked_at": "2026-12-11T16:08:39+00:00",
-      "last_success_at": "2026-12-11T16:08:39+00:00",
+      "checked_at": "2026-12-12T15:24:55+00:00",
+      "last_success_at": "2026-12-12T15:24:55+00:00",
       "complete": false,
       "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
       "promotions": [
         {
-          "title": "OG_연애남매2_2 (10인 실내 포스터)",
-          "url": "http://www.wavve.com/player/vod?programid=C9901_C99000000203&landing=season",
-          "image_url": "https://image.wavve.com/operation/image/banner/202611/1796023430510170177.jpg",
+          "title": "방송_유퀴즈 (박진영)",
+          "url": "http://www.wavve.com/player/vod?programid=C3519_C35000000069&landing=season",
+          "image_url": "https://image.wavve.com/operation/image/banner/202612/1796772815195867617.jpg",
           "position": 1,
           "placement": "공개 메인 배너"
         },
         {
-          "title": "OG_런 투게더 (3,4화)",
-          "url": "http://www.wavve.com/player/vod?programid=J8401_J84000000001&landing=season",
-          "image_url": "https://image.wavve.com/operation/image/banner/202612/1796370225620562470.jpg",
+          "title": "티빙_대탈출: 더 스토리",
+          "url": "http://www.wavve.com/player/vod?programid=J4401_J44000000007&landing=season",
+          "image_url": "https://image.wavve.com/operation/image/banner/202603/1774240755649921143.jpg",
           "position": 2,
           "placement": "공개 메인 배너"
         },
         {
-          "title": "중드_빙호중생",
-          "url": "http://www.wavve.com/player/vod?programid=J1101_J11000000148&landing=season",
-          "image_url": "https://image.wavve.com/operation/image/banner/202612/1796359908773636051.jpg",
+          "title": "중드_삼생삼세침상서 (리뉴얼)",
+          "url": "http://www.wavve.com/player/vod?programid=J1101_J11000000120&landing=season",
+          "image_url": "https://image.wavve.com/operation/image/banner/202507/1751607906817163729.jpg",
           "position": 3,
           "placement": "공개 메인 배너"
         },
@@ -982,9 +982,9 @@
           "placement": "공개 메인 배너"
         },
         {
-          "title": "영플_오디세이",
-          "url": "http://www.wavve.com/player/movie?movieid=MV_CG01_NU0000011978&landing=season",
-          "image_url": "https://image.wavve.com/operation/image/banner/202611/1796001924749276345.jpg",
+          "title": "영플_듄: 파트2",
+          "url": "http://www.wavve.com/player/movie?movieid=MV_CD01_WR0000011736&landing=season",
+          "image_url": "https://image.wavve.com/banner/pooq/2024/20240411_banner_143113.jpg",
           "position": 5,
           "placement": "공개 메인 배너"
         }
@@ -1053,98 +1053,44 @@
           "url": "",
           "works": [
             {
+              "title": "전지적 참견 시점",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202401/1705627888175022991.jpg"
+            },
+            {
+              "title": "살림하는 남자들",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202512/1765440880889735158.jpg"
+            },
+            {
+              "title": "아는 형님",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202512/1766021851960458125.jpg"
+            },
+            {
+              "title": "사랑이 온다",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202607/1784529265563727175.jpg"
+            },
+            {
               "title": "나 혼자 산다",
               "url": "",
               "image_url": "https://image.wavve.com/meta/image/202512/1765516375305815397.jpg"
             },
             {
-              "title": "미스&미스터 불타는 금요일",
+              "title": "놀면 뭐하니?",
               "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202612/1796895526703757533.jpg"
+              "image_url": "https://image.wavve.com/meta/image/202511/1762482602131841294.jpg"
             },
             {
-              "title": "더 시즌즈",
+              "title": "문무",
               "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202603/1774586942055426794.jpg"
+              "image_url": "https://image.wavve.com/meta/image/202611/1793527972391554640.jpg"
             },
             {
               "title": "연애남매",
               "url": "",
               "image_url": "https://image.wavve.com/meta/image/202612/1796695181748923418.jpg"
-            },
-            {
-              "title": "용감한 형사들",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202609/1789636841125698344.jpg"
-            },
-            {
-              "title": "욕망의 덫",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202608/1786002728123067862.jpg"
-            },
-            {
-              "title": "이혼숙려캠프",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202506/1749708108917771347.jpg"
-            },
-            {
-              "title": "신랑수업",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202603/1773909375466082135.jpg"
-            }
-          ],
-          "works_complete": false,
-          "items_kind": "works",
-          "placement": "",
-          "works_status": "observed"
-        },
-        {
-          "id": "a13821407e879d7e",
-          "title": "웨이브에서만 볼 수 있는 작품",
-          "description": "모든것은 다.웨이브다. 오리지널도 역시 웨이브다.",
-          "position": 3,
-          "kind": "theme",
-          "url": "",
-          "works": [
-            {
-              "title": "런 투게더",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202611/1795584646744749309.jpg"
-            },
-            {
-              "title": "연애남매2",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202612/1796962396689991533.jpg"
-            },
-            {
-              "title": "동절기",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202611/1794464064239955957.jpg"
-            },
-            {
-              "title": "여름방학",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202610/1790907520476584005.jpg"
-            },
-            {
-              "title": "무한상사 - 하와수 네버다이",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202611/1796002057194377556.jpg"
-            },
-            {
-              "title": "국보",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202612/1796106096044638404.jpg"
-            },
-            {
-              "title": "각설탕 소리",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202610/1791856497142223502.jpg"
-            },
-            {
-              "title": "지옥의 짬밥",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202611/1793755287040555569.jpg"
             }
           ],
           "works_complete": false,
@@ -1156,7 +1102,7 @@
           "id": "f6b160fff0150af5",
           "title": "요일별 콘텐츠",
           "description": "",
-          "position": 4,
+          "position": 3,
           "kind": "calendar",
           "url": "",
           "works": [],
@@ -1169,7 +1115,7 @@
           "id": "ba9586bf2fbe7241",
           "title": "두근두근 Coming Soon",
           "description": "",
-          "position": 5,
+          "position": 4,
           "kind": "new",
           "url": "",
           "works": [],
@@ -1182,7 +1128,7 @@
           "id": "17d0ec8cf1a357f9",
           "title": "웨이브에서 만나는 가장 빠른 최신 영화 추천",
           "description": "",
-          "position": 6,
+          "position": 5,
           "kind": "theme",
           "url": "",
           "works": [
@@ -1237,7 +1183,7 @@
       "error_code": "",
       "access_mode": "public",
       "page_title": "Wavve(웨이브)",
-      "section_count": 6
+      "section_count": 5
     }
   ]
 }
