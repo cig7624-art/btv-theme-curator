@@ -6,17 +6,17 @@
   "expected_version": "1.6.4",
   "button_submitted": true,
   "stage": "submitted",
-  "checked_at": "2026-12-14T11:26:28.991998+00:00",
+  "checked_at": "2026-12-15T17:30:06.352257+00:00",
   "check_only": false,
   "observed_version": "1.6.4",
   "frame_state": "matched_release",
   "translation_control_count": 1,
-  "pending_count": 5,
+  "pending_count": 7,
   "control_visible": true,
   "batches": [
     {
-      "pending_before": 5,
-      "pending_after": 5
+      "pending_before": 7,
+      "pending_after": 7
     }
   ],
   "warning_codes": [],
