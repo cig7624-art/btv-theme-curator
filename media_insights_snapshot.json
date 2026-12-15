@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-14T11:26:03+00:00",
+  "collected_at": "2026-12-15T17:29:34+00:00",
   "sources": [
     {
       "id": "netflix_ir",
@@ -8,8 +8,8 @@
       "company": "Netflix",
       "url": "https://ir.netflix.net/rss/pressrelease.aspx",
       "status": "ok",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
-      "last_success_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "last_success_at": "2026-12-15T17:29:34+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 4
@@ -20,8 +20,8 @@
       "company": "Disney",
       "url": "https://thewaltdisneycompany.com/investor-relations/",
       "status": "partial",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
-      "last_success_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "last_success_at": "2026-12-15T17:29:34+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 3,
       "retained_item_count": 5
@@ -32,8 +32,8 @@
       "company": "Amazon",
       "url": "https://ir.aboutamazon.com/rss/pressrelease.aspx",
       "status": "ok",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
-      "last_success_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "last_success_at": "2026-12-15T17:29:34+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 5
@@ -44,7 +44,7 @@
       "company": "Comcast",
       "url": "https://www.cmcsa.com/financial-information/quarterly-results",
       "status": "unavailable",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "last_success_at": "2026-12-13T10:41:29+00:00",
       "error_code": "http_403",
       "item_count": 0,
@@ -56,8 +56,8 @@
       "company": "Disney",
       "url": "https://thewaltdisneycompany.com/feed/",
       "status": "ok",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
-      "last_success_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "last_success_at": "2026-12-15T17:29:34+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 12
@@ -68,8 +68,8 @@
       "company": "Amazon",
       "url": "https://www.aboutamazon.com/news/entertainment",
       "status": "ok",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
-      "last_success_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "last_success_at": "2026-12-15T17:29:34+00:00",
       "error_code": "",
       "item_count": 2,
       "retained_item_count": 3
@@ -80,7 +80,7 @@
       "company": "SKT",
       "url": "https://news.sktelecom.com/feed",
       "status": "unavailable",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "last_success_at": "",
       "error_code": "no_business_documents",
       "item_count": 0,
@@ -92,8 +92,8 @@
       "company": "SK브로드밴드",
       "url": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
       "status": "ok",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
-      "last_success_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "last_success_at": "2026-12-15T17:29:34+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 5
@@ -104,7 +104,7 @@
       "company": "KT",
       "url": "https://corp.kt.com/html/promote/news/report_list.html",
       "status": "unavailable",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "last_success_at": "",
       "error_code": "no_business_documents",
       "item_count": 0,
@@ -116,8 +116,8 @@
       "company": "LG유플러스",
       "url": "https://news.lguplus.com/category/%ED%94%84%EB%A0%88%EC%8A%A4%EC%84%BC%ED%84%B0/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C",
       "status": "partial",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
-      "last_success_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "last_success_at": "2026-12-15T17:29:34+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 2,
       "retained_item_count": 4
@@ -128,7 +128,7 @@
       "company": "쿠팡플레이",
       "url": "https://news.coupang.com/feed/",
       "status": "unavailable",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "last_success_at": "",
       "error_code": "http_403",
       "item_count": 0,
@@ -140,8 +140,8 @@
       "company": "CJ ENM",
       "url": "https://www.cjenm.com/ko/news/",
       "status": "partial",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
-      "last_success_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "last_success_at": "2026-12-15T17:29:34+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 4,
       "retained_item_count": 13
@@ -220,9 +220,9 @@
       "image_source_url": "https://news.lguplus.com/23528",
       "image_attribution": "LG유플러스 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "source_updated_at": "2026-12-10",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-20128f77586ddca91b",
@@ -314,9 +314,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-8141fdbdf2b32e3c04",
@@ -390,9 +390,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "source_updated_at": "2026-12-04",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-495a3557c5d04177e0",
@@ -454,9 +454,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/super-bowl-lxi-media-day/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "ESPN과 Disney, 슈퍼볼 LXI 미디어 데이 개최",
         "summary": "ESPN과 Disney가 뉴욕에서 슈퍼볼 LXI의 ESPN 첫 중계 준비 과정을 소개하는 미디어 데이를 열었다. Disney와 ESPN 경영진, NFL 커미셔너가 참석해 회사 간 협업과 중계 방향을 설명했다.",
@@ -562,9 +562,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/cj-enm日-tbs-공동-제작-무한루프-중남미-대표-미디어-기업-텔레비사유니비전과-첫-해외-리메이크-계약/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "source_updated_at": "2026-12-01",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-e136786ca78b28697b",
@@ -650,9 +650,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/움직이는-배우의-의상도-드라마-속-배경도-ai로-구현-cj-enm-ai-기반-광고-기술-고도화-vppl부터-ip-활용한-맞춤형-ai-광고까지/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "source_updated_at": "2026-11-25",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-7fac7da6079f9284d4",
@@ -738,9 +738,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/espn-super-bowl-imax/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "ESPN·Disney·NFL·IMAX, 사상 최초로 슈퍼볼을 IMAX 극장에서 상영",
         "summary": "ESPN, The Walt Disney Company, NFL, IMAX가 슈퍼볼을 처음으로 IMAX 극장에서 선보이는 파트너십을 체결했다. 일일 이벤트에서는 ESPN의 Super Bowl LXI 중계와 하프타임 쇼, 경기 전후 프로그램이 상영된다.",
@@ -846,9 +846,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/cj-enm-소설-창작-브랜드-오펜-노블open-novel-론칭-원천-ip-발굴확장-나선다/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "source_updated_at": "2026-11-20",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-05d2e0c5a77d6c7120",
@@ -1016,9 +1016,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/zach-king-original-content-partnership/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "Zach King, The Walt Disney Company와 오리지널 콘텐츠 파트너십 체결",
         "summary": "Zach King은 Disney가 독점 배포하는 10편의 오리지널 Illusion Shorts를 제작한다. 협업에는 Disney+용 콘텐츠, 소셜 플랫폼의 비하인드 영상, Cardboard Wars의 Disney+ 공개가 포함된다.",
@@ -2059,7 +2059,7 @@
         }
       ],
       "content_hash": "f38fda16db5561ae1fec80ef2e28415b18bd6a654b26e6868dadfe57def36c13",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "Amazon, 역대 최고 영업이익률과 AWS 성장 발표",
         "summary": "Amazon은 영업이익 $28.1 billion과 영업이익률 13.9%를 기록했으며, 이는 역대 최고 영업이익률이라고 밝혔다. 또한 Amazon Ads Agent와 미국 내 광고주를 위한 Full-Funnel Campaigns를 출시했다.",
@@ -3291,9 +3291,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/10/19/skb-fall-new-programs-2026/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-525e4bb84089078f44",
@@ -4096,137 +4096,6 @@
       "content_hash": "fe5ff5da4381a11de5a7966d2e4ecae91e79baded2dfbc8c260fb74d700637df",
       "fetched_from": "https://thewaltdisneycompany.com/feed/",
       "last_checked_at": "2026-11-17T05:37:17+00:00",
-      "analysis": {
-        "headline": "Disney+, 2027년 슈퍼볼 LXI 스트리밍 예정",
-        "summary": "Disney+는 2027년 2월 14일 슈퍼볼 LXI를 미국의 모든 Disney+ 가입자에게 스트리밍하고, 미국 외 55개국 이상에서도 ESPN의 슈퍼볼 중계를 제공할 예정입니다. 미국에서는 정규시즌 Monday Night Football 두 경기도 Disney+에서 시청할 수 있습니다.",
-        "facts": [
-          {
-            "text": "Disney+는 2027년 2월 14일 일요일 슈퍼볼 LXI를 라이브 스트리밍하며, 미국의 모든 Disney+ 가입자는 ESPN과 ABC에서 방송되는 전통적 경기 중계와 ESPN Deportes의 스페인어 중계를 시청할 수 있다.",
-            "evidence_ids": [
-              "mi-e5577dde5187375575-p002"
-            ]
-          },
-          {
-            "text": "미국 외 지역에서 Disney+는 스페인어권 라틴아메리카, 브라질, 카리브해, 남아프리카, 호주·뉴질랜드를 포함한 55개국 이상에서 ESPN의 슈퍼볼을 스트리밍할 예정이다.",
-            "evidence_ids": [
-              "mi-e5577dde5187375575-p003"
-            ]
-          },
-          {
-            "text": "미국에서 ESPN의 모든 Monday Night Football 경기와 슈퍼볼 프로그램은 ESPN 앱에서도 계속 제공된다.",
-            "evidence_ids": [
-              "mi-e5577dde5187375575-p007"
-            ]
-          }
-        ],
-        "interpretation": "이번 발표는 Disney+의 단발성 스포츠 중계가 아니라 ESPN·ABC와 Disney+·ESPN 앱을 함께 활용하는 멀티플랫폼 배포 확대를 보여준다. 다만 발표문만으로는 Disney+ 스포츠 중계의 별도 가입자 증가, 광고 매출, 한국 제공 여부 또는 B tv 도입 가능성을 판단할 수 없다. 또한 본문은 2027년 중계 예정 계획을 설명하므로 실제 시행·시청 성과와는 구분해야 한다.",
-        "btv_options": [
-          "한국 제공 여부와 권리 범위를 확인한 뒤, 관련 스포츠 콘텐츠의 B tv 내 편성·검색·추천 노출 가능성 검토",
-          "Disney+ 또는 ESPN 연계 콘텐츠가 B tv에서 제공될 경우, 라이브 스포츠 시청 중 멀티스크린·하이라이트·다국어 중계 기능의 적용 조건 검토",
-          "스포츠 이벤트의 광고 재고·브랜드 연계 가능성은 별도 계약, 지역 권리, 광고 상품 구조 확인 후 검토"
-        ],
-        "questions": [
-          "Disney+의 슈퍼볼 LXI 스트리밍 권리와 제공 범위가 한국에도 적용되는가?",
-          "B tv에서 Disney+·ESPN 관련 라이브 스포츠 또는 주문형 콘텐츠를 제공할 수 있는 계약·기술 조건은 무엇인가?",
-          "Disney+ 스포츠 중계에서 광고 삽입, 스폰서십, 시청자 데이터 공유가 가능한 지역과 상품 구조는 무엇인가?"
-        ],
-        "comparison": [
-          {
-            "company": "Amazon",
-            "aspect": "스트리밍 스포츠 콘텐츠의 제공 범위",
-            "detail": "Prime Video는 2026-27 NBA 정규시즌 67경기를 스트리밍한다. Disney+는 슈퍼볼 LXI와 정규시즌 Monday Night Football 두 경기를 제공할 예정이라고 발표했다. 종목과 경기 수·범위가 달라 직접적인 규모 비교는 어렵다.",
-            "evidence_ids": [
-              "mi-5b80871e69b160f1a3-p001",
-              "mi-e5577dde5187375575-p005"
-            ]
-          },
-          {
-            "company": "Amazon",
-            "aspect": "스포츠 중계의 인터랙티브 기능",
-            "detail": "Amazon 자료는 AI 기반 Prime 360 하이라이트와 Yahoo! Sports 연동 개인화 판타지 농구 기능을 제시한다. Disney 자료는 ESPN·ABC 중계 및 영어·스페인어 스트리밍을 설명하지만, 이 발췌에서는 유사한 인터랙티브 기능을 확인할 수 없다.",
-            "evidence_ids": [
-              "mi-5b80871e69b160f1a3-p003",
-              "mi-e5577dde5187375575-p002",
-              "mi-e5577dde5187375575-p005"
-            ]
-          },
-          {
-            "company": "Amazon",
-            "aspect": "데이터·통계 기반 시청 기능",
-            "detail": "NBA와 AWS는 방송을 개선하고 팬이 경기에 더 깊이 참여할 수 있도록 라이브 통계를 제공하는 파트너십을 발표했다. Disney의 선택 문서에서는 슈퍼볼 스트리밍의 라이브 통계 기능이 확인되지 않는다.",
-            "evidence_ids": [
-              "mi-5b80871e69b160f1a3-p004"
-            ]
-          }
-        ],
-        "verification": {
-          "facts_omitted": 2,
-          "comparisons_omitted": 0,
-          "summary_fallback": false,
-          "headline_fallback": false,
-          "interpretation_omitted": false,
-          "btv_options_omitted": 0,
-          "questions_omitted": 0
-        },
-        "generated_at": "2026-10-24T02:29:25.124827+00:00",
-        "model": "gpt-5.6-luna",
-        "source_hash": "fe5ff5da4381a11de5a7966d2e4ecae91e79baded2dfbc8c260fb74d700637df",
-        "context_hashes": {
-          "mi-e5577dde5187375575": "fe5ff5da4381a11de5a7966d2e4ecae91e79baded2dfbc8c260fb74d700637df",
-          "mi-5b80871e69b160f1a3": "baa38c6950155ed542f0ab2a1c12a07707f1c370fa5bb38ae89fba1ea8c1d38c"
-        },
-        "evidence": [
-          {
-            "id": "mi-e5577dde5187375575-p002",
-            "text": "Disney+ and ESPN, in collaboration with the NFL, today announced that Disney+ will livestream Super Bowl LXI on Sunday, Feb. 14, 2027, providing another platform for fans to watch ESPN’s first-ever Super Bowl production. All Disney+ subscribers in the United States can stream the traditional game presentation airing on ESPN and ABC, with Joe Buck , Troy Aikman , Lisa Salters and Laura Rutledge on the call, as well as the Spanish-language telecast on ESPN Deportes.",
-            "locator": "p002",
-            "url": "https://thewaltdisneycompany.com/news/super-bowl-disney-plus/",
-            "title": "Disney+ to Stream Super Bowl LXI, Joining ESPN and ABC to Give Fans More Ways to Watch"
-          },
-          {
-            "id": "mi-e5577dde5187375575-p003",
-            "text": "Outside of the U.S., Disney+ will stream ESPN’s Super Bowl in more than 55 international markets, including Spanish-speaking Latin America, Brazil, the Caribbean, South Africa and Australia/New Zealand. In conjunction, ESPN’s linear platforms will carry the Super Bowl in more than 130 countries and territories.",
-            "locator": "p003",
-            "url": "https://thewaltdisneycompany.com/news/super-bowl-disney-plus/",
-            "title": "Disney+ to Stream Super Bowl LXI, Joining ESPN and ABC to Give Fans More Ways to Watch"
-          },
-          {
-            "id": "mi-e5577dde5187375575-p007",
-            "text": "All of ESPN’s Monday Night Football games and its Super Bowl programming will remain available on the ESPN App in the United States. In addition to the traditional and Spanish-language Super Bowl LXI presentations, the platform will carry the ManningCast with Peyton and Eli on ESPN2 and all other Super Bowl Sunday studio programming. The ESPN App will also carry programming throughout the week leading up to the game, as well as all season long.",
-            "locator": "p007",
-            "url": "https://thewaltdisneycompany.com/news/super-bowl-disney-plus/",
-            "title": "Disney+ to Stream Super Bowl LXI, Joining ESPN and ABC to Give Fans More Ways to Watch"
-          },
-          {
-            "id": "mi-5b80871e69b160f1a3-p001",
-            "text": "Prime Video streams 67 games during the regular season, including the Emirates NBA Cup Championship.",
-            "locator": "p001",
-            "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video",
-            "title": "How to watch the 2026-27 NBA season on Prime Video"
-          },
-          {
-            "id": "mi-e5577dde5187375575-p005",
-            "text": "In addition to Super Bowl LXI, two Monday Night Football regular-season games will be available to Disney+ subscribers in the lead-up to the big game. The first is the Dallas Cowboys at Philadelphia Eagles on Monday, Oct. 26 (Week 7), with a second game to be announced. Both games will continue to air as scheduled on ESPN/ABC and ESPN Deportes, with the option to stream both the English- and Spanish-language broadcasts on Disney+. These add to the expanding roster of domestic and global live sports available on Disney+.",
-            "locator": "p005",
-            "url": "https://thewaltdisneycompany.com/news/super-bowl-disney-plus/",
-            "title": "Disney+ to Stream Super Bowl LXI, Joining ESPN and ABC to Give Fans More Ways to Watch"
-          },
-          {
-            "id": "mi-5b80871e69b160f1a3-p003",
-            "text": "New broadcast features include AI-powered Prime 360 highlights and personalized fantasy basketball integration with Yahoo! Sports.",
-            "locator": "p003",
-            "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video",
-            "title": "How to watch the 2026-27 NBA season on Prime Video"
-          },
-          {
-            "id": "mi-5b80871e69b160f1a3-p004",
-            "text": "NBA and AWS announce a partnership that will enhance broadcasts and provide fans with live stats to help them dive deeper into the game.",
-            "locator": "p004",
-            "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video",
-            "title": "How to watch the 2026-27 NBA season on Prime Video"
-          }
-        ]
-      },
       "image_alt": "",
       "image_source_url": "https://thewaltdisneycompany.com/news/super-bowl-disney-plus/",
       "image_attribution": "디즈니 공식 자료",
@@ -4301,9 +4170,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/09/10/btv-plus-max-2026-kbo-postseason-ticket-event/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-255f40182398aa5f25",
@@ -4372,9 +4241,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/08/20/b-tv-womens-film-festival/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-80a30a5f266d73b1a5",
@@ -5127,7 +4996,7 @@
         }
       ],
       "content_hash": "c2b345f02d73b7330cc03ae0d0a4a354a1091ce21eb936974e40a8821caffcf3",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "아마존 2분기 실적: 프라임 비디오 신작·NBA 시청 성과",
         "summary": "아마존은 회사 전체의 분기 실적과 함께 프라임 비디오의 미디어 성과를 발표했다. 신작 Off Campus의 초기 시청 반응과 NBA 중계 시청 성과를 소개했다.",
@@ -5305,9 +5174,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/07/01/btv-plus-max-all-in-one-ott-subscription/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "source_updated_at": "2026-07-01",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-e0f0c296689441b0ae",
@@ -5411,9 +5280,9 @@
       "image_source_url": "https://news.lguplus.com/22099",
       "image_attribution": "LG유플러스 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "source_updated_at": "2026-06-19",
-      "last_checked_at": "2026-12-14T11:26:03+00:00"
+      "last_checked_at": "2026-12-15T17:29:34+00:00"
     },
     {
       "id": "mi-660f6ebda3c280ab1b",
@@ -5960,7 +5829,7 @@
         }
       ],
       "content_hash": "10f11121079894d5e410635c297e2bd2fe9c2be36687347a7420dfee8c012654",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "아마존 1분기 실적: 넷플릭스 광고 타기팅·NBA 중계",
         "summary": "아마존은 회사 전체의 분기 실적을 발표하며 넷플릭스 광고 구매에 Amazon Audiences를 추가했다고 설명했다. 프라임 비디오의 NBA 플레이인 토너먼트 중계 시청 성과도 함께 소개했다.",
@@ -6373,7 +6242,7 @@
         }
       ],
       "content_hash": "4825da0b4b4b5cddabe6f859cf349400c3e17c6e26260ba335c2060c0cfb356f",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "published_at_source": "official_feed",
       "localization": {
         "title": "Amazon 2025년 주주 서한",
@@ -6476,7 +6345,7 @@
       ],
       "content_hash": "05ac069470d7041d12fa2cd31a7bf06eb3632ffdfb0be9b462915040cb192920",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "versions": [
         {
           "content_hash": "504d2b339cc29a608621f06a549fb39d53e851375fe0edcbe39bce7a1d79c630",
@@ -6563,7 +6432,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-Declines-to-Raise-Offer-for-Warner-Bros-/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "Netflix, Warner Bros. 인수 제안 증액 거부",
         "summary": "Netflix가 Warner Bros.에 대한 제안 금액을 인상하지 않기로 결정했다. Warner Bros. Discovery 이사회가 Paramount Skydance의 최신 제안을 기존 Netflix 합병 계약상 ‘Superior Proposal’로 판단했다는 통지를 받은 데 따른 발표다.",
@@ -6803,7 +6672,7 @@
       ],
       "content_hash": "4a2b8c2217143371b92bc9097abe1eb31059fed756ba2f1ae36438389bc84fc3",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "versions": [
         {
           "content_hash": "8e3908e1efc308b6d1611c3112c14fe94bf0baaad0daad49fac8440701a5157d",
@@ -7028,7 +6897,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/WBD-Files-Definitive-Proxy-Statement-and-Schedules-Special-Meeting-for-March-20-2026-to-Approve-the-WBD-Netflix-Transaction/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "WBD, Netflix 거래 최종 위임장 제출 및 2026년 3월 20일 특별 주주총회 예정",
         "summary": "Warner Bros. Discovery가 Netflix와의 거래 승인을 위한 최종 위임장 설명서를 제출하고 2026년 3월 20일 특별 주주총회를 예정했다. Netflix와 WBD는 미국 DOJ, 주 법무장관, 유럽연합 집행위원회, 영국 CMA 등 경쟁 당국과 규제 절차를 진행 중이라고 밝혔다.",
@@ -7627,7 +7496,7 @@
       ],
       "content_hash": "317445884687100e21d6e4df531c49a79ce80af82bbd250ddf35e1c36f7091f9",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "versions": [
         {
           "content_hash": "5f3f1574ff6ed065c706ddfa634a9ac58e20dfd11ddd04306765dc007e72d50e",
@@ -7798,7 +7667,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-and-Warner-Bros--Discovery-Amend-Agreement-to-All-Cash-Transaction/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "Netflix와 Warner Bros. Discovery, 거래를 전액 현금 방식으로 변경",
         "summary": "Netflix와 Warner Bros. Discovery가 Netflix의 Warner Bros. 인수에 관한 최종 계약을 전액 현금 거래로 수정했다. 변경된 계약은 거래 구조를 단순화하고 WBD 주주에게 가치의 확실성을 높이며 주주 투표 절차를 앞당긴다.",
@@ -7921,8 +7790,8 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-Supports-Warner-Bros--Discovery-Boards-Commitment-to-Merger-Agreement/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "Netflix, Warner Bros. Discovery 이사회의 합병 계약 지지 표명",
         "summary": "Netflix가 Warner Bros. Discovery 이사회의 Netflix 계약 승인 권고를 지지한다고 밝혔다. 양사는 거래와 관련해 SEC 제출 서류와 WBD 주주 대상 위임장·투자설명서 절차를 진행할 예정이다.",
@@ -9202,13 +9071,13 @@
       "title": "How to watch the 2026-27 NBA season on Prime Video",
       "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video",
       "published_at": "2025-08-13",
-      "collected_at": "2026-10-23T11:57:18+00:00",
+      "collected_at": "2026-12-15T17:29:34+00:00",
       "country": "",
       "period": "",
       "source_name": "About Amazon: Entertainment",
       "source_type": "official_announcement",
       "excerpt": "Prime Video streams 67 games during the regular season, including the Emirates NBA Cup Championship.\nThe New York Knicks, Los Angeles Lakers, San Antonio Spurs, and Philadelphia 76ers appear in 10 games each.\nNew broadcast features include AI-powered Prime 360 highlights and personalized fantasy basketball integration with Yahoo! Sports.\nNBA and AWS announce a partnership that will enhance broadcasts and provide fans",
-      "body_text": "Prime Video streams 67 games during the regular season, including the Emirates NBA Cup Championship.\nThe New York Knicks, Los Angeles Lakers, San Antonio Spurs, and Philadelphia 76ers appear in 10 games each.\nNew broadcast features include AI-powered Prime 360 highlights and personalized fantasy basketball integration with Yahoo! Sports.\nNBA and AWS announce a partnership that will enhance broadcasts and provide fans with live stats to help them dive deeper into the game.\nFriday, October 23: New York Knicks at Boston Celtics—7 p.m.\nFriday, October 23: Houston Rockets at San Antonio Spurs—9:30 p.m.\nFriday, October 30: New York Knicks at Philadelphia 76ers—7:30 p.m.\nFriday, October 30: Los Angeles Lakers at Golden State Warriors—10 p.m.\nFriday, November 6: Philadelphia 76ers at Cleveland Cavaliers—7:30 p.m.\nFriday, November 6: Portland Trail Blazers at Los Angeles Lakers—10 p.m.\nFriday, November 13: New York Knicks at Indiana Pacers—7 p.m.\nFriday, November 13: Golden State Warriors at San Antonio Spurs—9:30 p.m.\nFriday, November 20: Toronto Raptors at Detroit Pistons—7:30 p.m.\nFriday, November 20: Houston Rockets at Denver Nuggets—10 p.m.\nFriday, November 27: Miami Heat at New York Knicks—7 p.m.\nFriday, November 27: Los Angeles Lakers at San Antonio Spurs—9:30 p.m.\nFriday, December 4 (Emirates NBA Cup knockout stage): TBD at TBD\nSaturday, December 5 (Emirates NBA Cup knockout stage): TBD at TBD\nTuesday, December 8 (Emirates NBA Cup knockout stage): TBD at TBD\nFriday, December 11 (Emirates NBA Cup championship game): TBD at TBD\nFriday, December 18: Los Angeles Clippers at Miami Heat—7 p.m.\nWednesday, December 23: Houston Rockets at Philadelphia 76ers—7:30 p.m.\nWednesday, December 23: Denver Nuggets at Los Angeles Lakers—10 p.m.\nThursday, December 31: Denver Nuggets at Minnesota Timberwolves—4 p.m.\nThursday, January 7: Minnesota Timberwolves at Toronto Raptors—7:30 p.m.\nThursday, January 7: Boston Celtics at Los Angeles Lakers—10 p.m.\nThursday, January 14 (Paris game): New Orleans Pelicans at San Antonio Spurs—2 p.m.\nSunday, January 17 (Manchester game): San Antonio Spurs at New Orleans Pelicans—10:30 a.m.\nThursday, January 21: Philadelphia 76ers at Boston Celtics—7:30 p.m.\nThursday, January 21: Los Angeles Lakers at Golden State Warriors—10 p.m.\nThursday, January 28: Atlanta Hawks at New York Knicks—7 p.m.\nThursday, January 28: Miami Heat at Milwaukee Bucks—9:30 p.m.\nThursday, February 4: Boston Celtics at Charlotte Hornets—7:30 p.m.\nThursday, February 4: Dallas Mavericks at Denver Nuggets—10 p.m.\nFriday, February 5: Detroit Pistons at Philadelphia 76ers—7 p.m.\nFriday, February 5: Indiana Pacers at Oklahoma City Thunder—9:30 p.m.\nSaturday, February 6: Miami Heat at Minnesota Timberwolves—3 p.m.\nSaturday, February 6: Portland Trail Blazers at Memphis Grizzlies—5:30 p.m.\nThursday, February 11: New York Knicks at Philadelphia 76ers—7 p.m.\nThursday, February 11: San Antonio Spurs at Oklahoma City Thunder—9:30 p.m.\nFriday, February 12: Minnesota Timberwolves at Boston Celtics—8 p.m.\nSaturday, February 13: Dallas Mavericks at Charlotte Hornets—3 p.m.\nSaturday, February 13: Philadelphia 76ers at Oklahoma City Thunder—5:30 p.m.\nThursday, February 18: San Antonio Spurs at Minnesota Timberwolves—7:30 p.m.\nThursday, February 18: Houston Rockets at Los Angeles Lakers—10 p.m.\nThursday, February 25: Oklahoma City Thunder at New York Knicks—7:30 p.m.\nThursday, February 25: Dallas Mavericks at Golden State Warriors—10 p.m.\nSaturday, February 27: Washington Wizards at Utah Jazz—3 p.m.\nSaturday, February 27: Oklahoma City Thunder at Detroit Pistons—5:30 p.m.\nThursday, March 4: Los Angeles Lakers at Philadelphia 76ers—7 p.m.\nThursday, March 4: New York Knicks at Dallas Mavericks—9:30 p.m.\nSaturday, March 6: Indiana Pacers at Miami Heat—3 p.m.\nSaturday, March 6: Atlanta Hawks at Cleveland Cavaliers—5:30 p.m.\nThursday, March 11: Philadelphia 76ers at San Antonio Spurs—7:30 p.m.\nThursday, March 11: New York Knicks at Los Angeles Lakers—10 p.m.\nFriday, March 12: Oklahoma City Thunder at Boston Celtics—7:30 p.m.\nFriday, March 12: Golden State Warriors at Denver Nuggets—10 p.m.\nSaturday, March 13: Orlando Magic at Atlanta Hawks—3 p.m.\nSaturday, March 13: Indiana Pacers at Houston Rockets—5:30 p.m.\nSaturday, March 27: San Antonio Spurs at Detroit Pistons—3 p.m.\nThursday, April 1: Boston Celtics at Cleveland Cavaliers—7 p.m.\nThursday, April 1: Los Angeles Lakers at Oklahoma City Thunder—9:30 p.m.\nFriday, April 2: Golden State Warriors at Minnesota Timberwolves—7:30 p.m.\nFriday, April 2: Denver Nuggets at Phoenix Suns—10 p.m.",
+      "body_text": "Prime Video streams 67 games during the regular season, including the Emirates NBA Cup Championship.\nThe New York Knicks, Los Angeles Lakers, San Antonio Spurs, and Philadelphia 76ers appear in 10 games each.\nNew broadcast features include AI-powered Prime 360 highlights and personalized fantasy basketball integration with Yahoo! Sports.\nNBA and AWS announce a partnership that will enhance broadcasts and provide fans with live stats to help them dive deeper into the game.\nFriday, October 23: New York Knicks at Boston Celtics—7 p.m.\nFriday, October 23: Houston Rockets at San Antonio Spurs—9:30 p.m.\nFriday, October 30: New York Knicks at Philadelphia 76ers—7:30 p.m.\nFriday, October 30: Los Angeles Lakers at Golden State Warriors—10 p.m.\nFriday, November 6: Philadelphia 76ers at Cleveland Cavaliers—7:30 p.m.\nFriday, November 6: Portland Trail Blazers at Los Angeles Lakers—10 p.m.\nFriday, November 13: New York Knicks at Indiana Pacers—7 p.m.\nFriday, November 13: Golden State Warriors at San Antonio Spurs—9:30 p.m.\nFriday, November 20: Toronto Raptors at Detroit Pistons—7:30 p.m.\nFriday, November 20: Houston Rockets at Denver Nuggets—10 p.m.\nFriday, November 27: Miami Heat at New York Knicks—7 p.m.\nFriday, November 27: Los Angeles Lakers at San Antonio Spurs—9:30 p.m.\nFriday, December 4 (Emirates NBA Cup knockout stage): Philadelphia 76ers at Atlanta Hawks—7:00 p.m.\nFriday, December 4 (Emirates NBA Cup knockout stage): San Antonio Spurs at Dallas Mavericks—9:30 p.m.\nSaturday, December 5 (Emirates NBA Cup knockout stage): Boston Celtics at Detroit Pistons—7:30 p.m.\nSaturday, December 5 (Emirates NBA Cup knockout stage): Memphis Grizzlies at Portland Trail Blazers—10:00 p.m.\nTuesday, December 8 (Emirates NBA Cup knockout stage): Boston Celtics at Atlanta Hawks—7:00 p.m.\nTuesday, December 8 (Emirates NBA Cup knockout stage): San Antonio Spurs at Memphis Grizzlies—9:30 p.m.\nFriday, December 11 (Emirates NBA Cup championship game): San Antonio Spurs vs Boston Celtics—7:00 p.m.\nFriday, December 18: Los Angeles Clippers at Miami Heat—7 p.m.\nWednesday, December 23: Houston Rockets at Philadelphia 76ers—7:30 p.m.\nWednesday, December 23: Denver Nuggets at Los Angeles Lakers—10 p.m.\nThursday, December 31: Denver Nuggets at Minnesota Timberwolves—4 p.m.\nThursday, January 7: Minnesota Timberwolves at Toronto Raptors—7:30 p.m.\nThursday, January 7: Boston Celtics at Los Angeles Lakers—10 p.m.\nThursday, January 14 (Paris game): New Orleans Pelicans at San Antonio Spurs—2 p.m.\nSunday, January 17 (Manchester game): San Antonio Spurs at New Orleans Pelicans—10:30 a.m.\nThursday, January 21: Philadelphia 76ers at Boston Celtics—7:30 p.m.\nThursday, January 21: Los Angeles Lakers at Golden State Warriors—10 p.m.\nThursday, January 28: Atlanta Hawks at New York Knicks—7 p.m.\nThursday, January 28: Miami Heat at Milwaukee Bucks—9:30 p.m.\nThursday, February 4: Boston Celtics at Charlotte Hornets—7:30 p.m.\nThursday, February 4: Dallas Mavericks at Denver Nuggets—10 p.m.\nFriday, February 5: Detroit Pistons at Philadelphia 76ers—7 p.m.\nFriday, February 5: Indiana Pacers at Oklahoma City Thunder—9:30 p.m.\nSaturday, February 6: Miami Heat at Minnesota Timberwolves—3 p.m.\nSaturday, February 6: Portland Trail Blazers at Memphis Grizzlies—5:30 p.m.\nThursday, February 11: New York Knicks at Philadelphia 76ers—7 p.m.\nThursday, February 11: San Antonio Spurs at Oklahoma City Thunder—9:30 p.m.\nFriday, February 12: Minnesota Timberwolves at Boston Celtics—8 p.m.\nSaturday, February 13: Dallas Mavericks at Charlotte Hornets—3 p.m.\nSaturday, February 13: Philadelphia 76ers at Oklahoma City Thunder—5:30 p.m.\nThursday, February 18: San Antonio Spurs at Minnesota Timberwolves—7:30 p.m.\nThursday, February 18: Houston Rockets at Los Angeles Lakers—10 p.m.\nThursday, February 25: Oklahoma City Thunder at New York Knicks—7:30 p.m.\nThursday, February 25: Dallas Mavericks at Golden State Warriors—10 p.m.\nSaturday, February 27: Washington Wizards at Utah Jazz—3 p.m.\nSaturday, February 27: Oklahoma City Thunder at Detroit Pistons—5:30 p.m.\nThursday, March 4: Los Angeles Lakers at Philadelphia 76ers—7 p.m.\nThursday, March 4: New York Knicks at Dallas Mavericks—9:30 p.m.\nSaturday, March 6: Indiana Pacers at Miami Heat—3 p.m.\nSaturday, March 6: Atlanta Hawks at Cleveland Cavaliers—5:30 p.m.\nThursday, March 11: Philadelphia 76ers at San Antonio Spurs—7:30 p.m.\nThursday, March 11: New York Knicks at Los Angeles Lakers—10 p.m.\nFriday, March 12: Oklahoma City Thunder at Boston Celtics—7:30 p.m.\nFriday, March 12: Golden State Warriors at Denver Nuggets—10 p.m.\nSaturday, March 13: Orlando Magic at Atlanta Hawks—3 p.m.\nSaturday, March 13: Indiana Pacers at Houston Rockets—5:30 p.m.\nSaturday, March 27: San Antonio Spurs at Detroit Pistons—3 p.m.\nThursday, April 1: Boston Celtics at Cleveland Cavaliers—7 p.m.",
       "image_url": "https://assets.aboutamazon.com/dims4/default/22401e4/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Ffc%2F42%2F865e84524c3fb5f23814f662da69%2Funtitled-13-august-2026-at-14-04-48.png",
       "evidence": [
         {
@@ -9309,309 +9178,703 @@
         },
         {
           "id": "mi-5b80871e69b160f1a3-p017",
-          "text": "Friday, December 4 (Emirates NBA Cup knockout stage): TBD at TBD",
+          "text": "Friday, December 4 (Emirates NBA Cup knockout stage): Philadelphia 76ers at Atlanta Hawks—7:00 p.m.",
           "locator": "p017",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p018",
-          "text": "Saturday, December 5 (Emirates NBA Cup knockout stage): TBD at TBD",
+          "text": "Friday, December 4 (Emirates NBA Cup knockout stage): San Antonio Spurs at Dallas Mavericks—9:30 p.m.",
           "locator": "p018",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p019",
-          "text": "Tuesday, December 8 (Emirates NBA Cup knockout stage): TBD at TBD",
+          "text": "Saturday, December 5 (Emirates NBA Cup knockout stage): Boston Celtics at Detroit Pistons—7:30 p.m.",
           "locator": "p019",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p020",
-          "text": "Friday, December 11 (Emirates NBA Cup championship game): TBD at TBD",
+          "text": "Saturday, December 5 (Emirates NBA Cup knockout stage): Memphis Grizzlies at Portland Trail Blazers—10:00 p.m.",
           "locator": "p020",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p021",
-          "text": "Friday, December 18: Los Angeles Clippers at Miami Heat—7 p.m.",
+          "text": "Tuesday, December 8 (Emirates NBA Cup knockout stage): Boston Celtics at Atlanta Hawks—7:00 p.m.",
           "locator": "p021",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p022",
-          "text": "Wednesday, December 23: Houston Rockets at Philadelphia 76ers—7:30 p.m.",
+          "text": "Tuesday, December 8 (Emirates NBA Cup knockout stage): San Antonio Spurs at Memphis Grizzlies—9:30 p.m.",
           "locator": "p022",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p023",
-          "text": "Wednesday, December 23: Denver Nuggets at Los Angeles Lakers—10 p.m.",
+          "text": "Friday, December 11 (Emirates NBA Cup championship game): San Antonio Spurs vs Boston Celtics—7:00 p.m.",
           "locator": "p023",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p024",
-          "text": "Thursday, December 31: Denver Nuggets at Minnesota Timberwolves—4 p.m.",
+          "text": "Friday, December 18: Los Angeles Clippers at Miami Heat—7 p.m.",
           "locator": "p024",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p025",
-          "text": "Thursday, January 7: Minnesota Timberwolves at Toronto Raptors—7:30 p.m.",
+          "text": "Wednesday, December 23: Houston Rockets at Philadelphia 76ers—7:30 p.m.",
           "locator": "p025",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p026",
-          "text": "Thursday, January 7: Boston Celtics at Los Angeles Lakers—10 p.m.",
+          "text": "Wednesday, December 23: Denver Nuggets at Los Angeles Lakers—10 p.m.",
           "locator": "p026",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p027",
-          "text": "Thursday, January 14 (Paris game): New Orleans Pelicans at San Antonio Spurs—2 p.m.",
+          "text": "Thursday, December 31: Denver Nuggets at Minnesota Timberwolves—4 p.m.",
           "locator": "p027",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p028",
-          "text": "Sunday, January 17 (Manchester game): San Antonio Spurs at New Orleans Pelicans—10:30 a.m.",
+          "text": "Thursday, January 7: Minnesota Timberwolves at Toronto Raptors—7:30 p.m.",
           "locator": "p028",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p029",
-          "text": "Thursday, January 21: Philadelphia 76ers at Boston Celtics—7:30 p.m.",
+          "text": "Thursday, January 7: Boston Celtics at Los Angeles Lakers—10 p.m.",
           "locator": "p029",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p030",
-          "text": "Thursday, January 21: Los Angeles Lakers at Golden State Warriors—10 p.m.",
+          "text": "Thursday, January 14 (Paris game): New Orleans Pelicans at San Antonio Spurs—2 p.m.",
           "locator": "p030",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p031",
-          "text": "Thursday, January 28: Atlanta Hawks at New York Knicks—7 p.m.",
+          "text": "Sunday, January 17 (Manchester game): San Antonio Spurs at New Orleans Pelicans—10:30 a.m.",
           "locator": "p031",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p032",
-          "text": "Thursday, January 28: Miami Heat at Milwaukee Bucks—9:30 p.m.",
+          "text": "Thursday, January 21: Philadelphia 76ers at Boston Celtics—7:30 p.m.",
           "locator": "p032",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p033",
-          "text": "Thursday, February 4: Boston Celtics at Charlotte Hornets—7:30 p.m.",
+          "text": "Thursday, January 21: Los Angeles Lakers at Golden State Warriors—10 p.m.",
           "locator": "p033",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p034",
-          "text": "Thursday, February 4: Dallas Mavericks at Denver Nuggets—10 p.m.",
+          "text": "Thursday, January 28: Atlanta Hawks at New York Knicks—7 p.m.",
           "locator": "p034",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p035",
-          "text": "Friday, February 5: Detroit Pistons at Philadelphia 76ers—7 p.m.",
+          "text": "Thursday, January 28: Miami Heat at Milwaukee Bucks—9:30 p.m.",
           "locator": "p035",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p036",
-          "text": "Friday, February 5: Indiana Pacers at Oklahoma City Thunder—9:30 p.m.",
+          "text": "Thursday, February 4: Boston Celtics at Charlotte Hornets—7:30 p.m.",
           "locator": "p036",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p037",
-          "text": "Saturday, February 6: Miami Heat at Minnesota Timberwolves—3 p.m.",
+          "text": "Thursday, February 4: Dallas Mavericks at Denver Nuggets—10 p.m.",
           "locator": "p037",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p038",
-          "text": "Saturday, February 6: Portland Trail Blazers at Memphis Grizzlies—5:30 p.m.",
+          "text": "Friday, February 5: Detroit Pistons at Philadelphia 76ers—7 p.m.",
           "locator": "p038",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p039",
-          "text": "Thursday, February 11: New York Knicks at Philadelphia 76ers—7 p.m.",
+          "text": "Friday, February 5: Indiana Pacers at Oklahoma City Thunder—9:30 p.m.",
           "locator": "p039",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p040",
-          "text": "Thursday, February 11: San Antonio Spurs at Oklahoma City Thunder—9:30 p.m.",
+          "text": "Saturday, February 6: Miami Heat at Minnesota Timberwolves—3 p.m.",
           "locator": "p040",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p041",
-          "text": "Friday, February 12: Minnesota Timberwolves at Boston Celtics—8 p.m.",
+          "text": "Saturday, February 6: Portland Trail Blazers at Memphis Grizzlies—5:30 p.m.",
           "locator": "p041",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p042",
-          "text": "Saturday, February 13: Dallas Mavericks at Charlotte Hornets—3 p.m.",
+          "text": "Thursday, February 11: New York Knicks at Philadelphia 76ers—7 p.m.",
           "locator": "p042",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p043",
-          "text": "Saturday, February 13: Philadelphia 76ers at Oklahoma City Thunder—5:30 p.m.",
+          "text": "Thursday, February 11: San Antonio Spurs at Oklahoma City Thunder—9:30 p.m.",
           "locator": "p043",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p044",
-          "text": "Thursday, February 18: San Antonio Spurs at Minnesota Timberwolves—7:30 p.m.",
+          "text": "Friday, February 12: Minnesota Timberwolves at Boston Celtics—8 p.m.",
           "locator": "p044",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p045",
-          "text": "Thursday, February 18: Houston Rockets at Los Angeles Lakers—10 p.m.",
+          "text": "Saturday, February 13: Dallas Mavericks at Charlotte Hornets—3 p.m.",
           "locator": "p045",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p046",
-          "text": "Thursday, February 25: Oklahoma City Thunder at New York Knicks—7:30 p.m.",
+          "text": "Saturday, February 13: Philadelphia 76ers at Oklahoma City Thunder—5:30 p.m.",
           "locator": "p046",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p047",
-          "text": "Thursday, February 25: Dallas Mavericks at Golden State Warriors—10 p.m.",
+          "text": "Thursday, February 18: San Antonio Spurs at Minnesota Timberwolves—7:30 p.m.",
           "locator": "p047",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p048",
-          "text": "Saturday, February 27: Washington Wizards at Utah Jazz—3 p.m.",
+          "text": "Thursday, February 18: Houston Rockets at Los Angeles Lakers—10 p.m.",
           "locator": "p048",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p049",
-          "text": "Saturday, February 27: Oklahoma City Thunder at Detroit Pistons—5:30 p.m.",
+          "text": "Thursday, February 25: Oklahoma City Thunder at New York Knicks—7:30 p.m.",
           "locator": "p049",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p050",
-          "text": "Thursday, March 4: Los Angeles Lakers at Philadelphia 76ers—7 p.m.",
+          "text": "Thursday, February 25: Dallas Mavericks at Golden State Warriors—10 p.m.",
           "locator": "p050",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p051",
-          "text": "Thursday, March 4: New York Knicks at Dallas Mavericks—9:30 p.m.",
+          "text": "Saturday, February 27: Washington Wizards at Utah Jazz—3 p.m.",
           "locator": "p051",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p052",
-          "text": "Saturday, March 6: Indiana Pacers at Miami Heat—3 p.m.",
+          "text": "Saturday, February 27: Oklahoma City Thunder at Detroit Pistons—5:30 p.m.",
           "locator": "p052",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p053",
-          "text": "Saturday, March 6: Atlanta Hawks at Cleveland Cavaliers—5:30 p.m.",
+          "text": "Thursday, March 4: Los Angeles Lakers at Philadelphia 76ers—7 p.m.",
           "locator": "p053",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p054",
-          "text": "Thursday, March 11: Philadelphia 76ers at San Antonio Spurs—7:30 p.m.",
+          "text": "Thursday, March 4: New York Knicks at Dallas Mavericks—9:30 p.m.",
           "locator": "p054",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p055",
-          "text": "Thursday, March 11: New York Knicks at Los Angeles Lakers—10 p.m.",
+          "text": "Saturday, March 6: Indiana Pacers at Miami Heat—3 p.m.",
           "locator": "p055",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p056",
-          "text": "Friday, March 12: Oklahoma City Thunder at Boston Celtics—7:30 p.m.",
+          "text": "Saturday, March 6: Atlanta Hawks at Cleveland Cavaliers—5:30 p.m.",
           "locator": "p056",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p057",
-          "text": "Friday, March 12: Golden State Warriors at Denver Nuggets—10 p.m.",
+          "text": "Thursday, March 11: Philadelphia 76ers at San Antonio Spurs—7:30 p.m.",
           "locator": "p057",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p058",
-          "text": "Saturday, March 13: Orlando Magic at Atlanta Hawks—3 p.m.",
+          "text": "Thursday, March 11: New York Knicks at Los Angeles Lakers—10 p.m.",
           "locator": "p058",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p059",
-          "text": "Saturday, March 13: Indiana Pacers at Houston Rockets—5:30 p.m.",
+          "text": "Friday, March 12: Oklahoma City Thunder at Boston Celtics—7:30 p.m.",
           "locator": "p059",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p060",
-          "text": "Saturday, March 27: San Antonio Spurs at Detroit Pistons—3 p.m.",
+          "text": "Friday, March 12: Golden State Warriors at Denver Nuggets—10 p.m.",
           "locator": "p060",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p061",
-          "text": "Thursday, April 1: Boston Celtics at Cleveland Cavaliers—7 p.m.",
+          "text": "Saturday, March 13: Orlando Magic at Atlanta Hawks—3 p.m.",
           "locator": "p061",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p062",
-          "text": "Thursday, April 1: Los Angeles Lakers at Oklahoma City Thunder—9:30 p.m.",
+          "text": "Saturday, March 13: Indiana Pacers at Houston Rockets—5:30 p.m.",
           "locator": "p062",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p063",
-          "text": "Friday, April 2: Golden State Warriors at Minnesota Timberwolves—7:30 p.m.",
+          "text": "Saturday, March 27: San Antonio Spurs at Detroit Pistons—3 p.m.",
           "locator": "p063",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         },
         {
           "id": "mi-5b80871e69b160f1a3-p064",
-          "text": "Friday, April 2: Denver Nuggets at Phoenix Suns—10 p.m.",
+          "text": "Thursday, April 1: Boston Celtics at Cleveland Cavaliers—7 p.m.",
           "locator": "p064",
           "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
         }
       ],
-      "content_hash": "baa38c6950155ed542f0ab2a1c12a07707f1c370fa5bb38ae89fba1ea8c1d38c",
-      "source_updated_at": "2026-10-14",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "content_hash": "b2318f4ef9d16d482c73f5876d932a97a5249edaef76e6a1e850aafd6ad2a852",
       "image_alt": "",
       "image_source_url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video",
       "image_attribution": "아마존 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
-      "localization": {
-        "title": "Prime Video에서 2026-27 NBA 시즌 시청 방법",
-        "summary": "Prime Video는 정규 시즌 67경기를 중계하며 Emirates NBA Cup Championship도 포함한다. AI 기반 Prime 360 하이라이트, Yahoo! Sports와 연동한 맞춤형 판타지 농구 기능이 도입되고, NBA와 AWS는 실시간 통계 제공을 위한 파트너십을 발표했다.",
-        "source_hash": "baa38c6950155ed542f0ab2a1c12a07707f1c370fa5bb38ae89fba1ea8c1d38c",
-        "generated_at": "2026-10-24T09:18:27+00:00",
-        "model": "gpt-5.6-luna",
-        "language": "ko"
-      }
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
+      "source_updated_at": "2026-10-14",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
+      "versions": [
+        {
+          "content_hash": "baa38c6950155ed542f0ab2a1c12a07707f1c370fa5bb38ae89fba1ea8c1d38c",
+          "title": "How to watch the 2026-27 NBA season on Prime Video",
+          "published_at": "2025-08-13",
+          "collected_at": "2026-10-23T11:57:18+00:00",
+          "evidence": [
+            {
+              "id": "mi-5b80871e69b160f1a3-p001",
+              "text": "Prime Video streams 67 games during the regular season, including the Emirates NBA Cup Championship.",
+              "locator": "p001",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p002",
+              "text": "The New York Knicks, Los Angeles Lakers, San Antonio Spurs, and Philadelphia 76ers appear in 10 games each.",
+              "locator": "p002",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p003",
+              "text": "New broadcast features include AI-powered Prime 360 highlights and personalized fantasy basketball integration with Yahoo! Sports.",
+              "locator": "p003",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p004",
+              "text": "NBA and AWS announce a partnership that will enhance broadcasts and provide fans with live stats to help them dive deeper into the game.",
+              "locator": "p004",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p005",
+              "text": "Friday, October 23: New York Knicks at Boston Celtics—7 p.m.",
+              "locator": "p005",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p006",
+              "text": "Friday, October 23: Houston Rockets at San Antonio Spurs—9:30 p.m.",
+              "locator": "p006",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p007",
+              "text": "Friday, October 30: New York Knicks at Philadelphia 76ers—7:30 p.m.",
+              "locator": "p007",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p008",
+              "text": "Friday, October 30: Los Angeles Lakers at Golden State Warriors—10 p.m.",
+              "locator": "p008",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p009",
+              "text": "Friday, November 6: Philadelphia 76ers at Cleveland Cavaliers—7:30 p.m.",
+              "locator": "p009",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p010",
+              "text": "Friday, November 6: Portland Trail Blazers at Los Angeles Lakers—10 p.m.",
+              "locator": "p010",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p011",
+              "text": "Friday, November 13: New York Knicks at Indiana Pacers—7 p.m.",
+              "locator": "p011",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p012",
+              "text": "Friday, November 13: Golden State Warriors at San Antonio Spurs—9:30 p.m.",
+              "locator": "p012",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p013",
+              "text": "Friday, November 20: Toronto Raptors at Detroit Pistons—7:30 p.m.",
+              "locator": "p013",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p014",
+              "text": "Friday, November 20: Houston Rockets at Denver Nuggets—10 p.m.",
+              "locator": "p014",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p015",
+              "text": "Friday, November 27: Miami Heat at New York Knicks—7 p.m.",
+              "locator": "p015",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p016",
+              "text": "Friday, November 27: Los Angeles Lakers at San Antonio Spurs—9:30 p.m.",
+              "locator": "p016",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p017",
+              "text": "Friday, December 4 (Emirates NBA Cup knockout stage): TBD at TBD",
+              "locator": "p017",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p018",
+              "text": "Saturday, December 5 (Emirates NBA Cup knockout stage): TBD at TBD",
+              "locator": "p018",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p019",
+              "text": "Tuesday, December 8 (Emirates NBA Cup knockout stage): TBD at TBD",
+              "locator": "p019",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p020",
+              "text": "Friday, December 11 (Emirates NBA Cup championship game): TBD at TBD",
+              "locator": "p020",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p021",
+              "text": "Friday, December 18: Los Angeles Clippers at Miami Heat—7 p.m.",
+              "locator": "p021",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p022",
+              "text": "Wednesday, December 23: Houston Rockets at Philadelphia 76ers—7:30 p.m.",
+              "locator": "p022",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p023",
+              "text": "Wednesday, December 23: Denver Nuggets at Los Angeles Lakers—10 p.m.",
+              "locator": "p023",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p024",
+              "text": "Thursday, December 31: Denver Nuggets at Minnesota Timberwolves—4 p.m.",
+              "locator": "p024",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p025",
+              "text": "Thursday, January 7: Minnesota Timberwolves at Toronto Raptors—7:30 p.m.",
+              "locator": "p025",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p026",
+              "text": "Thursday, January 7: Boston Celtics at Los Angeles Lakers—10 p.m.",
+              "locator": "p026",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p027",
+              "text": "Thursday, January 14 (Paris game): New Orleans Pelicans at San Antonio Spurs—2 p.m.",
+              "locator": "p027",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p028",
+              "text": "Sunday, January 17 (Manchester game): San Antonio Spurs at New Orleans Pelicans—10:30 a.m.",
+              "locator": "p028",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p029",
+              "text": "Thursday, January 21: Philadelphia 76ers at Boston Celtics—7:30 p.m.",
+              "locator": "p029",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p030",
+              "text": "Thursday, January 21: Los Angeles Lakers at Golden State Warriors—10 p.m.",
+              "locator": "p030",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p031",
+              "text": "Thursday, January 28: Atlanta Hawks at New York Knicks—7 p.m.",
+              "locator": "p031",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p032",
+              "text": "Thursday, January 28: Miami Heat at Milwaukee Bucks—9:30 p.m.",
+              "locator": "p032",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p033",
+              "text": "Thursday, February 4: Boston Celtics at Charlotte Hornets—7:30 p.m.",
+              "locator": "p033",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p034",
+              "text": "Thursday, February 4: Dallas Mavericks at Denver Nuggets—10 p.m.",
+              "locator": "p034",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p035",
+              "text": "Friday, February 5: Detroit Pistons at Philadelphia 76ers—7 p.m.",
+              "locator": "p035",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p036",
+              "text": "Friday, February 5: Indiana Pacers at Oklahoma City Thunder—9:30 p.m.",
+              "locator": "p036",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p037",
+              "text": "Saturday, February 6: Miami Heat at Minnesota Timberwolves—3 p.m.",
+              "locator": "p037",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p038",
+              "text": "Saturday, February 6: Portland Trail Blazers at Memphis Grizzlies—5:30 p.m.",
+              "locator": "p038",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p039",
+              "text": "Thursday, February 11: New York Knicks at Philadelphia 76ers—7 p.m.",
+              "locator": "p039",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p040",
+              "text": "Thursday, February 11: San Antonio Spurs at Oklahoma City Thunder—9:30 p.m.",
+              "locator": "p040",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p041",
+              "text": "Friday, February 12: Minnesota Timberwolves at Boston Celtics—8 p.m.",
+              "locator": "p041",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p042",
+              "text": "Saturday, February 13: Dallas Mavericks at Charlotte Hornets—3 p.m.",
+              "locator": "p042",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p043",
+              "text": "Saturday, February 13: Philadelphia 76ers at Oklahoma City Thunder—5:30 p.m.",
+              "locator": "p043",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p044",
+              "text": "Thursday, February 18: San Antonio Spurs at Minnesota Timberwolves—7:30 p.m.",
+              "locator": "p044",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p045",
+              "text": "Thursday, February 18: Houston Rockets at Los Angeles Lakers—10 p.m.",
+              "locator": "p045",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p046",
+              "text": "Thursday, February 25: Oklahoma City Thunder at New York Knicks—7:30 p.m.",
+              "locator": "p046",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p047",
+              "text": "Thursday, February 25: Dallas Mavericks at Golden State Warriors—10 p.m.",
+              "locator": "p047",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p048",
+              "text": "Saturday, February 27: Washington Wizards at Utah Jazz—3 p.m.",
+              "locator": "p048",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p049",
+              "text": "Saturday, February 27: Oklahoma City Thunder at Detroit Pistons—5:30 p.m.",
+              "locator": "p049",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p050",
+              "text": "Thursday, March 4: Los Angeles Lakers at Philadelphia 76ers—7 p.m.",
+              "locator": "p050",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p051",
+              "text": "Thursday, March 4: New York Knicks at Dallas Mavericks—9:30 p.m.",
+              "locator": "p051",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p052",
+              "text": "Saturday, March 6: Indiana Pacers at Miami Heat—3 p.m.",
+              "locator": "p052",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p053",
+              "text": "Saturday, March 6: Atlanta Hawks at Cleveland Cavaliers—5:30 p.m.",
+              "locator": "p053",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p054",
+              "text": "Thursday, March 11: Philadelphia 76ers at San Antonio Spurs—7:30 p.m.",
+              "locator": "p054",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p055",
+              "text": "Thursday, March 11: New York Knicks at Los Angeles Lakers—10 p.m.",
+              "locator": "p055",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p056",
+              "text": "Friday, March 12: Oklahoma City Thunder at Boston Celtics—7:30 p.m.",
+              "locator": "p056",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p057",
+              "text": "Friday, March 12: Golden State Warriors at Denver Nuggets—10 p.m.",
+              "locator": "p057",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p058",
+              "text": "Saturday, March 13: Orlando Magic at Atlanta Hawks—3 p.m.",
+              "locator": "p058",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p059",
+              "text": "Saturday, March 13: Indiana Pacers at Houston Rockets—5:30 p.m.",
+              "locator": "p059",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p060",
+              "text": "Saturday, March 27: San Antonio Spurs at Detroit Pistons—3 p.m.",
+              "locator": "p060",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p061",
+              "text": "Thursday, April 1: Boston Celtics at Cleveland Cavaliers—7 p.m.",
+              "locator": "p061",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p062",
+              "text": "Thursday, April 1: Los Angeles Lakers at Oklahoma City Thunder—9:30 p.m.",
+              "locator": "p062",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p063",
+              "text": "Friday, April 2: Golden State Warriors at Minnesota Timberwolves—7:30 p.m.",
+              "locator": "p063",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            },
+            {
+              "id": "mi-5b80871e69b160f1a3-p064",
+              "text": "Friday, April 2: Denver Nuggets at Phoenix Suns—10 p.m.",
+              "locator": "p064",
+              "url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video"
+            }
+          ],
+          "localization": {
+            "title": "Prime Video에서 2026-27 NBA 시즌 시청 방법",
+            "summary": "Prime Video는 정규 시즌 67경기를 중계하며 Emirates NBA Cup Championship도 포함한다. AI 기반 Prime 360 하이라이트, Yahoo! Sports와 연동한 맞춤형 판타지 농구 기능이 도입되고, NBA와 AWS는 실시간 통계 제공을 위한 파트너십을 발표했다.",
+            "source_hash": "baa38c6950155ed542f0ab2a1c12a07707f1c370fa5bb38ae89fba1ea8c1d38c",
+            "generated_at": "2026-10-24T09:18:27+00:00",
+            "model": "gpt-5.6-luna",
+            "language": "ko"
+          }
+        }
+      ]
     },
     {
       "id": "mi-97f6f828617fbae69f",
@@ -9621,13 +9884,13 @@
       "title": "How to watch the NBA, NFL, and more live sports on Prime Video",
       "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video",
       "published_at": "2024-08-22",
-      "collected_at": "2026-12-12T12:52:52+00:00",
+      "collected_at": "2026-12-15T17:29:34+00:00",
       "country": "",
       "period": "",
       "source_name": "About Amazon: Entertainment",
       "source_type": "official_announcement",
       "excerpt": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.\nThursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.\nPrime Video will exclusively stream three Duke men's basketball games and three Arizona men's basketball games as part of a multiyear agreement.\nEsther McGregor and Emilio Sakraya will st",
-      "body_text": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.\nThursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.\nPrime Video will exclusively stream three Duke men's basketball games and three Arizona men's basketball games as part of a multiyear agreement.\nEsther McGregor and Emilio Sakraya will star in Amazon MGM Studios’ series adaptation of the fantasy novels by Rebecca Yarros.\nPrime Video is streaming 17 NFL games this season, including on Black Friday, Christmas Eve, New Year's Eve, and a Wild Card matchup.\nPrime Video’s new studio features two floors, thousands of LED screens, and a regulation half-court set-up.\nThe live-action film adaptation of the classic 1980s toy brand stars Nicholas Galitzine as He-Man.\nWednesday, November 25 at 7 p.m. ET : Duke vs. UConn at T-Mobile Arena in Las Vegas\nMonday, December 21 at 7 p.m. ET : Duke vs. Texas Tech at Madison Square Garden in New York City\nSaturday, February 20, 2027 at 8 p.m. ET : Duke vs. Gonzaga at Little Caesars Arena in Detroit\nAlexa+ is our next-generation AI assistant that gets things done—it solves daily problems, keeps you entertained, helps you stay connected, and can converse about virtually any topic.\nAWS re:Invent 2026: AI innovations, AWS news and launches\nAmazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches\nThe ‘closed-loop cooling’ myth: What the label gets wrong about data center water use",
+      "body_text": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.\nThursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.\nPrime Video will exclusively stream three Duke men's basketball games and three Arizona men's basketball games as part of a multiyear agreement.\nEsther McGregor and Emilio Sakraya will star in Amazon MGM Studios’ series adaptation of the fantasy novels by Rebecca Yarros.\nPrime Video is streaming 17 NFL games this season, including on Black Friday, Christmas Eve, New Year's Eve, and a Wild Card matchup.\nPrime Video’s new studio features two floors, thousands of LED screens, and a regulation half-court set-up.\nThe live-action film adaptation of the classic 1980s toy brand stars Nicholas Galitzine as He-Man.\nWednesday, November 25 at 7 p.m. ET : Duke vs. UConn at T-Mobile Arena in Las Vegas\nMonday, December 21 at 7 p.m. ET : Duke vs. Texas Tech at Madison Square Garden in New York City\nSaturday, February 20, 2027 at 8 p.m. ET : Duke vs. Gonzaga at Little Caesars Arena in Detroit\nAlexa+ is our next-generation AI assistant that gets things done—it solves daily problems, keeps you entertained, helps you stay connected, and can converse about virtually any topic.\nAWS re:Invent 2026: AI innovations, AWS news and launches\nAmazon Same-Day fresh grocery delivery now reaches 3,000+ cities and towns, adds new shopping and delivery features\nAmazon’s 2027 reading predictions: 6 trends that may shape the year in books",
       "image_url": "https://assets.aboutamazon.com/dims4/default/6120a20/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fc7%2F54%2F3c3a928b4dbd8fa03f9192763938%2Fprime-livesports-hero2-amazon-news-lt-081726.jpg",
       "evidence": [
         {
@@ -9704,124 +9967,26 @@
         },
         {
           "id": "mi-97f6f828617fbae69f-p015",
-          "text": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
+          "text": "Amazon Same-Day fresh grocery delivery now reaches 3,000+ cities and towns, adds new shopping and delivery features",
           "locator": "p015",
           "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
         },
         {
           "id": "mi-97f6f828617fbae69f-p016",
-          "text": "The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use",
+          "text": "Amazon’s 2027 reading predictions: 6 trends that may shape the year in books",
           "locator": "p016",
           "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
         }
       ],
-      "content_hash": "02f3ae5c9349360f3848d2746fa0cce19cdd009c9592f9140039432d3c2d274d",
+      "content_hash": "d63de1948a674f2aab78c8dbd77ba317db6c31a39f2abe2ee8d5e57a3f4b6cd2",
       "image_alt": "",
       "image_source_url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video",
       "image_attribution": "아마존 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-14T11:26:03+00:00",
+      "image_recorded_at": "2026-12-15T17:29:34+00:00",
       "source_updated_at": "2026-12-09",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "versions": [
-        {
-          "content_hash": "7110c066f069b56666e353b75316fa7cd398d8e338c598cdf497b7c1c7257bd5",
-          "title": "How to watch the NBA, NFL, and more live sports on Prime Video",
-          "published_at": "2024-08-22",
-          "collected_at": "2026-11-17T05:37:17+00:00",
-          "evidence": [
-            {
-              "id": "mi-97f6f828617fbae69f-p001",
-              "text": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.",
-              "locator": "p001",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p002",
-              "text": "Thursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.",
-              "locator": "p002",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p003",
-              "text": "Prime Video will stream three exclusive Duke men's basketball games as part of a new multiyear agreement.",
-              "locator": "p003",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p004",
-              "text": "Esther McGregor and Emilio Sakraya will star in Amazon MGM Studios’ series adaptation of the fantasy novels by Rebecca Yarros.",
-              "locator": "p004",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p005",
-              "text": "Prime Video is streaming 17 NFL games this season, including on Black Friday, Christmas Eve, New Year's Eve, and a Wild Card matchup.",
-              "locator": "p005",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p006",
-              "text": "Prime Video’s new studio features two floors, thousands of LED screens, and a regulation half-court set-up.",
-              "locator": "p006",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p007",
-              "text": "The live-action film adaptation of the classic 1980s toy brand stars Nicholas Galitzine as He-Man.",
-              "locator": "p007",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p008",
-              "text": "Wednesday, November 25 at 7 p.m. ET : Duke vs. UConn at T-Mobile Arena in Las Vegas",
-              "locator": "p008",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p009",
-              "text": "Monday, December 21 at 7 p.m. ET : Duke vs. Texas Tech at Madison Square Garden in New York City",
-              "locator": "p009",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p010",
-              "text": "Saturday, February 20, 2027 at 8 p.m. ET : Duke vs. Gonzaga at Little Caesars Arena in Detroit",
-              "locator": "p010",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p011",
-              "text": "Alexa+ is our next-generation AI assistant that gets things done—it solves daily problems, keeps you entertained, helps you stay connected, and can converse about virtually any topic.",
-              "locator": "p011",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p013",
-              "text": "Black Friday and Cyber Monday 2026: a first look at Amazon’s best deals",
-              "locator": "p013",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p014",
-              "text": "Ring announces Ring Robotics, ushering in a new era of security",
-              "locator": "p014",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p015",
-              "text": "When is Amazon's Black Friday 2026 event? Here’s everything you need to know",
-              "locator": "p015",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            },
-            {
-              "id": "mi-97f6f828617fbae69f-p016",
-              "text": "Amazon announces partnership with Uber Eats offering Prime members $0 delivery",
-              "locator": "p016",
-              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
-            }
-          ]
-        },
         {
           "content_hash": "c089cdad202186a9cd99c5c5af2b394c581eb078fd54d38402551df32bb0f9fe",
           "title": "How to watch the NBA, NFL, and more live sports on Prime Video",
@@ -10001,6 +10166,98 @@
             {
               "id": "mi-97f6f828617fbae69f-p016",
               "text": "Amazon’s Thank My Driver feature: How it works and how you can show appreciation this holiday season",
+              "locator": "p016",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            }
+          ]
+        },
+        {
+          "content_hash": "02f3ae5c9349360f3848d2746fa0cce19cdd009c9592f9140039432d3c2d274d",
+          "title": "How to watch the NBA, NFL, and more live sports on Prime Video",
+          "published_at": "2024-08-22",
+          "collected_at": "2026-12-12T12:52:52+00:00",
+          "evidence": [
+            {
+              "id": "mi-97f6f828617fbae69f-p001",
+              "text": "Prime Video streams live sports including NBA, NFL, WNBA, NWSL, and regional NHL games throughout the year.",
+              "locator": "p001",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p002",
+              "text": "Thursday Night Football features Al Michaels and Kirk Herbstreit calling games with Kaylee Hartung as the sideline reporter.",
+              "locator": "p002",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p003",
+              "text": "Prime Video will exclusively stream three Duke men's basketball games and three Arizona men's basketball games as part of a multiyear agreement.",
+              "locator": "p003",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p004",
+              "text": "Esther McGregor and Emilio Sakraya will star in Amazon MGM Studios’ series adaptation of the fantasy novels by Rebecca Yarros.",
+              "locator": "p004",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p005",
+              "text": "Prime Video is streaming 17 NFL games this season, including on Black Friday, Christmas Eve, New Year's Eve, and a Wild Card matchup.",
+              "locator": "p005",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p006",
+              "text": "Prime Video’s new studio features two floors, thousands of LED screens, and a regulation half-court set-up.",
+              "locator": "p006",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p007",
+              "text": "The live-action film adaptation of the classic 1980s toy brand stars Nicholas Galitzine as He-Man.",
+              "locator": "p007",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p008",
+              "text": "Wednesday, November 25 at 7 p.m. ET : Duke vs. UConn at T-Mobile Arena in Las Vegas",
+              "locator": "p008",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p009",
+              "text": "Monday, December 21 at 7 p.m. ET : Duke vs. Texas Tech at Madison Square Garden in New York City",
+              "locator": "p009",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p010",
+              "text": "Saturday, February 20, 2027 at 8 p.m. ET : Duke vs. Gonzaga at Little Caesars Arena in Detroit",
+              "locator": "p010",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p011",
+              "text": "Alexa+ is our next-generation AI assistant that gets things done—it solves daily problems, keeps you entertained, helps you stay connected, and can converse about virtually any topic.",
+              "locator": "p011",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p014",
+              "text": "AWS re:Invent 2026: AI innovations, AWS news and launches",
+              "locator": "p014",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p015",
+              "text": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
+              "locator": "p015",
+              "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
+            },
+            {
+              "id": "mi-97f6f828617fbae69f-p016",
+              "text": "The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use",
               "locator": "p016",
               "url": "https://www.aboutamazon.com/news/entertainment/live-sports-streaming-prime-video"
             }
@@ -10412,7 +10669,7 @@
       ],
       "content_hash": "4b8f634f3a8f84ff59b6e503774fbc2c3237ebd7ad5e0d3dd710bfb98476c22e",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "디즈니 주주서한, 스트리밍 참여도와 Experiences 방문객 증가 강조",
         "summary": "디즈니는 회계연도 2026년 4분기에 전 세계 Experiences 방문객이 4% 늘고 스트리밍 플랫폼과 ESPN 네트워크 참여도가 증가했다고 밝혔다. 회사는 어려운 거시경제 환경에서도 이러한 흐름이 매출 성장과 사업 목표를 뒷받침한다고 설명했다.",
@@ -10646,7 +10903,7 @@
       ],
       "content_hash": "862037af3c5b663c00c917c2f9663eb92af4fe4cc3a19df52306bc28ee8d7064",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "디즈니 회계연도 2026년 4분기 재무조정표",
         "summary": "이 문서는 GAAP 기준 재무지표와 대응하는 비GAAP 재무지표의 조정 내용을 제시한다. 조정 대상에는 조정 EPS, 총 부문 영업이익, 잉여현금흐름, Entertainment SVOD 영업이익 및 영업이익률 등이 포함된다.",
@@ -10826,7 +11083,7 @@
       ],
       "content_hash": "986ff62a20903e8a961b8fef318249bc8fd0fc111aad679240649467d79b7f46",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-14T11:26:03+00:00",
+      "last_checked_at": "2026-12-15T17:29:34+00:00",
       "localization": {
         "title": "디즈니 회계연도 2026년 4분기 재편 부문 재무정보",
         "summary": "디즈니가 미국 증권거래위원회에 제출한 Form 8-K 문서로, 재편된 부문별 재무정보와 사업별 수익·비용 항목을 설명한다. Entertainment 수익에는 극장 배급, 상품 라이선싱, 음악·공연·출판물 등 기타 수익이 포함된다.",
