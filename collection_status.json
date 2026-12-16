@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-16T15:53:25+00:00",
+  "collected_at": "2026-12-16T23:23:22+00:00",
   "sources": {
     "kobis": {
       "last_success_at": "2026-12-16T10:06:40+00:00",
@@ -62,14 +62,14 @@
     "news": {
       "state": "partial",
       "count": 80,
-      "collected_at": "2026-12-16T15:53:39+00:00",
+      "collected_at": "2026-12-16T23:23:31+00:00",
       "reference_date": "2026-12-17",
       "reference_period": "2026-12-11/2026-12-17",
       "error": "원문 URL 미해석 80건: RSS의 발행일·매체·기사 제목 기준",
-      "rejected_count": 766,
+      "rejected_count": 782,
       "missing_publication_date_count": 0,
       "unresolved_original_count": 80,
-      "retained_count": 2083
+      "retained_count": 2093
     }
   },
   "collection_scope": "news_only",
