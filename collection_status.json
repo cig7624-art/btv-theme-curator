@@ -1,24 +1,22 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-16T23:23:22+00:00",
+  "collected_at": "2026-12-17T03:03:33+00:00",
   "sources": {
     "kobis": {
       "last_success_at": "2026-12-16T10:06:40+00:00",
-      "state": "ok",
-      "count": 10,
-      "collected_at": "2026-12-16T10:06:40+00:00",
-      "reference_date": "2026-12-15",
-      "reference_period": "2026-12-15",
-      "error": "",
-      "received_count": 10,
-      "valid_count": 10,
+      "state": "failed",
+      "count": 0,
+      "collected_at": "2026-12-17T03:04:09+00:00",
+      "reference_date": "2026-12-16",
+      "reference_period": "",
+      "error": "HTTPSConnectionPool(host='www.kobis.or.kr', port=443): Max retries exceeded with url: /kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=[redacted]&targetDt=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kobis.or.kr', port=443) at 0x766bbfb16450>, 'Connection to www.kobis.or.kr timed out. (connect timeout=20)'))",
       "retained_count": 503
     },
     "netflix": {
-      "last_success_at": "2026-12-16T10:07:10+00:00",
+      "last_success_at": "2026-12-17T03:04:31+00:00",
       "state": "ok",
       "count": 20,
-      "collected_at": "2026-12-16T10:07:10+00:00",
+      "collected_at": "2026-12-17T03:04:31+00:00",
       "reference_date": "2026-12-13",
       "reference_period": "2026-12-07/2026-12-13",
       "error": "",
@@ -29,52 +27,55 @@
       "retained_count": 175
     },
     "youtube": {
-      "last_success_at": "2026-12-16T10:07:47+00:00",
+      "last_success_at": "2026-12-17T03:05:01+00:00",
       "state": "partial",
-      "count": 60,
-      "collected_at": "2026-12-16T10:07:51+00:00",
-      "reference_date": "2026-12-16",
-      "reference_period": "2026-12-16",
-      "error": "선택 대상 85개 중 9개 통계 미수신",
+      "count": 63,
+      "collected_at": "2026-12-17T03:05:04+00:00",
+      "reference_date": "2026-12-17",
+      "reference_period": "2026-12-17",
+      "error": "선택 대상 500개 중 8개 통계 미수신",
       "popular_list_state": "ok",
       "popular_successful_lists": [
         "all",
         "1",
         "24"
       ],
-      "popular_candidate_count": 50,
+      "popular_candidate_count": 49,
       "popular_snapshots": {
-        "all": "2026-12-16T10:07:14+00:00",
-        "1": "2026-12-16T10:07:14+00:00",
-        "24": "2026-12-16T10:07:14+00:00"
+        "all": "2026-12-17T03:04:36+00:00",
+        "1": "2026-12-17T03:04:36+00:00",
+        "24": "2026-12-17T03:04:36+00:00"
       },
       "popular_failed_lists": [],
-      "popular_checked_at": "2026-12-16T10:07:14+00:00",
+      "popular_checked_at": "2026-12-17T03:04:36+00:00",
       "tracking_strategy": "current-popular/observed-impact/recent-upload",
-      "tracking_eligible_count": 2274,
+      "tracking_eligible_count": 2261,
       "tracking_selected_count": 500,
-      "tracking_omitted_count": 1774,
-      "observation_missing_count": 9,
-      "tracking_observed_count": 491,
-      "tracking_unobserved_count": 1783,
-      "retained_count": 781
+      "tracking_omitted_count": 1761,
+      "observation_missing_count": 8,
+      "tracking_observed_count": 492,
+      "tracking_unobserved_count": 1769,
+      "retained_count": 796
     },
     "news": {
       "state": "partial",
-      "count": 80,
-      "collected_at": "2026-12-16T23:23:31+00:00",
+      "count": 84,
+      "collected_at": "2026-12-17T03:03:49+00:00",
       "reference_date": "2026-12-17",
       "reference_period": "2026-12-11/2026-12-17",
-      "error": "원문 URL 미해석 80건: RSS의 발행일·매체·기사 제목 기준",
-      "rejected_count": 782,
+      "error": "원문 URL 미해석 84건: RSS의 발행일·매체·기사 제목 기준",
+      "rejected_count": 807,
       "missing_publication_date_count": 0,
-      "unresolved_original_count": 80,
-      "retained_count": 2093
+      "unresolved_original_count": 84,
+      "retained_count": 2105
     }
   },
-  "collection_scope": "news_only",
+  "collection_scope": "full",
   "updated_sources": [
-    "news"
+    "news",
+    "kobis",
+    "netflix",
+    "youtube"
   ],
   "overall_state": "partial"
 }
