@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-20T16:01:46+00:00",
+  "collected_at": "2026-12-20T20:31:20+00:00",
   "sources": {
     "kobis": {
       "last_success_at": "2026-12-20T01:43:49+00:00",
@@ -61,15 +61,15 @@
     },
     "news": {
       "state": "partial",
-      "count": 65,
-      "collected_at": "2026-12-20T16:01:59+00:00",
+      "count": 90,
+      "collected_at": "2026-12-20T20:31:35+00:00",
       "reference_date": "2026-12-21",
       "reference_period": "2026-12-15/2026-12-21",
-      "error": "RSS 수집 실패 ((웹툰 OR 웹소설) (영상화 OR 제작)): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%EC%9B%B9%ED%88%B0%20OR%20%EC%9B%B9%EC%86%8C%EC%84%A4%29%20%28%EC%98%81%EC%83%81%ED%99%94%20OR%20%EC%A0%9C%EC%9E%91%29%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko; RSS 수집 실패 ((드라마 OR 예능) (종영 OR 결말)): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%EB%93%9C%EB%9D%BC%EB%A7%88%20OR%20%EC%98%88%EB%8A%A5%29%20%28%EC%A2%85%EC%98%81%20OR%20%EA%B2%B0%EB%A7%90%29%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko; RSS 수집 실패 ((영화 OR 드라마) 리메이크): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%EC%98%81%ED%99%94%20OR%20%EB%93%9C%EB%9D%BC%EB%A7%88%29%20%EB%A6%AC%EB%A9%94%EC%9D%B4%ED%81%AC%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko; RSS 수집 실패 (넷플릭스 (신작 OR 공개 OR 제작)): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4%20%28%EC%8B%A0%EC%9E%91%20OR%20%EA%B3%B5%EA%B0%9C%20OR%20%EC%A0%9C%EC%9E%91%29%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko; 원문 URL 미해석 65건: RSS의 발행일·매체·기사 제목 기준",
-      "rejected_count": 487,
+      "error": "원문 URL 미해석 90건: RSS의 발행일·매체·기사 제목 기준",
+      "rejected_count": 797,
       "missing_publication_date_count": 0,
-      "unresolved_original_count": 65,
-      "retained_count": 2163
+      "unresolved_original_count": 90,
+      "retained_count": 2164
     }
   },
   "collection_scope": "news_only",
