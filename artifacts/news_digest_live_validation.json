@@ -1,10 +1,10 @@
 {
   "status": "passed",
   "expected_version": "1.6.4",
-  "expected_revision": "7b5f91968205f4759145ac90255dddbee5961375c16114bcfb926d8a5afd2294",
+  "expected_revision": "63dc1587b2cee1b53f642578fcc8c6c3cdd499322aac37059f4846faadf2f094",
   "expected_count": 4,
   "collection_state": "partial",
-  "started_at": "2026-12-20T10:42:14.898979+00:00",
+  "started_at": "2026-12-20T16:02:07.910124+00:00",
   "tests": {
     "desktop_version": true,
     "mobile_version": true
@@ -26,5 +26,5 @@
   },
   "observed_version": "1.6.4",
   "frame_state": "matched_release",
-  "finished_at": "2026-12-20T10:42:43.868727+00:00"
+  "finished_at": "2026-12-20T16:02:27.266084+00:00"
 }
