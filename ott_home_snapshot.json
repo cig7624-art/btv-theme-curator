@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T07:21:24+00:00",
+  "updated_at": "2026-12-23T06:56:02+00:00",
   "observed_environment": "github_actions_global",
   "country_verified": false,
   "locale_requested": "ko-KR",
@@ -17,8 +17,8 @@
       "locale_requested": "ko-KR",
       "last_success_status": "promotion_only",
       "freshness": "current",
-      "checked_at": "2026-12-22T07:21:24+00:00",
-      "last_success_at": "2026-12-22T07:21:24+00:00",
+      "checked_at": "2026-12-23T06:56:02+00:00",
+      "last_success_at": "2026-12-23T06:56:02+00:00",
       "complete": false,
       "capture_scope": "공개 홍보 화면의 목록 · 확인한 항목 최대 8개",
       "promotions": [],
@@ -33,44 +33,44 @@
           "url": "",
           "works": [
             {
+              "title": "원피스",
+              "url": "",
+              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABajZCPxkIGuIBOnnTwzWUl5py16AL2FJgb0dpA6hbWLEBuL0-cQadh7fnwaJy3Dq9tw2a3N2lLYMH1x7ZpInwZEqIRuej4OdbvE.webp?r=ef6"
+            },
+            {
               "title": "천천히 강렬하게",
               "url": "",
-              "image_url": "https://occ-0-3012-3997.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXlRFkkh3vq4rtIhEONOhlWvgo9gi7WydTEGsayoSiAym8F8bBsAsjIf2Oj_ecRBOeFjTmrnTvKugnm5ui8oO6J_Jrj-5sKGBEKCarKHxpDxdo8LwtK3BgqjKyGfvi37kzm0.webp?r=0b0"
+              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXlRFkkh3vq4rtIhEONOhlWvgo9gi7WydTEGsayoSiAym8F8bBsAsjIf2Oj_ecRBOeFjTmrnTvKugnm5ui8oO6J_Jrj-5sKGBEKCarKHxpDxdo8LwtK3BgqjKyGfvi37kzm0.webp?r=0b0"
+            },
+            {
+              "title": "100일의 거짓말",
+              "url": "",
+              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/U6_eu_lw5TPOkLCYXBHQsUANDp0/AAAABY_2vlFkOZjB6cWOBSwik4svPpxWmx6pq0YKH8Snbu5IXGZoIzDOldzYFwigCC6S4bWWX9I.webp"
+            },
+            {
+              "title": "호프",
+              "url": "",
+              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS2_M8wwv0abvfFNRkVFnwj7HPBKlhLUmxWgXtjU7xN2gbD79wxVK4vfmNJi1TpJtoJLN2rMmA1NjwChOZzXabJZVte7KaCjT-c.webp?r=2dd"
+            },
+            {
+              "title": "데블스 플랜",
+              "url": "",
+              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcJHtU4tOZH7P9GKTLOMkKR8wu7OnfpKaF0CCDObsI2mA_JTgp42ZOY57YLkxCsNFQGWpcZHiXxZy7Za1vQFnh1cZQvlNw3vo9PEZKmGXdpd6c1ep7OcLPTEmI_87gAMR2Un.webp?r=a27"
             },
             {
               "title": "푸른길",
               "url": "",
-              "image_url": "https://occ-0-3012-3997.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX6dNbkHlJU6NrrVroeXKauH3s-T9OLkRNt6H4au8u4IzjxPYDY7n8MvHxW2H2iAPv8DW2EpuCoy2M09jZYa3EN7VzpbDJjlDzAyHhTf0x3nZlly5NNRpwllW31r1WZdvpe6.webp?r=210"
+              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX6dNbkHlJU6NrrVroeXKauH3s-T9OLkRNt6H4au8u4IzjxPYDY7n8MvHxW2H2iAPv8DW2EpuCoy2M09jZYa3EN7VzpbDJjlDzAyHhTf0x3nZlly5NNRpwllW31r1WZdvpe6.webp?r=210"
             },
             {
-              "title": "가능한 사랑",
+              "title": "스파이더맨: 브랜드 뉴 데이",
               "url": "",
-              "image_url": "https://occ-0-3012-3997.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT9olvliyX9Y2ak9dk7mY_kHPNGoS4vroum_vF3UepsUQvKCB2-5GcLkB8SvbXeZj5FoLm_1C-OvhpjimKW5l8vjaUUHuxjrCroH9Ac-J-Yrzlybn47uDV2GYX1Ih1OubzjA.webp?r=eb8"
+              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRGSFQjRDH9GTLtF4RBsC_HK7X4yTzqh7Gulq99CND06wVroPdKscHzW9A0Z4UN6llDfeB4YgNmWP8kQmGZqyUmQYHF2K5lN5iY.webp?r=250"
             },
             {
-              "title": "꿀알바",
+              "title": "굿파트너",
               "url": "",
-              "image_url": "https://occ-0-3012-3997.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeRNtmQdWbE0q9Bk3bN0WQvPQTReDUtzpmHKCjiKNp0n1KCh-28Xyno3wceChhlFB_LU0fN8bp8s7e0YlPgc3H0-gPCu5AEImMmQ1hOULKXbSKDFFM3R8RFFTDSCFxUViAaN.webp?r=fc2"
-            },
-            {
-              "title": "참교육",
-              "url": "",
-              "image_url": "https://occ-0-3012-3997.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABckvnqb3629Z3Q-GtaAuaudKuI1Jijow7jJ4sSLswxnuYZV7kxlQCvqm3mHALL4Xb16YfcKyPoZ_1C58wkk_AcCm75W-E9U8YQiM4_5MeRBHbHv7DklawCIaOrdi8o5LHBdS.webp?r=e54"
-            },
-            {
-              "title": "말하지 못한 이야기: 자이언트의 반란",
-              "url": "",
-              "image_url": "https://occ-0-3012-3997.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXLdM_oxs6PNzspXKwS1MzTlDzgfIEyssCbQGjh8sfWJPJ9zY70vPjCjCWsnuwo_KrRAIwvu-jb4MqaV0HXctMFmPQ3vbWVZ0gO3ooTjaheWRrznJe-7v-ZFdS-UKhxH-Onx.webp?r=1e7"
-            },
-            {
-              "title": "스캔들",
-              "url": "",
-              "image_url": "https://occ-0-3012-3997.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfIqYFmHgxcDGKVc7TfTqonDpwUFt5t0kGlQv_Tvl8_gSSMRf-Xp1Rf8zZ-DFX6UqApwvoJ4h0jgmRwwHk_ZsfOIs4U_dLRWJmHAzfzLSeXAwMLvAJhHW9jFE0zhujTiwXpA.webp?r=88c"
-            },
-            {
-              "title": "에밀리, 파리에 가다",
-              "url": "",
-              "image_url": "https://occ-0-3012-3997.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWMKafWHMswCQMR85nFlnv0dHRUwxMNMGU8hmH2BZCiMsG8-sSk2G2ALmUQxTgIRa4A7JJ9XOd993hBbw9WxrW3IPuU3Fq7u_6E9Y7JBtMxETJhdHJIWzHrjJjUs7eW7u4YA.webp?r=fc2"
+              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVhe8oXprxU1QCxfPLMU4VVCxC5thLVd1XKFSR-I7aVh4K50BXWguhBkxJNFCNl3R5KVLMdlukQFvzt5ZPk5B-z13LF0T_uMQL0.webp?r=2f3"
             }
           ],
           "works_complete": false,
@@ -88,18 +88,17 @@
       "id": "tving",
       "name": "TVING",
       "url": "https://www.tving.com/",
-      "source_url": "https://www.tving.com/",
-      "scope": "public_home",
-      "status": "ok",
       "observed_environment": "github_actions_global",
       "country_verified": false,
       "locale_requested": "ko-KR",
+      "source_url": "https://www.tving.com/",
+      "scope": "public_home",
+      "status": "unavailable",
       "last_success_status": "ok",
-      "freshness": "current",
-      "checked_at": "2026-12-22T07:21:24+00:00",
+      "freshness": "stale",
+      "checked_at": "2026-12-23T06:56:02+00:00",
       "last_success_at": "2026-12-22T07:21:24+00:00",
       "complete": false,
-      "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
       "promotions": [
         {
           "title": "대탈출 : 도시괴담",
@@ -634,11 +633,14 @@
           "works_status": ""
         }
       ],
+      "error_code": "http_error",
+      "access_mode": "unconfirmed",
+      "section_count": null,
+      "http_status": 403,
       "public_lists": [],
-      "error_code": "",
-      "access_mode": "public",
+      "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
       "page_title": "TVING",
-      "section_count": 10
+      "attempt_environment": "github_actions_global"
     },
     {
       "id": "coupang",
@@ -652,7 +654,7 @@
       "status": "unavailable",
       "last_success_status": "",
       "freshness": "none",
-      "checked_at": "2026-12-22T07:21:24+00:00",
+      "checked_at": "2026-12-23T06:56:02+00:00",
       "last_success_at": "",
       "complete": false,
       "promotions": [],
@@ -663,37 +665,37 @@
       "http_status": 403,
       "official_updates": [
         {
+          "video_id": "CTlNH6ZaIU8",
+          "title": "에겐남에서 테토남으로 이미지 변신한 규카츠ㅋㅋ [스마일 클리닉] 4화 예고편",
+          "work_title": "스마일 클리닉",
+          "url": "https://www.youtube.com/watch?v=CTlNH6ZaIU8",
+          "image_url": "https://i.ytimg.com/vi/CTlNH6ZaIU8/hqdefault.jpg",
+          "published_at": "2026-12-22T13:00:06Z",
+          "position": 1,
+          "source_position": "4",
+          "update_kind": "trailer"
+        },
+        {
           "video_id": "TF3YlXRO-ZY",
           "title": "새 식구가 된 박병은, 이 삼촌 좀 수상하다. [가족계획 시즌2] 3-4화 예고편",
           "work_title": "가족계획 시즌2",
           "url": "https://www.youtube.com/watch?v=TF3YlXRO-ZY",
           "image_url": "https://i.ytimg.com/vi/TF3YlXRO-ZY/hqdefault.jpg",
           "published_at": "2026-12-21T23:00:20Z",
-          "position": 1,
-          "source_position": "1",
-          "update_kind": "trailer"
-        },
-        {
-          "video_id": "a9_2SqeByWk",
-          "title": "계급장 떼고 전장에 뛰어든 안보현 [신의 구슬] 5화 예고",
-          "work_title": "신의 구슬",
-          "url": "https://www.youtube.com/watch?v=a9_2SqeByWk",
-          "image_url": "https://i.ytimg.com/vi/a9_2SqeByWk/hqdefault.jpg",
-          "published_at": "2026-12-15T12:00:12Z",
           "position": 2,
-          "source_position": "48",
+          "source_position": "7",
           "update_kind": "trailer"
         },
         {
-          "video_id": "-rSPxefz9IA",
-          "title": "물러설 수 없는 퀸들의 전쟁 👑 [스마일 클리닉] 3화 예고편",
-          "work_title": "스마일 클리닉",
-          "url": "https://www.youtube.com/watch?v=-rSPxefz9IA",
-          "image_url": "https://i.ytimg.com/vi/-rSPxefz9IA/hqdefault.jpg",
-          "published_at": "2026-12-15T11:00:05Z",
+          "video_id": "ysr6sLs0Dko",
+          "title": "명령 불복종이냐 몰살이냐… 이성민과 정진영의 정면충돌 [신의 구슬] 7화 선공개",
+          "work_title": "신의 구슬",
+          "url": "https://www.youtube.com/watch?v=ysr6sLs0Dko",
+          "image_url": "https://i.ytimg.com/vi/ysr6sLs0Dko/hqdefault.jpg",
+          "published_at": "2026-12-23T04:00:30Z",
           "position": 3,
-          "source_position": "49",
-          "update_kind": "trailer"
+          "source_position": "1",
+          "update_kind": "announcement"
         },
         {
           "video_id": "k3UemgLoBZ8",
@@ -703,7 +705,7 @@
           "image_url": "https://i.ytimg.com/vi/k3UemgLoBZ8/hqdefault.jpg",
           "published_at": "2026-12-19T06:00:27Z",
           "position": 4,
-          "source_position": "20",
+          "source_position": "26",
           "update_kind": "announcement"
         },
         {
@@ -714,15 +716,15 @@
           "image_url": "https://i.ytimg.com/vi/cF3YBTPmH0A/hqdefault.jpg",
           "published_at": "2026-12-17T10:00:35Z",
           "position": 5,
-          "source_position": "44",
+          "source_position": "49",
           "update_kind": "announcement"
         }
       ],
       "official_updates_scope": "official_channel",
       "official_updates_source_url": "https://www.youtube.com/channel/UCjn-VbcIkAeXQKCmLJV8YwQ",
       "official_updates_source_method": "youtube_api",
-      "official_updates_checked_at": "2026-12-22T07:21:24+00:00",
-      "official_updates_last_success_at": "2026-12-22T07:21:24+00:00",
+      "official_updates_checked_at": "2026-12-23T06:56:02+00:00",
+      "official_updates_last_success_at": "2026-12-23T06:56:02+00:00",
       "official_updates_freshness": "current",
       "capture_scope": "",
       "page_title": "",
@@ -740,8 +742,8 @@
       "locale_requested": "ko-KR",
       "last_success_status": "promotion_only",
       "freshness": "current",
-      "checked_at": "2026-12-22T07:21:24+00:00",
-      "last_success_at": "2026-12-22T07:21:24+00:00",
+      "checked_at": "2026-12-23T06:56:02+00:00",
+      "last_success_at": "2026-12-23T06:56:02+00:00",
       "complete": false,
       "capture_scope": "공개 홍보 화면의 목록 · 확인한 항목 최대 8개",
       "promotions": [
@@ -802,19 +804,19 @@
               "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a19ff1-f38f-7048-b81b-9fe387162e13/compose?format=webp&width=467&label=top_ranked_2_hulu-original-series_067"
             },
             {
+              "title": "한강",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-b608fad8-af03-4ab2-8696-4d5eb16257ee",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ad43-d81f-71ad-a94b-647a06f2b996/compose?format=webp&width=467&label=top_ranked_3_hulu-original-series_067"
+            },
+            {
               "title": "로키",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_3_disney-original_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_4_disney-original_067"
             },
             {
               "title": "강매강",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-91d27a50-be0d-4d3c-834b-a636deafff3c",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_4_hulu-original-series_067"
-            },
-            {
-              "title": "쥬얼스타 캐치! 티니핑",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_5_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_5_hulu-original-series_067"
             },
             {
               "title": "라이어",
@@ -822,14 +824,14 @@
               "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a13e98-510e-7166-8aaf-834f86c0e10e/compose?format=webp&width=467&label=top_ranked_6_067"
             },
             {
-              "title": "비전퀘스트",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-8744ec55-8d14-4631-99b4-c889a2d6013f",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ebfd-c4da-7e82-871f-72631ceb6c66/compose?format=webp&width=467&label=top_ranked_7_disney-original_067"
+              "title": "쥬얼스타 캐치! 티니핑",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_7_067"
             },
             {
-              "title": "도쿄 리벤저스",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d45b72d4-3c8d-4961-960a-c0c182890189",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a0fdaf-a18d-79a6-ac5e-a199198cf474/compose?format=webp&width=467&label=top_ranked_8_hulu-original-series_067"
+              "title": "아파트 이웃들이 수상해",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1e9db-358e-75f7-b777-806a97aa4b9a/compose?format=webp&width=467&label=top_ranked_8_hulu-original-series_067"
             }
           ],
           "works_complete": false,
@@ -856,19 +858,19 @@
               "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a19ff1-f38f-7048-b81b-9fe387162e13/compose?format=webp&width=467&label=top_ranked_2_hulu-original-series_067"
             },
             {
+              "title": "한강",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-b608fad8-af03-4ab2-8696-4d5eb16257ee",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ad43-d81f-71ad-a94b-647a06f2b996/compose?format=webp&width=467&label=top_ranked_3_hulu-original-series_067"
+            },
+            {
               "title": "로키",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_3_disney-original_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_4_disney-original_067"
             },
             {
               "title": "강매강",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-91d27a50-be0d-4d3c-834b-a636deafff3c",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_4_hulu-original-series_067"
-            },
-            {
-              "title": "쥬얼스타 캐치! 티니핑",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_5_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_5_hulu-original-series_067"
             },
             {
               "title": "라이어",
@@ -876,14 +878,14 @@
               "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a13e98-510e-7166-8aaf-834f86c0e10e/compose?format=webp&width=467&label=top_ranked_6_067"
             },
             {
-              "title": "비전퀘스트",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-8744ec55-8d14-4631-99b4-c889a2d6013f",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ebfd-c4da-7e82-871f-72631ceb6c66/compose?format=webp&width=467&label=top_ranked_7_disney-original_067"
+              "title": "쥬얼스타 캐치! 티니핑",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_7_067"
             },
             {
-              "title": "도쿄 리벤저스",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d45b72d4-3c8d-4961-960a-c0c182890189",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a0fdaf-a18d-79a6-ac5e-a199198cf474/compose?format=webp&width=467&label=top_ranked_8_hulu-original-series_067"
+              "title": "아파트 이웃들이 수상해",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1e9db-358e-75f7-b777-806a97aa4b9a/compose?format=webp&width=467&label=top_ranked_8_hulu-original-series_067"
             }
           ],
           "works_complete": false,
@@ -955,18 +957,17 @@
       "id": "wavve",
       "name": "wavve",
       "url": "https://www.wavve.com/",
-      "source_url": "https://www.wavve.com/",
-      "scope": "public_home",
-      "status": "ok",
       "observed_environment": "github_actions_global",
       "country_verified": false,
       "locale_requested": "ko-KR",
+      "source_url": "https://www.wavve.com/",
+      "scope": "public_home",
+      "status": "unavailable",
       "last_success_status": "ok",
-      "freshness": "current",
-      "checked_at": "2026-12-22T07:21:24+00:00",
+      "freshness": "stale",
+      "checked_at": "2026-12-23T06:56:02+00:00",
       "last_success_at": "2026-12-22T07:21:24+00:00",
       "complete": false,
-      "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
       "promotions": [
         {
           "title": "기타_2026 연말 결산",
@@ -1187,11 +1188,13 @@
           "works_status": "observed"
         }
       ],
+      "error_code": "network_error",
+      "access_mode": "unconfirmed",
+      "section_count": null,
       "public_lists": [],
-      "error_code": "",
-      "access_mode": "public",
+      "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
       "page_title": "Wavve(웨이브)",
-      "section_count": 5
+      "attempt_environment": "github_actions_global"
     }
   ]
 }
