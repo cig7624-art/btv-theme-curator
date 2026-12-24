@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T06:56:02+00:00",
+  "updated_at": "2026-12-24T07:06:36+00:00",
   "observed_environment": "github_actions_global",
   "country_verified": false,
   "locale_requested": "ko-KR",
@@ -17,8 +17,8 @@
       "locale_requested": "ko-KR",
       "last_success_status": "promotion_only",
       "freshness": "current",
-      "checked_at": "2026-12-23T06:56:02+00:00",
-      "last_success_at": "2026-12-23T06:56:02+00:00",
+      "checked_at": "2026-12-24T07:06:36+00:00",
+      "last_success_at": "2026-12-24T07:06:36+00:00",
       "complete": false,
       "capture_scope": "공개 홍보 화면의 목록 · 확인한 항목 최대 8개",
       "promotions": [],
@@ -33,44 +33,44 @@
           "url": "",
           "works": [
             {
-              "title": "원피스",
-              "url": "",
-              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABajZCPxkIGuIBOnnTwzWUl5py16AL2FJgb0dpA6hbWLEBuL0-cQadh7fnwaJy3Dq9tw2a3N2lLYMH1x7ZpInwZEqIRuej4OdbvE.webp?r=ef6"
-            },
-            {
               "title": "천천히 강렬하게",
               "url": "",
-              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXlRFkkh3vq4rtIhEONOhlWvgo9gi7WydTEGsayoSiAym8F8bBsAsjIf2Oj_ecRBOeFjTmrnTvKugnm5ui8oO6J_Jrj-5sKGBEKCarKHxpDxdo8LwtK3BgqjKyGfvi37kzm0.webp?r=0b0"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXlRFkkh3vq4rtIhEONOhlWvgo9gi7WydTEGsayoSiAym8F8bBsAsjIf2Oj_ecRBOeFjTmrnTvKugnm5ui8oO6J_Jrj-5sKGBEKCarKHxpDxdo8LwtK3BgqjKyGfvi37kzm0.webp?r=0b0"
             },
             {
               "title": "100일의 거짓말",
               "url": "",
-              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/U6_eu_lw5TPOkLCYXBHQsUANDp0/AAAABY_2vlFkOZjB6cWOBSwik4svPpxWmx6pq0YKH8Snbu5IXGZoIzDOldzYFwigCC6S4bWWX9I.webp"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/U6_eu_lw5TPOkLCYXBHQsUANDp0/AAAABY_2vlFkOZjB6cWOBSwik4svPpxWmx6pq0YKH8Snbu5IXGZoIzDOldzYFwigCC6S4bWWX9I.webp"
             },
             {
               "title": "호프",
               "url": "",
-              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS2_M8wwv0abvfFNRkVFnwj7HPBKlhLUmxWgXtjU7xN2gbD79wxVK4vfmNJi1TpJtoJLN2rMmA1NjwChOZzXabJZVte7KaCjT-c.webp?r=2dd"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS2_M8wwv0abvfFNRkVFnwj7HPBKlhLUmxWgXtjU7xN2gbD79wxVK4vfmNJi1TpJtoJLN2rMmA1NjwChOZzXabJZVte7KaCjT-c.webp?r=2dd"
             },
             {
               "title": "데블스 플랜",
               "url": "",
-              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcJHtU4tOZH7P9GKTLOMkKR8wu7OnfpKaF0CCDObsI2mA_JTgp42ZOY57YLkxCsNFQGWpcZHiXxZy7Za1vQFnh1cZQvlNw3vo9PEZKmGXdpd6c1ep7OcLPTEmI_87gAMR2Un.webp?r=a27"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcJHtU4tOZH7P9GKTLOMkKR8wu7OnfpKaF0CCDObsI2mA_JTgp42ZOY57YLkxCsNFQGWpcZHiXxZy7Za1vQFnh1cZQvlNw3vo9PEZKmGXdpd6c1ep7OcLPTEmI_87gAMR2Un.webp?r=a27"
+            },
+            {
+              "title": "클리프 부스의 더 뻔뻔한 모험",
+              "url": "",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABePlCnags0zMyH-RIMZ0Rs48iIEjWPxUbevqvZSMVEuEBTAJNjRkcpz4GFtC1t8dGaXMs8hcr_AjMfETaCH4KYsy06dlRwghEvUKCQrWg60dO5FsuEkGsfMRnZ5dU6dMaWCi.webp?r=a68"
             },
             {
               "title": "푸른길",
               "url": "",
-              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX6dNbkHlJU6NrrVroeXKauH3s-T9OLkRNt6H4au8u4IzjxPYDY7n8MvHxW2H2iAPv8DW2EpuCoy2M09jZYa3EN7VzpbDJjlDzAyHhTf0x3nZlly5NNRpwllW31r1WZdvpe6.webp?r=210"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX6dNbkHlJU6NrrVroeXKauH3s-T9OLkRNt6H4au8u4IzjxPYDY7n8MvHxW2H2iAPv8DW2EpuCoy2M09jZYa3EN7VzpbDJjlDzAyHhTf0x3nZlly5NNRpwllW31r1WZdvpe6.webp?r=210"
+            },
+            {
+              "title": "리플레이스먼트 킬러",
+              "url": "",
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVHDLH8XJDtRuE38e8u7jDS7i66Se5xcCbL6KvIDlEt3hIYS2jpxB21mX3oinWWbGB4ExP7Y_SJCFX2GTh8FJoUR-RU8deW6td0.webp?r=07a"
             },
             {
               "title": "스파이더맨: 브랜드 뉴 데이",
               "url": "",
-              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRGSFQjRDH9GTLtF4RBsC_HK7X4yTzqh7Gulq99CND06wVroPdKscHzW9A0Z4UN6llDfeB4YgNmWP8kQmGZqyUmQYHF2K5lN5iY.webp?r=250"
-            },
-            {
-              "title": "굿파트너",
-              "url": "",
-              "image_url": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVhe8oXprxU1QCxfPLMU4VVCxC5thLVd1XKFSR-I7aVh4K50BXWguhBkxJNFCNl3R5KVLMdlukQFvzt5ZPk5B-z13LF0T_uMQL0.webp?r=2f3"
+              "image_url": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRGSFQjRDH9GTLtF4RBsC_HK7X4yTzqh7Gulq99CND06wVroPdKscHzW9A0Z4UN6llDfeB4YgNmWP8kQmGZqyUmQYHF2K5lN5iY.webp?r=250"
             }
           ],
           "works_complete": false,
@@ -88,17 +88,18 @@
       "id": "tving",
       "name": "TVING",
       "url": "https://www.tving.com/",
+      "source_url": "https://www.tving.com/",
+      "scope": "public_home",
+      "status": "ok",
       "observed_environment": "github_actions_global",
       "country_verified": false,
       "locale_requested": "ko-KR",
-      "source_url": "https://www.tving.com/",
-      "scope": "public_home",
-      "status": "unavailable",
       "last_success_status": "ok",
-      "freshness": "stale",
-      "checked_at": "2026-12-23T06:56:02+00:00",
-      "last_success_at": "2026-12-22T07:21:24+00:00",
+      "freshness": "current",
+      "checked_at": "2026-12-24T07:06:36+00:00",
+      "last_success_at": "2026-12-24T07:06:36+00:00",
       "complete": false,
+      "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
       "promotions": [
         {
           "title": "대탈출 : 도시괴담",
@@ -108,30 +109,30 @@
           "placement": "메인 배너"
         },
         {
-          "title": "벌거벗은 세계사",
-          "url": "https://www.tving.com/contents/P001392765",
-          "image_url": "https://image.tving.com/ntgs/operation/banner/2024/08/09/1723176343_1.jpg",
-          "position": 2,
-          "placement": "메인 배너"
-        },
-        {
           "title": "보검매직컬 시즌2",
           "url": "https://www.tving.com/contents/P001793657",
           "image_url": "https://image.tving.com/ntgs/operation/banner/2026/11/24/1795492260_1.jpg",
-          "position": 3,
+          "position": 2,
           "placement": "메인 배너"
         },
         {
           "title": "그냥사람친구",
           "url": "https://www.tving.com/contents/P001794074",
           "image_url": "https://image.tving.com/ntgs/operation/banner/2026/12/11/1796982568_1.jpg",
+          "position": 3,
+          "placement": "메인 배너"
+        },
+        {
+          "title": "신인감독 김연경2",
+          "url": "https://www.tving.com/contents/P001792268",
+          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/10/11/1791681265_1.jpg",
           "position": 4,
           "placement": "메인 배너"
         },
         {
-          "title": "냉장고를 부탁해 since 2014",
-          "url": "https://www.tving.com/contents/P001765388",
-          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/01/19/1768783845_1.jpg",
+          "title": "나 혼자 산다",
+          "url": "https://www.tving.com/contents/P001782817",
+          "image_url": "https://image.tving.com/ntgs/operation/banner/2026/04/23/1776950709_1.jpg",
           "position": 5,
           "placement": "메인 배너"
         }
@@ -153,7 +154,7 @@
             {
               "title": "대리수능",
               "url": "https://www.tving.com/contents/P001793411",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1110/ko/20261102/0414/P001793411.jpg"
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261130/0630/P001793411.jpg"
             },
             {
               "title": "보검매직컬 시즌2",
@@ -173,7 +174,7 @@
             {
               "title": "세이렌",
               "url": "https://www.tving.com/contents/P001783239",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260222/2355/P001783239.jpg"
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1130/ko/20260326/0816/P001783239.jpg"
             },
             {
               "title": "네모바지 스폰지밥 시즌1 (더빙)",
@@ -205,6 +206,16 @@
               "image_url": "https://stillshot.tving.com/thumbnail_current/C00593_640x360.jpg"
             },
             {
+              "title": "연합뉴스TV",
+              "url": "https://www.tving.com/live/C01723",
+              "image_url": "https://stillshot.tving.com/thumbnail_current/C01723_640x360.jpg"
+            },
+            {
+              "title": "tvN",
+              "url": "https://www.tving.com/live/C00551",
+              "image_url": "https://stillshot.tving.com/thumbnail_current/C00551_640x360.jpg"
+            },
+            {
               "title": "MBC 무한도전",
               "url": "https://www.tving.com/live/C52420",
               "image_url": "https://stillshot.tving.com/thumbnail_current/C52420_640x360.jpg"
@@ -215,21 +226,6 @@
               "image_url": "https://stillshot.tving.com/thumbnail_current/C05441_640x360.jpg"
             },
             {
-              "title": "KBS 1박 2일",
-              "url": "https://www.tving.com/live/C52381",
-              "image_url": "https://stillshot.tving.com/thumbnail_current/C52381_640x360.jpg"
-            },
-            {
-              "title": "MBN",
-              "url": "https://www.tving.com/live/C00708",
-              "image_url": "https://stillshot.tving.com/thumbnail_current/C00708_640x360.jpg"
-            },
-            {
-              "title": "연합뉴스TV",
-              "url": "https://www.tving.com/live/C01723",
-              "image_url": "https://stillshot.tving.com/thumbnail_current/C01723_640x360.jpg"
-            },
-            {
               "title": "채널A NEWS",
               "url": "https://www.tving.com/live/C52470",
               "image_url": "https://stillshot.tving.com/thumbnail_current/C52470_640x360.jpg"
@@ -238,6 +234,11 @@
               "title": "KBS 사랑과 전쟁",
               "url": "https://www.tving.com/live/C52380",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC1500/ko/20251022/0821/C52380.jpg"
+            },
+            {
+              "title": "OCN",
+              "url": "https://www.tving.com/live/C07381",
+              "image_url": "https://stillshot.tving.com/thumbnail_current/C07381_640x360.jpg"
             }
           ],
           "works_complete": false,
@@ -318,9 +319,9 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261113/0722/P001793986.jpg"
             },
             {
-              "title": "기프트",
-              "url": "https://www.tving.com/contents/P001793412",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261207/1102/P001793412.jpg"
+              "title": "내 새끼의 연애 3",
+              "url": "https://www.tving.com/contents/P001793786",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261126/0225/P001793786.jpg"
             },
             {
               "title": "대리수능",
@@ -328,14 +329,14 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1110/ko/20261102/0414/P001793411.jpg"
             },
             {
-              "title": "신인감독 김연경2",
-              "url": "https://www.tving.com/contents/P001792268",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260922/2152/P001792268.jpg"
-            },
-            {
               "title": "그냥사람친구",
               "url": "https://www.tving.com/contents/P001794074",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261201/0259/P001794074.jfif"
+            },
+            {
+              "title": "기프트",
+              "url": "https://www.tving.com/contents/P001793412",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261207/1102/P001793412.jpg"
             },
             {
               "title": "보검매직컬 시즌2",
@@ -343,9 +344,9 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261118/0432/P001793657.jpg"
             },
             {
-              "title": "냉장고를 부탁해 since 2014",
-              "url": "https://www.tving.com/contents/P001765388",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20241212/0436/P001765388.jpg"
+              "title": "신인감독 김연경2",
+              "url": "https://www.tving.com/contents/P001792268",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260922/2152/P001792268.jpg"
             }
           ],
           "works_complete": false,
@@ -362,44 +363,44 @@
           "url": "",
           "works": [
             {
-              "title": "강아지 이름도 바꿔버리는 통영 사투리 ㅋㅋ #보검매직컬2",
-              "url": "https://www.tving.com/shorts/VT0000350793?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122206097&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000350793/20261218005256/423046a187514e78bafa07777a00c235.webp"
+              "title": "아이고 아들아...🤦",
+              "url": "https://www.tving.com/shorts/VT0000354163?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122406060&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000354163/20261222071252/ede140fb5a1d4ca083c13310773944a3.webp"
             },
             {
-              "title": "체력이 말이 안 됨ㄷㄷ",
-              "url": "https://www.tving.com/shorts/VT0000353079?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122206027&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000353079/20261221064010/f50b6e26b9214aae8f43724d83367982.webp"
+              "title": "아들을 딸로 바꾸는 주술 이게 된다고? ㄷㄷ",
+              "url": "https://www.tving.com/shorts/VT0000355192?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122406002&",
+              "image_url": "https://image.tving.com/ntgs/clip/shorts/highlight/202612/VT0000355192/20261223141211/ad4d72b02f7d40a484f391d0add9a2ee.webp"
             },
             {
-              "title": "축🎉 덕천고 야구부 첫 승🎉 #기프트",
-              "url": "https://www.tving.com/shorts/VT0000352376?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122206057&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000352376/20261220140028/83760c44a7e144f7b286df03e9a954bb.webp"
+              "title": "동물도 잘생긴 사람 좋아함",
+              "url": "https://www.tving.com/shorts/VT0000354174?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122406047&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000354174/20261222071253/456f68efa8124410bfc7bea66081fefc.webp"
             },
             {
-              "title": "수능 대신 간이식.. 모두를 울린 이야기",
-              "url": "https://www.tving.com/shorts/VT0000353697?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122206012&",
-              "image_url": "https://image.tving.com/ntgs/clip/shorts/highlight/202612/VT0000353697/20261222111547/31bbb04dcbb548d4986ae1cd1e88ea3d.webp"
+              "title": "잡힌 줄 알았는데... 대통령 후보가 된 이교신 #두번째시그널",
+              "url": "https://www.tving.com/shorts/VT0000355057?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122406050&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000355057/20261223020242/400dcc6808b44c969d823dd4e2963d54.webp"
             },
             {
-              "title": "위로 필요없는 극T 설인아 ㅋㅋ",
-              "url": "https://www.tving.com/shorts/VT0000353080?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122206038&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000353080/20261221064032/9c0e003bbb424a298b3c7db6bb833673.webp"
+              "title": "사고보다 아빠 자책이 더 아팠던 아들의 진심",
+              "url": "https://www.tving.com/shorts/VT0000354761?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122406008&",
+              "image_url": "https://image.tving.com/ntgs/clip/shorts/AI/202612/VT0000354761/20261223100729/a166727d4c494764b01d83491114b428.webp"
             },
             {
-              "title": "고딩 때부터 10년을 만났는데 이별 사유가 남친의 취준이라니💥💦 #뜨거운안녕",
-              "url": "https://www.tving.com/shorts/VT0000352921?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122206066&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000352921/20261221052523/bbddae84dc824255aae09ee8aae1ff1e.webp"
+              "title": "호적 밖 아들들의 살벌한 건강검진",
+              "url": "https://www.tving.com/shorts/VT0000354765?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122406092&",
+              "image_url": "https://image.tving.com/ntgs/clip/shorts/AI/202612/VT0000354765/20261223100821/96d2c6fce61a46f598ffc1e2a44a4251.webp"
             },
             {
-              "title": "국어 80분 쫓긴다면 이것부터 공략해라",
-              "url": "https://www.tving.com/shorts/VT0000353693?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122206026&",
-              "image_url": "https://image.tving.com/ntgs/clip/shorts/highlight/202612/VT0000353693/20261222111356/632ca82fcf1e4581b797d02489fdc77f.webp"
+              "title": "지금 네 얘기 하는 거야",
+              "url": "https://www.tving.com/shorts/VT0000354168?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122406025&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000354168/20261222071252/f4f9b3ba65a64c6c95d19b15baccede0.webp"
             },
             {
-              "title": "한지현 왜 이렇게 빨라ㄷㄷ",
-              "url": "https://www.tving.com/shorts/VT0000353034?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122206024&",
-              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000353034/20261221063030/893a2d1dc118423e9d231c313f8773cb.webp"
+              "title": "플러팅 폭주한 준수",
+              "url": "https://www.tving.com/shorts/VT0000354166?threadId=THR%23AI_REC_SHT_BAND_MAIN%23kr_c02%232026122406081&",
+              "image_url": "https://image.tving.com/ntgs/clip/prod/common/202612/VT0000354166/20261222071252/ddbdd80fb32847e88d8df11a3280f617.webp"
             }
           ],
           "works_complete": false,
@@ -416,6 +417,11 @@
           "url": "",
           "works": [
             {
+              "title": "암살자(들)",
+              "url": "https://www.tving.com/contents/M000381467",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261221/0325/M000381467.jpg"
+            },
+            {
               "title": "임영웅│아임히어로더스타디움2",
               "url": "https://www.tving.com/contents/M000381434",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261211/0642/M000381434.jpg"
@@ -431,6 +437,16 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261211/0643/M000381437.jpg"
             },
             {
+              "title": "모자 쓴 고양이",
+              "url": "https://www.tving.com/contents/M000381428",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261218/0336/M000381428.jpg"
+            },
+            {
+              "title": "미트 페어런츠 4",
+              "url": "https://www.tving.com/contents/M000381466",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261218/0337/M000381466.jpg"
+            },
+            {
               "title": "듄",
               "url": "https://www.tving.com/contents/M000380399",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20260730/1250/M000380399.jpg"
@@ -439,21 +455,6 @@
               "title": "듄: 파트 2",
               "url": "https://www.tving.com/contents/M000380400",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261021/0611/M000380400.jpg"
-            },
-            {
-              "title": "마더 메리",
-              "url": "https://www.tving.com/contents/M000381436",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261211/0639/M000381436.jpg"
-            },
-            {
-              "title": "여전히 찬란하게",
-              "url": "https://www.tving.com/contents/M000381435",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261215/0704/M000381435.jpg"
-            },
-            {
-              "title": "스크루지: 크리스마스 캐럴",
-              "url": "https://www.tving.com/contents/M000381439",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261214/0446/M000381439.jpg"
             }
           ],
           "works_complete": false,
@@ -475,14 +476,19 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260904/0529/P001791455.jpg"
             },
             {
+              "title": "명탐정 코난 24기 (더빙)",
+              "url": "https://www.tving.com/contents/P001784913",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260410/1640/P001784913.jpg"
+            },
+            {
+              "title": "빌려준 마력은 리볼빙으로 강제징수",
+              "url": "https://www.tving.com/contents/P001793751",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261027/0025/P001793751.jpg"
+            },
+            {
               "title": "반딧불이의 혼례(자막)",
               "url": "https://www.tving.com/contents/P001792812",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261103/0739/P001792812.jpg"
-            },
-            {
-              "title": "명탐정 코난 25기 (더빙)",
-              "url": "https://www.tving.com/contents/P001794363",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261120/1733/P001794363.jpg"
             },
             {
               "title": "꿈빛파티시엘",
@@ -490,24 +496,19 @@
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20160131/P000241379.jpg"
             },
             {
-              "title": "블랙클로버 New Chapter(자막)",
-              "url": "https://www.tving.com/contents/P001792592",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261002/0555/P001792592.jpg"
+              "title": "세계 최강의 마녀, 시작했습니다(자막)",
+              "url": "https://www.tving.com/contents/P001792776",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261006/1121/P001792776.jpg"
             },
             {
-              "title": "전생한 대성녀는 성녀임을 숨긴다",
-              "url": "https://www.tving.com/contents/P001792653",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261003/0225/P001792653.jpg"
+              "title": "강철의 연금술사 BROTHERHOOD (자막)",
+              "url": "https://www.tving.com/contents/P001788398",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260619/0605/P001788398.jpg"
             },
             {
-              "title": "우리 남동생들이 죄송합니다",
-              "url": "https://www.tving.com/contents/P001789437",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260712/1420/P001789437.jpg"
-            },
-            {
-              "title": "오니의 신부",
-              "url": "https://www.tving.com/contents/P001789173",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260706/1455/P001789173.jpg"
+              "title": "먼작귀 몰아보기 2기",
+              "url": "https://www.tving.com/contents/P001792929",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261019/0013/P001792929.jpg"
             }
           ],
           "works_complete": false,
@@ -524,7 +525,7 @@
           "url": "",
           "works": [
             {
-              "title": "구미호뎐 : 연의 시작",
+              "title": "구미호뎐: 연의 시작",
               "url": "https://www.tving.com/contents/P001795842",
               "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261216/0106/P001795842.jpg"
             },
@@ -560,17 +561,17 @@
           "works_status": ""
         },
         {
-          "id": "c0a04a0d860bdb67",
-          "title": "대리수능",
+          "id": "30cbbb580b2eb063",
+          "title": "대탈출 : 도시괴담",
           "description": "",
           "position": 9,
           "kind": "promotion",
           "url": "",
           "works": [
             {
-              "title": "대리수능",
-              "url": "https://www.tving.com/contents/P001793411",
-              "image_url": "https://image.tving.com/ntgs/operation/curation/2026/12/08/1796716264_1.jpg"
+              "title": "대탈출 : 도시괴담",
+              "url": "https://www.tving.com/contents/P001793986",
+              "image_url": "https://image.tving.com/ntgs/operation/curation/2026/11/26/1795673083_1.png"
             }
           ],
           "works_complete": false,
@@ -579,52 +580,52 @@
           "works_status": ""
         },
         {
-          "id": "7c9355ae6a5a2d27",
-          "title": "압도적 몰입감의 웰메이드 수사물",
+          "id": "36ada64ee0294d6a",
+          "title": "해피 메리 크리스마스",
           "description": "",
           "position": 10,
           "kind": "theme",
           "url": "",
           "works": [
             {
-              "title": "두번째 시그널",
-              "url": "https://www.tving.com/contents/P001794652",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261207/1104/P001794652.jpg"
+              "title": "산타셰프",
+              "url": "https://www.tving.com/contents/P001795925",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261218/0656/P001795925.jpg"
             },
             {
-              "title": "시그널",
-              "url": "https://www.tving.com/contents/P000232417",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1180/ko/20240110/0743/P000232417.jpg"
+              "title": "미드나잇 인 뉴욕",
+              "url": "https://www.tving.com/contents/M000228541",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM1120/ko/20241128/0508/M000228541.jpg"
             },
             {
-              "title": "허수아비",
-              "url": "https://www.tving.com/contents/P001784511",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260324/0015/P001784511.jpg"
+              "title": "마니또 클럽",
+              "url": "https://www.tving.com/contents/P001782371",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260324/0432/P001782371.jpg"
             },
             {
-              "title": "비밀의 숲",
-              "url": "https://www.tving.com/contents/P000380913",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20170603/P000380913.jpg"
+              "title": "스크루지: 크리스마스 캐럴",
+              "url": "https://www.tving.com/contents/M000381439",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20261214/0446/M000381439.jpg"
             },
             {
-              "title": "라이프 온 마스",
-              "url": "https://www.tving.com/contents/P000569739",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1170/ko/20180605/P000569739.jpg"
+              "title": "크리스마스 두-오버",
+              "url": "https://www.tving.com/contents/M000377872",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20250410/0146/M000377872.jpg"
             },
             {
-              "title": "WATCHER (왓쳐)",
-              "url": "https://www.tving.com/contents/P000934156",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1170/ko/20240531/0120/P000934156.jpg"
+              "title": "산타 앤 컴퍼니",
+              "url": "https://www.tving.com/contents/M000272835",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM1110/ko/20241128/0515/M000272835.jpg"
             },
             {
-              "title": "모범형사",
-              "url": "https://www.tving.com/contents/P001273466",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20231218/2212/P001273466.jpg"
+              "title": "크리스마스의 기적: 욜키1",
+              "url": "https://www.tving.com/contents/M000128105",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM2100/ko/20231127/1606/M000128105.jpg"
             },
             {
-              "title": "자백",
-              "url": "https://www.tving.com/contents/P000826163",
-              "image_url": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1140/ko/20231026/0719/P000826163.jpg"
+              "title": "저스트 프렌드",
+              "url": "https://www.tving.com/contents/M000367057",
+              "image_url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM1160/ko/20241128/0507/M000367057.jpg"
             }
           ],
           "works_complete": false,
@@ -633,14 +634,11 @@
           "works_status": ""
         }
       ],
-      "error_code": "http_error",
-      "access_mode": "unconfirmed",
-      "section_count": null,
-      "http_status": 403,
       "public_lists": [],
-      "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
+      "error_code": "",
+      "access_mode": "public",
       "page_title": "TVING",
-      "attempt_environment": "github_actions_global"
+      "section_count": 10
     },
     {
       "id": "coupang",
@@ -654,7 +652,7 @@
       "status": "unavailable",
       "last_success_status": "",
       "freshness": "none",
-      "checked_at": "2026-12-23T06:56:02+00:00",
+      "checked_at": "2026-12-24T07:06:36+00:00",
       "last_success_at": "",
       "complete": false,
       "promotions": [],
@@ -665,14 +663,25 @@
       "http_status": 403,
       "official_updates": [
         {
-          "video_id": "CTlNH6ZaIU8",
+          "video_id": "6sgULkkH23M",
           "title": "에겐남에서 테토남으로 이미지 변신한 규카츠ㅋㅋ [스마일 클리닉] 4화 예고편",
           "work_title": "스마일 클리닉",
-          "url": "https://www.youtube.com/watch?v=CTlNH6ZaIU8",
-          "image_url": "https://i.ytimg.com/vi/CTlNH6ZaIU8/hqdefault.jpg",
-          "published_at": "2026-12-22T13:00:06Z",
+          "url": "https://www.youtube.com/watch?v=6sgULkkH23M",
+          "image_url": "https://i.ytimg.com/vi/6sgULkkH23M/hqdefault.jpg",
+          "published_at": "2026-12-24T05:44:59Z",
           "position": 1,
-          "source_position": "4",
+          "source_position": "1",
+          "update_kind": "trailer"
+        },
+        {
+          "video_id": "8qRxKQf_rks",
+          "title": "한일전이 되면 달라진다. 이번엔 무속이다 🔥 [한일 무당전] 티저 예고편",
+          "work_title": "한일 무당전",
+          "url": "https://www.youtube.com/watch?v=8qRxKQf_rks",
+          "image_url": "https://i.ytimg.com/vi/8qRxKQf_rks/hqdefault.jpg",
+          "published_at": "2026-12-23T22:00:37Z",
+          "position": 2,
+          "source_position": "2",
           "update_kind": "trailer"
         },
         {
@@ -682,8 +691,8 @@
           "url": "https://www.youtube.com/watch?v=TF3YlXRO-ZY",
           "image_url": "https://i.ytimg.com/vi/TF3YlXRO-ZY/hqdefault.jpg",
           "published_at": "2026-12-21T23:00:20Z",
-          "position": 2,
-          "source_position": "7",
+          "position": 3,
+          "source_position": "9",
           "update_kind": "trailer"
         },
         {
@@ -693,8 +702,8 @@
           "url": "https://www.youtube.com/watch?v=ysr6sLs0Dko",
           "image_url": "https://i.ytimg.com/vi/ysr6sLs0Dko/hqdefault.jpg",
           "published_at": "2026-12-23T04:00:30Z",
-          "position": 3,
-          "source_position": "1",
+          "position": 4,
+          "source_position": "4",
           "update_kind": "announcement"
         },
         {
@@ -704,27 +713,16 @@
           "url": "https://www.youtube.com/watch?v=k3UemgLoBZ8",
           "image_url": "https://i.ytimg.com/vi/k3UemgLoBZ8/hqdefault.jpg",
           "published_at": "2026-12-19T06:00:27Z",
-          "position": 4,
-          "source_position": "26",
-          "update_kind": "announcement"
-        },
-        {
-          "video_id": "cF3YBTPmH0A",
-          "title": "금손 자매의 만남, 왕사녀의 선택은 👀 [저스트 메이크업] 시즌2 8-9화 선공개 클립",
-          "work_title": "저스트 메이크업",
-          "url": "https://www.youtube.com/watch?v=cF3YBTPmH0A",
-          "image_url": "https://i.ytimg.com/vi/cF3YBTPmH0A/hqdefault.jpg",
-          "published_at": "2026-12-17T10:00:35Z",
           "position": 5,
-          "source_position": "49",
+          "source_position": "28",
           "update_kind": "announcement"
         }
       ],
       "official_updates_scope": "official_channel",
       "official_updates_source_url": "https://www.youtube.com/channel/UCjn-VbcIkAeXQKCmLJV8YwQ",
       "official_updates_source_method": "youtube_api",
-      "official_updates_checked_at": "2026-12-23T06:56:02+00:00",
-      "official_updates_last_success_at": "2026-12-23T06:56:02+00:00",
+      "official_updates_checked_at": "2026-12-24T07:06:36+00:00",
+      "official_updates_last_success_at": "2026-12-24T07:06:36+00:00",
       "official_updates_freshness": "current",
       "capture_scope": "",
       "page_title": "",
@@ -742,8 +740,8 @@
       "locale_requested": "ko-KR",
       "last_success_status": "promotion_only",
       "freshness": "current",
-      "checked_at": "2026-12-23T06:56:02+00:00",
-      "last_success_at": "2026-12-23T06:56:02+00:00",
+      "checked_at": "2026-12-24T07:06:36+00:00",
+      "last_success_at": "2026-12-24T07:06:36+00:00",
       "complete": false,
       "capture_scope": "공개 홍보 화면의 목록 · 확인한 항목 최대 8개",
       "promotions": [
@@ -799,39 +797,39 @@
               "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1e421-ecd1-78a1-a7c2-1d0c03d82774/compose?format=webp&width=467&label=top_ranked_1_067"
             },
             {
+              "title": "쥬얼스타 캐치! 티니핑",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_2_067"
+            },
+            {
               "title": "재혼황후",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-b02d61cd-3aab-4412-b33d-3512712a91f0",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a19ff1-f38f-7048-b81b-9fe387162e13/compose?format=webp&width=467&label=top_ranked_2_hulu-original-series_067"
-            },
-            {
-              "title": "한강",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-b608fad8-af03-4ab2-8696-4d5eb16257ee",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ad43-d81f-71ad-a94b-647a06f2b996/compose?format=webp&width=467&label=top_ranked_3_hulu-original-series_067"
-            },
-            {
-              "title": "로키",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_4_disney-original_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a19ff1-f38f-7048-b81b-9fe387162e13/compose?format=webp&width=467&label=top_ranked_3_hulu-original-series_067"
             },
             {
               "title": "강매강",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-91d27a50-be0d-4d3c-834b-a636deafff3c",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_5_hulu-original-series_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_4_hulu-original-series_067"
+            },
+            {
+              "title": "한강",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-b608fad8-af03-4ab2-8696-4d5eb16257ee",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ad43-d81f-71ad-a94b-647a06f2b996/compose?format=webp&width=467&label=top_ranked_5_hulu-original-series_067"
+            },
+            {
+              "title": "로키",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_6_disney-original_067"
             },
             {
               "title": "라이어",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-0facd8bd-5d72-40a3-bdf9-de81110d6462",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a13e98-510e-7166-8aaf-834f86c0e10e/compose?format=webp&width=467&label=top_ranked_6_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a13e98-510e-7166-8aaf-834f86c0e10e/compose?format=webp&width=467&label=top_ranked_7_067"
             },
             {
-              "title": "쥬얼스타 캐치! 티니핑",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_7_067"
-            },
-            {
-              "title": "아파트 이웃들이 수상해",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1e9db-358e-75f7-b777-806a97aa4b9a/compose?format=webp&width=467&label=top_ranked_8_hulu-original-series_067"
+              "title": "디즈니 트위스티드 원더랜드: 애니메이션 - 에피소드 오브 사바나클로",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c9ba-fcb9-7ccc-93b7-68f8a4a6f470/compose?format=webp&width=467&label=top_ranked_8_disney-original_067"
             }
           ],
           "works_complete": false,
@@ -853,39 +851,39 @@
               "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1e421-ecd1-78a1-a7c2-1d0c03d82774/compose?format=webp&width=467&label=top_ranked_1_067"
             },
             {
+              "title": "쥬얼스타 캐치! 티니핑",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_2_067"
+            },
+            {
               "title": "재혼황후",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-b02d61cd-3aab-4412-b33d-3512712a91f0",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a19ff1-f38f-7048-b81b-9fe387162e13/compose?format=webp&width=467&label=top_ranked_2_hulu-original-series_067"
-            },
-            {
-              "title": "한강",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-b608fad8-af03-4ab2-8696-4d5eb16257ee",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ad43-d81f-71ad-a94b-647a06f2b996/compose?format=webp&width=467&label=top_ranked_3_hulu-original-series_067"
-            },
-            {
-              "title": "로키",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_4_disney-original_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a19ff1-f38f-7048-b81b-9fe387162e13/compose?format=webp&width=467&label=top_ranked_3_hulu-original-series_067"
             },
             {
               "title": "강매강",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-91d27a50-be0d-4d3c-834b-a636deafff3c",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_5_hulu-original-series_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a11760-a7ae-7ef8-8d71-d93c121253d8/compose?format=webp&width=467&label=top_ranked_4_hulu-original-series_067"
+            },
+            {
+              "title": "한강",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-b608fad8-af03-4ab2-8696-4d5eb16257ee",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ad43-d81f-71ad-a94b-647a06f2b996/compose?format=webp&width=467&label=top_ranked_5_hulu-original-series_067"
+            },
+            {
+              "title": "로키",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a120cd-4b2e-7f30-bc91-6d6d24e07ed6/compose?format=webp&width=467&label=top_ranked_6_disney-original_067"
             },
             {
               "title": "라이어",
               "url": "https://www.disneyplus.com/ko-kr/browse/entity-0facd8bd-5d72-40a3-bdf9-de81110d6462",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a13e98-510e-7166-8aaf-834f86c0e10e/compose?format=webp&width=467&label=top_ranked_6_067"
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a13e98-510e-7166-8aaf-834f86c0e10e/compose?format=webp&width=467&label=top_ranked_7_067"
             },
             {
-              "title": "쥬얼스타 캐치! 티니핑",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edec-0cca-777c-bb64-ac8d6da02f50/compose?format=webp&width=467&label=top_ranked_7_067"
-            },
-            {
-              "title": "아파트 이웃들이 수상해",
-              "url": "https://www.disneyplus.com/ko-kr/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
-              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1e9db-358e-75f7-b777-806a97aa4b9a/compose?format=webp&width=467&label=top_ranked_8_hulu-original-series_067"
+              "title": "디즈니 트위스티드 원더랜드: 애니메이션 - 에피소드 오브 사바나클로",
+              "url": "https://www.disneyplus.com/ko-kr/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+              "image_url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c9ba-fcb9-7ccc-93b7-68f8a4a6f470/compose?format=webp&width=467&label=top_ranked_8_disney-original_067"
             }
           ],
           "works_complete": false,
@@ -957,44 +955,52 @@
       "id": "wavve",
       "name": "wavve",
       "url": "https://www.wavve.com/",
+      "source_url": "https://www.wavve.com/",
+      "scope": "public_home",
+      "status": "ok",
       "observed_environment": "github_actions_global",
       "country_verified": false,
       "locale_requested": "ko-KR",
-      "source_url": "https://www.wavve.com/",
-      "scope": "public_home",
-      "status": "unavailable",
       "last_success_status": "ok",
-      "freshness": "stale",
-      "checked_at": "2026-12-23T06:56:02+00:00",
-      "last_success_at": "2026-12-22T07:21:24+00:00",
+      "freshness": "current",
+      "checked_at": "2026-12-24T07:06:36+00:00",
+      "last_success_at": "2026-12-24T07:06:36+00:00",
       "complete": false,
+      "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
       "promotions": [
         {
-          "title": "기타_2026 연말 결산",
-          "url": "",
-          "image_url": "https://image.wavve.com/operation/image/banner/202612/1797242359599676413.jpg",
+          "title": "방송_언노운",
+          "url": "http://www.wavve.com/player/vod?programid=F6601_F66000000071&landing=season",
+          "image_url": "https://image.wavve.com/operation/image/banner/202612/1798002110078866172.jpg",
           "position": 1,
           "placement": "공개 메인 배너"
         },
         {
-          "title": "OG_연애남매2_5 (6화 스틸)",
-          "url": "http://www.wavve.com/player/vod?programid=C9901_C99000000203&landing=season",
-          "image_url": "https://image.wavve.com/operation/image/banner/202612/1797427455093318422.jpg",
+          "title": "M_판사 이한영_1",
+          "url": "http://www.wavve.com/player/vod?programid=M_T60507G&landing=season",
+          "image_url": "https://image.wavve.com/operation/image/banner/202512/1766984574609063576.jpg",
           "position": 2,
           "placement": "공개 메인 배너"
         },
         {
-          "title": "중드_봉지생춘: 비운의 신부",
-          "url": "http://www.wavve.com/player/vod?programid=C8401_C84000000231&landing=season",
-          "image_url": "https://image.wavve.com/operation/image/banner/202612/1796694952039372803.jpg",
+          "title": "영드_골드 디거",
+          "url": "http://www.wavve.com/player/vod?programid=H04_VOD000000756&landing=season",
+          "image_url": "https://image.wavve.com/operation/image/banner/202612/1798011778719282288.jpg",
           "position": 3,
           "placement": "공개 메인 배너"
         },
         {
-          "title": "영플_살인자 리포트",
-          "url": "http://www.wavve.com/player/movie?movieid=MV_C901_SG0000188236&landing=season",
-          "image_url": "https://image.wavve.com/operation/image/banner/202510/1760691689360613185.jpg",
+          "title": "영화ep_해리포터(마법사의돌)",
+          "url": "",
+          "image_url": "https://image.wavve.com/banner/pooq/2022/20220811_banner_095452.jpg",
           "position": 4,
+          "placement": "공개 메인 배너"
+        },
+        {
+          "title": "영플_오디세이",
+          "url": "http://www.wavve.com/player/movie?movieid=MV_CG01_NU0000011978&landing=season",
+          "image_url": "https://image.wavve.com/operation/image/banner/202611/1796001924749276345.jpg",
+          "position": 5,
           "placement": "공개 메인 배너"
         }
       ],
@@ -1008,44 +1014,44 @@
           "url": "",
           "works": [
             {
-              "title": "연애남매2",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202612/1796962396689991533.jpg"
-            },
-            {
               "title": "WAR: 이혼 전쟁",
               "url": "",
               "image_url": "https://image.wavve.com/meta/image/202611/1795084020437486887.jpg"
             },
             {
-              "title": "5시부터 9시까지 나를 사랑한 스님",
+              "title": "연애남매2",
               "url": "",
-              "image_url": "https://image.wavve.com/202008/20200803/c7e2ccd4650a1141272cfd750dd6aec7.jpg"
+              "image_url": "https://image.wavve.com/meta/image/202612/1796962396689991533.jpg"
+            },
+            {
+              "title": "슬픈열대",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202612/1797313613616884621.jpg"
+            },
+            {
+              "title": "내 새끼의 연애3",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202611/1793865426507947538.jpg"
+            },
+            {
+              "title": "암살자(들)",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202612/1797917390143423357.jpg"
+            },
+            {
+              "title": "산독기 프로젝트",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202611/1795762801080063547.jpg"
+            },
+            {
+              "title": "어벤져스: 엔드게임",
+              "url": "",
+              "image_url": "https://image.wavve.com/movieImg/MovieGroup/2023/GMV_CA01_DY0000011491-Vertical_LogoY-re.jpg"
             },
             {
               "title": "미스터트롯4",
               "url": "",
               "image_url": "https://image.wavve.com/meta/image/202612/1797300907875915176.jpg"
-            },
-            {
-              "title": "문무",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202611/1793527972391554640.jpg"
-            },
-            {
-              "title": "듄",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202404/1713154371722415483.jpg"
-            },
-            {
-              "title": "셰프들의 겨울방학",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202612/1797493351750479850.jpg"
-            },
-            {
-              "title": "동절기",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202611/1794464064239955957.jpg"
             }
           ],
           "works_complete": false,
@@ -1062,29 +1068,19 @@
           "url": "",
           "works": [
             {
-              "title": "탐정들의 영업비밀",
+              "title": "내 새끼의 연애",
               "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202402/1708420314282642775.jpg"
+              "image_url": "https://image.wavve.com/meta/image/202611/1793864891441562733.jpg"
             },
             {
-              "title": "오은영 리포트",
+              "title": "라디오스타",
               "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202605/1778160073458358506.jpg"
+              "image_url": "https://image.wavve.com/meta/image/202311/1700742608486397915.jpg"
             },
             {
-              "title": "히든아이",
+              "title": "개와 늑대의 시간",
               "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202601/1767690741929404643.jpg"
-            },
-            {
-              "title": "신인감독 김연경",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202609/1790043942440770373.jpg"
-            },
-            {
-              "title": "나 혼자 산다",
-              "url": "",
-              "image_url": "https://image.wavve.com/meta/image/202512/1765516375305815397.jpg"
+              "image_url": "https://image.wavve.com/meta/image/202508/1754545528123716477.jpg"
             },
             {
               "title": "미스터트롯",
@@ -1095,6 +1091,16 @@
               "title": "욕망의 덫",
               "url": "",
               "image_url": "https://image.wavve.com/meta/image/202608/1786002728123067862.jpg"
+            },
+            {
+              "title": "유 퀴즈 온 더 블럭",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202601/1768269987354873788.jpg"
+            },
+            {
+              "title": "나 혼자 산다",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202512/1765516375305815397.jpg"
             },
             {
               "title": "연애남매",
@@ -1108,10 +1114,64 @@
           "works_status": "observed"
         },
         {
+          "id": "a13821407e879d7e",
+          "title": "웨이브에서만 볼 수 있는 작품",
+          "description": "모든것은 다.웨이브다. 오리지널도 역시 웨이브다.",
+          "position": 3,
+          "kind": "theme",
+          "url": "",
+          "works": [
+            {
+              "title": "연애남매2",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202612/1796962396689991533.jpg"
+            },
+            {
+              "title": "런 투게더",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202611/1795584646744749309.jpg"
+            },
+            {
+              "title": "동절기",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202611/1794464064239955957.jpg"
+            },
+            {
+              "title": "국보",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202612/1796106096044638404.jpg"
+            },
+            {
+              "title": "무한상사 - 하와수 네버다이",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202611/1796002057194377556.jpg"
+            },
+            {
+              "title": "여름방학",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202610/1790907520476584005.jpg"
+            },
+            {
+              "title": "지옥의 짬밥",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202611/1793755287040555569.jpg"
+            },
+            {
+              "title": "각설탕 소리",
+              "url": "",
+              "image_url": "https://image.wavve.com/meta/image/202610/1791856497142223502.jpg"
+            }
+          ],
+          "works_complete": false,
+          "items_kind": "works",
+          "placement": "",
+          "works_status": "observed"
+        },
+        {
           "id": "f6b160fff0150af5",
           "title": "요일별 콘텐츠",
           "description": "",
-          "position": 3,
+          "position": 4,
           "kind": "calendar",
           "url": "",
           "works": [],
@@ -1124,8 +1184,21 @@
           "id": "ba9586bf2fbe7241",
           "title": "두근두근 Coming Soon",
           "description": "",
-          "position": 4,
+          "position": 5,
           "kind": "new",
+          "url": "",
+          "works": [],
+          "works_complete": false,
+          "items_kind": "works",
+          "placement": "",
+          "works_status": "not_loaded"
+        },
+        {
+          "id": "625d05bff59da876",
+          "title": "도대체 뭐 하는 회사예요?",
+          "description": "",
+          "position": 6,
+          "kind": "theme",
           "url": "",
           "works": [],
           "works_complete": false,
@@ -1137,14 +1210,39 @@
           "id": "17d0ec8cf1a357f9",
           "title": "웨이브에서 만나는 가장 빠른 최신 영화 추천",
           "description": "",
-          "position": 5,
+          "position": 7,
           "kind": "theme",
           "url": "",
           "works": [
             {
+              "title": "미트 페어런츠 4",
+              "url": "",
+              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797919747162620961.jpg"
+            },
+            {
+              "title": "모자 쓴 고양이",
+              "url": "",
+              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797919591888961960.jpg"
+            },
+            {
+              "title": "암살자(들)",
+              "url": "",
+              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797917390143423357.jpg"
+            },
+            {
               "title": "머지않아, 이별입니다",
               "url": "",
               "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797575191060140248.jpg"
+            },
+            {
+              "title": "청어",
+              "url": "",
+              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797575019920918482.jpg"
+            },
+            {
+              "title": "여전히 찬란하게",
+              "url": "",
+              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797384608403825730.jpg"
             },
             {
               "title": "슬픈열대",
@@ -1152,34 +1250,9 @@
               "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797313613616884621.jpg"
             },
             {
-              "title": "뮤티니",
-              "url": "",
-              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797300374051512964.jpg"
-            },
-            {
-              "title": "임영웅: 아임 히어로 더 스타디움 2",
-              "url": "",
-              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797313666633450976.jpg"
-            },
-            {
-              "title": "아더 마미",
-              "url": "",
-              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797214279172053045.jpg"
-            },
-            {
-              "title": "스크루지: 크리스마스 캐럴",
-              "url": "",
-              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797214337100224156.jpg"
-            },
-            {
               "title": "마더 메리",
               "url": "",
               "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797313510128689029.jpg"
-            },
-            {
-              "title": "여전히 찬란하게",
-              "url": "",
-              "image_url": "https://image.wavve.com/v1/thumbnails/480_720/meta/image/202612/1797384608403825730.jpg"
             }
           ],
           "works_complete": false,
@@ -1188,13 +1261,11 @@
           "works_status": "observed"
         }
       ],
-      "error_code": "network_error",
-      "access_mode": "unconfirmed",
-      "section_count": null,
       "public_lists": [],
-      "capture_scope": "공개 홈에서 확인한 콘텐츠 영역 최대 10개 · 영역별 작품 최대 8편",
+      "error_code": "",
+      "access_mode": "public",
       "page_title": "Wavve(웨이브)",
-      "attempt_environment": "github_actions_global"
+      "section_count": 7
     }
   ]
 }
