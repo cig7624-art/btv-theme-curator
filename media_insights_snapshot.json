@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-28T03:48:37+00:00",
+  "collected_at": "2026-12-29T05:12:48+00:00",
   "sources": [
     {
       "id": "netflix_ir",
@@ -8,8 +8,8 @@
       "company": "Netflix",
       "url": "https://ir.netflix.net/rss/pressrelease.aspx",
       "status": "ok",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
-      "last_success_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "last_success_at": "2026-12-29T05:12:48+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 4
@@ -20,8 +20,8 @@
       "company": "Disney",
       "url": "https://thewaltdisneycompany.com/investor-relations/",
       "status": "partial",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
-      "last_success_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "last_success_at": "2026-12-29T05:12:48+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 3,
       "retained_item_count": 5
@@ -32,8 +32,8 @@
       "company": "Amazon",
       "url": "https://ir.aboutamazon.com/rss/pressrelease.aspx",
       "status": "ok",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
-      "last_success_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "last_success_at": "2026-12-29T05:12:48+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 5
@@ -44,7 +44,7 @@
       "company": "Comcast",
       "url": "https://www.cmcsa.com/financial-information/quarterly-results",
       "status": "unavailable",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "last_success_at": "2026-12-13T10:41:29+00:00",
       "error_code": "http_403",
       "item_count": 0,
@@ -56,8 +56,8 @@
       "company": "Disney",
       "url": "https://thewaltdisneycompany.com/feed/",
       "status": "ok",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
-      "last_success_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "last_success_at": "2026-12-29T05:12:48+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 12
@@ -68,8 +68,8 @@
       "company": "Amazon",
       "url": "https://www.aboutamazon.com/news/entertainment",
       "status": "ok",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
-      "last_success_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "last_success_at": "2026-12-29T05:12:48+00:00",
       "error_code": "",
       "item_count": 1,
       "retained_item_count": 3
@@ -80,7 +80,7 @@
       "company": "SKT",
       "url": "https://news.sktelecom.com/feed",
       "status": "unavailable",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "last_success_at": "",
       "error_code": "no_business_documents",
       "item_count": 0,
@@ -92,8 +92,8 @@
       "company": "SK브로드밴드",
       "url": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
       "status": "ok",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
-      "last_success_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "last_success_at": "2026-12-29T05:12:48+00:00",
       "error_code": "",
       "item_count": 4,
       "retained_item_count": 5
@@ -104,9 +104,9 @@
       "company": "KT",
       "url": "https://corp.kt.com/html/promote/news/report_list.html",
       "status": "unavailable",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "last_success_at": "",
-      "error_code": "no_business_documents",
+      "error_code": "timeout",
       "item_count": 0,
       "retained_item_count": 0
     },
@@ -116,8 +116,8 @@
       "company": "LG유플러스",
       "url": "https://news.lguplus.com/category/%ED%94%84%EB%A0%88%EC%8A%A4%EC%84%BC%ED%84%B0/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C",
       "status": "partial",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
-      "last_success_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "last_success_at": "2026-12-29T05:12:48+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 1,
       "retained_item_count": 4
@@ -128,7 +128,7 @@
       "company": "쿠팡플레이",
       "url": "https://news.coupang.com/feed/",
       "status": "unavailable",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "last_success_at": "",
       "error_code": "http_403",
       "item_count": 0,
@@ -140,14 +140,108 @@
       "company": "CJ ENM",
       "url": "https://www.cjenm.com/ko/news/",
       "status": "partial",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
-      "last_success_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "last_success_at": "2026-12-29T05:12:48+00:00",
       "error_code": "some_documents_unavailable",
       "item_count": 4,
-      "retained_item_count": 14
+      "retained_item_count": 15
     }
   ],
   "items": [
+    {
+      "id": "mi-9515a0555aed132af1",
+      "source_id": "cjenm_products",
+      "company": "CJ ENM",
+      "topic": "sports_content",
+      "title": "CJ ENM, 국내외 광고 시상식서 12개 상 수상… 종합 미디어 솔루션 경쟁력 입증",
+      "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/",
+      "published_at": "2026-12-28",
+      "collected_at": "2026-12-29T05:12:48+00:00",
+      "country": "KR",
+      "period": "",
+      "source_name": "CJ ENM 공식 뉴스",
+      "source_type": "official_media_announcement",
+      "excerpt": "- CJ ENM, ‘DA&E 콘텐츠 어워드’ AI 기반 공익광고·글로벌 통합 마케팅으로 2관왕\n- CJ 메조미디어, 구글 광고 캠페인부터 메타, 네이버, 카카오 등 파트너사 수상까지 9개 상 수상\n- DXE, ‘대한민국 디지털광고대상’ 통합 퍼포먼스 부문 우수상… 6년 연속 수상 행진\nCJ ENM(대표이사 윤상현)이 디지털 마케팅 기업 CJ 메조미디어, 디지털 광고대행사 DXE(디엑스이)와 함께 올해 국내외 주요 광고 시상식과 파트너 어워즈에서 총 12개의 상을 수상하며 ‘종합 미디어 솔루션 파트너’로서의 경쟁력을 입증했다.\n이번 성과는 광고 기획과 AI 크리에이티브 제작, 국내외 주요 플랫폼 미디어 전략 및 운영, 데이터 기반 퍼포먼스 최적화까지 광고 밸류체인 전 영역에서 3사의 전문성과 실행 역량이 고르게 인정받았다는 점에서 의미가 크다.",
+      "body_text": "- CJ ENM, ‘DA&E 콘텐츠 어워드’ AI 기반 공익광고·글로벌 통합 마케팅으로 2관왕\n- CJ 메조미디어, 구글 광고 캠페인부터 메타, 네이버, 카카오 등 파트너사 수상까지 9개 상 수상\n- DXE, ‘대한민국 디지털광고대상’ 통합 퍼포먼스 부문 우수상… 6년 연속 수상 행진\nCJ ENM(대표이사 윤상현)이 디지털 마케팅 기업 CJ 메조미디어, 디지털 광고대행사 DXE(디엑스이)와 함께 올해 국내외 주요 광고 시상식과 파트너 어워즈에서 총 12개의 상을 수상하며 ‘종합 미디어 솔루션 파트너’로서의 경쟁력을 입증했다.\n이번 성과는 광고 기획과 AI 크리에이티브 제작, 국내외 주요 플랫폼 미디어 전략 및 운영, 데이터 기반 퍼포먼스 최적화까지 광고 밸류체인 전 영역에서 3사의 전문성과 실행 역량이 고르게 인정받았다는 점에서 의미가 크다.\nCJ ENM은 지난 11월 말 한국광고PR실학회가 주최한 ‘DA&E 콘텐츠 어워드(Digital AI & Experience Contents Award)’에서 정부 지자체 공공 부문 2관왕에 올랐다. 올해 100여 편의 작품이 출품된 이번 어워드에서 CJ ENM은 보건복지부·한국건강증진개발원의 음주폐해예방 공익광고 <흑기사의 은퇴>로 금상을 받았다. 광고 영상 전체를 AI로 제작하고 소재를 다변화해 방송·OTT·디지털·옥외광고(OOH)를 아우르는 통합 캠페인을 원스톱으로 전개했다.\n동상을 받은 해양수산부·한국수산회의 <Dive into K-Seafood>는 K팝의 글로벌 영향력을 한국 수산물 홍보에 접목한 캠페인이다. CJ ENM은 그룹 제로베이스원(ZEROBASEONE)과 버추얼 스테이지를 활용한 광고 기획·제작, 방송·디지털·DOOH 등 국내외 미디어 플래닝 및 집행까지 캠페인 전반을 수행했다. 전 세계 121개 국가 및 지역에 송출된 콘텐츠는 누적 조회수 약 3,000만 회를 기록했다.\nCJ 메조미디어는 광고 캠페인으로 3개, 주요 광고 플랫폼의 우수 파트너사로서 6개의 상을 받으며 디지털 광고 시장에서의 입지를 더욱 공고히 했다. ‘2026 Google Ads Impact Awards(구글 애즈 임팩트 어워즈)’에서는 AI 기반 광고 솔루션을 활용해 광고주의 해외 시장 개척과 성장을 지원한 사례로 ‘글로벌 성장’ 부문 대행사 트랙 수상자로 선정됐다. ‘2026 대한민국 공공PR대상’과 ‘DA&E 콘텐츠 어워드’에서도 각각 한국토지주택공사(LH) 청년주택 디지털 공공PR 캠페인과 백년화편의 <명절엔 떡이 답이다> AI 광고 콘텐츠로 우수상과 동상을 받았다.\n주요 광고 플랫폼과의 협업에서도 미디어 운영 전문성을 발휘했다. 광고 운영 효율 개선과 신규 광고 상품 활성화에 기여한 공로로 ‘메타 에이전시 퍼스트 어워즈 2026(Meta Agency First Awards 2026)’에서 2관왕에 오르며 3년 연속 수상했다. ‘크리테오 에이전시 어워즈 2026(Criteo Agency Awards 2026)’에서 4년 연속, ‘2026 카카오 파트너스 커넥트(2026 Kakao Partners Connect)’와 ‘2026 네이버 파트너 어워즈(2026 NAVER Partner Awards)’에서도 각각 2년 연속 수상 기록을 이어갔다. 타불라가 주최한 ‘2026 리얼라이즈: 록스타 어워즈(2026 realize: Rockstar Awards)’에서도 상을 받았다.\nDXE는 한국디지털광고협회가 주관한 ‘2026 대한민국 디지털광고대상(KODAF)’에서 브랜드웍스코리아의 광고 캠페인으로 통합 퍼포먼스 부문 우수상을 받았다. 락포트, 브룩스브라더스 등 7개 브랜드의 광고·판매 데이터를 통합 분석해 매체별 예산 배분과 운영 전략을 최적화한 사례다. DXE는 이번 수상으로 한국디지털광고협회 주관 시상식에서 6년 연속 수상 행진을 이어갔다.\nCJ ENM 관계자는 “급변하는 광고시장 환경에 발맞춰 3사의 전문 역량에 AI 등 새로운 기술을 접목하며 광고사업 혁신을 추진해 온 노력이 값진 성과로 이어져 뜻깊다”며 “앞으로도 3사 간 시너지를 극대화하고 차별화된 광고사업 경쟁력을 강화해 광고주의 비즈니스 성장을 견인하는 핵심 파트너로서의 입지를 더욱 공고히 할 것”이라고 밝혔다.",
+      "image_url": "https://web2-cf-image.cjenm.com/public/share/metamng/boards/kr/newszerobaseone01.JPG?v=1798433757",
+      "evidence": [
+        {
+          "id": "mi-9515a0555aed132af1-p001",
+          "text": "- CJ ENM, ‘DA&E 콘텐츠 어워드’ AI 기반 공익광고·글로벌 통합 마케팅으로 2관왕",
+          "locator": "p001",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p002",
+          "text": "- CJ 메조미디어, 구글 광고 캠페인부터 메타, 네이버, 카카오 등 파트너사 수상까지 9개 상 수상",
+          "locator": "p002",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p003",
+          "text": "- DXE, ‘대한민국 디지털광고대상’ 통합 퍼포먼스 부문 우수상… 6년 연속 수상 행진",
+          "locator": "p003",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p004",
+          "text": "CJ ENM(대표이사 윤상현)이 디지털 마케팅 기업 CJ 메조미디어, 디지털 광고대행사 DXE(디엑스이)와 함께 올해 국내외 주요 광고 시상식과 파트너 어워즈에서 총 12개의 상을 수상하며 ‘종합 미디어 솔루션 파트너’로서의 경쟁력을 입증했다.",
+          "locator": "p004",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p005",
+          "text": "이번 성과는 광고 기획과 AI 크리에이티브 제작, 국내외 주요 플랫폼 미디어 전략 및 운영, 데이터 기반 퍼포먼스 최적화까지 광고 밸류체인 전 영역에서 3사의 전문성과 실행 역량이 고르게 인정받았다는 점에서 의미가 크다.",
+          "locator": "p005",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p006",
+          "text": "CJ ENM은 지난 11월 말 한국광고PR실학회가 주최한 ‘DA&E 콘텐츠 어워드(Digital AI & Experience Contents Award)’에서 정부 지자체 공공 부문 2관왕에 올랐다. 올해 100여 편의 작품이 출품된 이번 어워드에서 CJ ENM은 보건복지부·한국건강증진개발원의 음주폐해예방 공익광고 <흑기사의 은퇴>로 금상을 받았다. 광고 영상 전체를 AI로 제작하고 소재를 다변화해 방송·OTT·디지털·옥외광고(OOH)를 아우르는 통합 캠페인을 원스톱으로 전개했다.",
+          "locator": "p006",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p007",
+          "text": "동상을 받은 해양수산부·한국수산회의 <Dive into K-Seafood>는 K팝의 글로벌 영향력을 한국 수산물 홍보에 접목한 캠페인이다. CJ ENM은 그룹 제로베이스원(ZEROBASEONE)과 버추얼 스테이지를 활용한 광고 기획·제작, 방송·디지털·DOOH 등 국내외 미디어 플래닝 및 집행까지 캠페인 전반을 수행했다. 전 세계 121개 국가 및 지역에 송출된 콘텐츠는 누적 조회수 약 3,000만 회를 기록했다.",
+          "locator": "p007",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p008",
+          "text": "CJ 메조미디어는 광고 캠페인으로 3개, 주요 광고 플랫폼의 우수 파트너사로서 6개의 상을 받으며 디지털 광고 시장에서의 입지를 더욱 공고히 했다. ‘2026 Google Ads Impact Awards(구글 애즈 임팩트 어워즈)’에서는 AI 기반 광고 솔루션을 활용해 광고주의 해외 시장 개척과 성장을 지원한 사례로 ‘글로벌 성장’ 부문 대행사 트랙 수상자로 선정됐다. ‘2026 대한민국 공공PR대상’과 ‘DA&E 콘텐츠 어워드’에서도 각각 한국토지주택공사(LH) 청년주택 디지털 공공PR 캠페인과 백년화편의 <명절엔 떡이 답이다> AI 광고 콘텐츠로 우수상과 동상을 받았다.",
+          "locator": "p008",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p009",
+          "text": "주요 광고 플랫폼과의 협업에서도 미디어 운영 전문성을 발휘했다. 광고 운영 효율 개선과 신규 광고 상품 활성화에 기여한 공로로 ‘메타 에이전시 퍼스트 어워즈 2026(Meta Agency First Awards 2026)’에서 2관왕에 오르며 3년 연속 수상했다. ‘크리테오 에이전시 어워즈 2026(Criteo Agency Awards 2026)’에서 4년 연속, ‘2026 카카오 파트너스 커넥트(2026 Kakao Partners Connect)’와 ‘2026 네이버 파트너 어워즈(2026 NAVER Partner Awards)’에서도 각각 2년 연속 수상 기록을 이어갔다. 타불라가 주최한 ‘2026 리얼라이즈: 록스타 어워즈(2026 realize: Rockstar Awards)’에서도 상을 받았다.",
+          "locator": "p009",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p010",
+          "text": "DXE는 한국디지털광고협회가 주관한 ‘2026 대한민국 디지털광고대상(KODAF)’에서 브랜드웍스코리아의 광고 캠페인으로 통합 퍼포먼스 부문 우수상을 받았다. 락포트, 브룩스브라더스 등 7개 브랜드의 광고·판매 데이터를 통합 분석해 매체별 예산 배분과 운영 전략을 최적화한 사례다. DXE는 이번 수상으로 한국디지털광고협회 주관 시상식에서 6년 연속 수상 행진을 이어갔다.",
+          "locator": "p010",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        },
+        {
+          "id": "mi-9515a0555aed132af1-p011",
+          "text": "CJ ENM 관계자는 “급변하는 광고시장 환경에 발맞춰 3사의 전문 역량에 AI 등 새로운 기술을 접목하며 광고사업 혁신을 추진해 온 노력이 값진 성과로 이어져 뜻깊다”며 “앞으로도 3사 간 시너지를 극대화하고 차별화된 광고사업 경쟁력을 강화해 광고주의 비즈니스 성장을 견인하는 핵심 파트너로서의 입지를 더욱 공고히 할 것”이라고 밝혔다.",
+          "locator": "p011",
+          "url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/"
+        }
+      ],
+      "content_hash": "edcd9618b9d192f0ea9198310bf9dbfa599a1e432390144688dba499cba9582c",
+      "market_scope": "domestic_media",
+      "image_alt": "",
+      "image_source_url": "https://www.cjenm.com/ko/news/cj-enm-국내외-광고-시상식서-12개-상-수상-종합-미디어-솔루션-경쟁력-입증/",
+      "image_attribution": "CJ ENM 공식 자료",
+      "image_kind": "article_image",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
+      "source_updated_at": "2026-12-28",
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
+    },
     {
       "id": "mi-d9df2e485ef5160c88",
       "source_id": "cjenm_products",
@@ -262,9 +356,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/tvn-20년의-성취를-새로운-출발선으로-2027년-또-한-번-즐거움의-경계를-넘다-콘텐츠-트렌드-이끌-2027-tvn-드라마예능-라인업-대공개/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "source_updated_at": "2026-12-24",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
     },
     {
       "id": "mi-20128f77586ddca91b",
@@ -356,9 +450,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-jennifer-prince-its-first-head-of-commercial-partnerships/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
     },
     {
       "id": "mi-cbfea7ebfa09c572cc",
@@ -444,14 +538,14 @@
       "title": "CJ ENM, ‘아시아 아카데미 크리에이티브 어워즈’서 수상 쾌거… 글로벌 IP 파워하우스 입증",
       "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/",
       "published_at": "2026-12-04",
-      "collected_at": "2026-12-04T11:57:07+00:00",
+      "collected_at": "2026-12-29T05:12:48+00:00",
       "country": "KR",
       "period": "",
       "source_name": "CJ ENM 공식 뉴스",
       "source_type": "official_media_announcement",
       "excerpt": "- 아시아·태평양 대표 콘텐츠 시상식 ‘AACA’서 <취사병 전설이 되다> ‘베스트 코미디’ 부문 수상\n- 지난달 ‘아시안 텔레비전 어워즈(ATA)’ 수상에 이은 연이은 쾌거… 글로벌 제작 경쟁력 재확인\nCJ ENM(대표이사 윤상현)은 지난 3일(현지시간) 싱가포르에서 열린 아시아 아카데미 크리에이티브 어워즈(AACA, Asian Academy Creative Awards)에서 티빙 오리지널 <취사병 전설이 되다>가 ‘베스트 코미디(Best Comedy)’ 부문 최종 그랜드 위너로 선정됐다고 밝혔다.\nAACA는 매년 아시아·태평양 지역의 우수 콘텐츠를 선정하는 대표적인 국제 콘텐츠 시상식이다. 한국을 비롯해 중국, 일본, 인도, 호주, 뉴질랜드, 홍콩, 싱가포르, 인도네시아, 베트남 등 17개 국가 및 지역에서 출품된 작품을 대상으로 심사를 ",
-      "body_text": "- 아시아·태평양 대표 콘텐츠 시상식 ‘AACA’서 <취사병 전설이 되다> ‘베스트 코미디’ 부문 수상\n- 지난달 ‘아시안 텔레비전 어워즈(ATA)’ 수상에 이은 연이은 쾌거… 글로벌 제작 경쟁력 재확인\nCJ ENM(대표이사 윤상현)은 지난 3일(현지시간) 싱가포르에서 열린 아시아 아카데미 크리에이티브 어워즈(AACA, Asian Academy Creative Awards)에서 티빙 오리지널 <취사병 전설이 되다>가 ‘베스트 코미디(Best Comedy)’ 부문 최종 그랜드 위너로 선정됐다고 밝혔다.\nAACA는 매년 아시아·태평양 지역의 우수 콘텐츠를 선정하는 대표적인 국제 콘텐츠 시상식이다. 한국을 비롯해 중국, 일본, 인도, 호주, 뉴질랜드, 홍콩, 싱가포르, 인도네시아, 베트남 등 17개 국가 및 지역에서 출품된 작품을 대상으로 심사를 진행하며, 국가별·부문별 내셔널 위너를 선정한 뒤 국제 심사위원단의 최종 심사를 거쳐 그랜드 위너를 발표한다.\n스튜디오드래곤이 제작한 드라마 <취사병 전설이 되다>는 공개 이후 국내외에서 뜨거운 화제를 모으며 2026년 주목받는 K-드라마로 자리매김했다. 이 작품은 가혹한 현실에서 벗어나기 위해 입대를 선택한 청년 강성재(박지훈 분)가 군 생활 중 정체불명의 가상 ‘퀘스트’ 창을 마주하면서 벌어지는 이야기를 그린다. 취사병으로서 주어진 미션을 하나씩 수행해 나가는 과정에서 군부대 내부에 감춰진 비밀들이 수면 위로 드러나며 극의 몰입도와 흥미를 한층 끌어올린다.\n<취사병 전설이 되다> 스튜디오드래곤 김태훈 CP는 “군대라는 특별한 공간에서 요리라는 보편적인 소재를 통해 한 사람의 성장과 도전, 그리고 사람과 사람 사이의 따뜻한 이야기를 전하고자 했다”며 “앞으로도 국경과 언어를 넘어 더 많은 시청자들의 공감을 얻을 수 있는 새로운 이야기를 만들어 나가겠다”고 전했다.\nCJ ENM 관계자는 “이번 수상은 CJ ENM이 선보여 온 다채로운 콘텐츠와 새로운 시도들이 국제 무대에서도 의미 있는 평가를 받고 있다는 점에서 뜻깊다”며 “앞으로도 국내외 크리에이터 및 파트너들과 협력을 확대하고, 더 많은 글로벌 시청자와 만날 수 있는 콘텐츠를 만들어 나가겠다”고 전했다.\n한편 지난 11월 <폭군의 셰프>와 <친애하는 X>는 아시아·태평양 지역 방송 콘텐츠를 대상으로 하는 국제 시상식 ATA(Asian Television Awards)에서 각각 ‘베스트 드라마 시리즈(Best Drama Series)’와 ‘베스트 드라마 시리즈(OTT)(Best Drama Series (OTT))’ 부문 최종 수상작으로 선정되는 성과를 거뒀다.",
-      "image_url": "https://web2-cf-image.cjenm.com/public/share/metamng/boards/kr/newsthelegendofkitchensoldierko.jpg?v=1796356975",
+      "body_text": "- 아시아·태평양 대표 콘텐츠 시상식 ‘AACA’서 <취사병 전설이 되다> ‘베스트 코미디’ 부문 수상\n- 지난달 ‘아시안 텔레비전 어워즈(ATA)’ 수상에 이은 연이은 쾌거… 글로벌 제작 경쟁력 재확인\nCJ ENM(대표이사 윤상현)은 지난 3일(현지시간) 싱가포르에서 열린 아시아 아카데미 크리에이티브 어워즈(AACA, Asian Academy Creative Awards)에서 티빙 오리지널 <취사병 전설이 되다>가 ‘베스트 코미디(Best Comedy)’ 부문 최종 그랜드 위너로 선정됐다고 밝혔다.\nAACA는 매년 아시아·태평양 지역의 우수 콘텐츠를 선정하는 대표적인 국제 콘텐츠 시상식이다. 한국을 비롯해 중국, 일본, 인도, 호주, 뉴질랜드, 홍콩, 싱가포르, 인도네시아, 베트남 등 17개 국가 및 지역에서 출품된 작품을 대상으로 심사를 진행하며, 국가별·부문별 내셔널 위너를 선정한 뒤 국제 심사위원단의 최종 심사를 거쳐 그랜드 위너를 발표한다.\n스튜디오드래곤이 제작한 드라마 <취사병 전설이 되다>는 공개 이후 국내외에서 뜨거운 화제를 모으며 2026년 주목받는 K-드라마로 자리매김했다. 이 작품은 가혹한 현실에서 벗어나기 위해 입대를 선택한 청년 강성재(박지훈 분)가 군 생활 중 정체불명의 가상 ‘퀘스트’ 창을 마주하면서 벌어지는 이야기를 그린다. 취사병으로서 주어진 미션을 하나씩 수행해 나가는 과정에서 군부대 내부에 감춰진 비밀들이 수면 위로 드러나며 극의 몰입도와 흥미를 한층 끌어올린다.\n<취사병 전설이 되다> 스튜디오드래곤 김태훈 CP는 “군대라는 특별한 공간에서 요리라는 보편적인 소재를 통해 한 사람의 성장과 도전, 그리고 사람과 사람 사이의 따뜻한 이야기를 전하고자 했다”며 “앞으로도 국경과 언어를 넘어 더 많은 시청자들의 공감을 얻을 수 있는 새로운 이야기를 만들어 나가겠다”고 전했다.\nCJ ENM 관계자는 “이번 수상은 CJ ENM이 선보여 온 다채로운 콘텐츠와 새로운 시도들이 국제 무대에서도 의미 있는 평가를 받고 있다는 점에서 뜻깊다”며 “앞으로도 국내외 크리에이터 및 파트너들과 협력을 확대하고, 더 많은 글로벌 시청자와 만날 수 있는 콘텐츠를 만들어 나가겠다”고 전했다.\n한편 지난 11월 <친애하는 X>는 아시아·태평양 지역 방송 콘텐츠를 대상으로 하는 국제 시상식 ATA(Asian Television Awards)에서 '베스트 드라마 시리즈(OTT)(Best Drama Series (OTT))' 부문 최종 수상작으로 선정되는 성과를 거뒀다.",
+      "image_url": "https://web2-cf-image.cjenm.com/public/share/metamng/boards/kr/newsthelegendofkitchensoldierko.jpg?v=1798509644",
       "evidence": [
         {
           "id": "mi-8141fdbdf2b32e3c04-p001",
@@ -497,20 +591,78 @@
         },
         {
           "id": "mi-8141fdbdf2b32e3c04-p008",
-          "text": "한편 지난 11월 <폭군의 셰프>와 <친애하는 X>는 아시아·태평양 지역 방송 콘텐츠를 대상으로 하는 국제 시상식 ATA(Asian Television Awards)에서 각각 ‘베스트 드라마 시리즈(Best Drama Series)’와 ‘베스트 드라마 시리즈(OTT)(Best Drama Series (OTT))’ 부문 최종 수상작으로 선정되는 성과를 거뒀다.",
+          "text": "한편 지난 11월 <친애하는 X>는 아시아·태평양 지역 방송 콘텐츠를 대상으로 하는 국제 시상식 ATA(Asian Television Awards)에서 '베스트 드라마 시리즈(OTT)(Best Drama Series (OTT))' 부문 최종 수상작으로 선정되는 성과를 거뒀다.",
           "locator": "p008",
           "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
         }
       ],
-      "content_hash": "96020f0a226bc56b941c27f9f9afc154862e5b7c5ae1904b51543f2236e04217",
+      "content_hash": "d8fb57a000faf445c6f4f6c67f3b317ccdc6abf045d801ba76d3152993eff3ce",
       "market_scope": "domestic_media",
       "image_alt": "",
       "image_source_url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "source_updated_at": "2026-12-04",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
+      "versions": [
+        {
+          "content_hash": "96020f0a226bc56b941c27f9f9afc154862e5b7c5ae1904b51543f2236e04217",
+          "title": "CJ ENM, ‘아시아 아카데미 크리에이티브 어워즈’서 수상 쾌거… 글로벌 IP 파워하우스 입증",
+          "published_at": "2026-12-04",
+          "collected_at": "2026-12-04T11:57:07+00:00",
+          "evidence": [
+            {
+              "id": "mi-8141fdbdf2b32e3c04-p001",
+              "text": "- 아시아·태평양 대표 콘텐츠 시상식 ‘AACA’서 <취사병 전설이 되다> ‘베스트 코미디’ 부문 수상",
+              "locator": "p001",
+              "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
+            },
+            {
+              "id": "mi-8141fdbdf2b32e3c04-p002",
+              "text": "- 지난달 ‘아시안 텔레비전 어워즈(ATA)’ 수상에 이은 연이은 쾌거… 글로벌 제작 경쟁력 재확인",
+              "locator": "p002",
+              "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
+            },
+            {
+              "id": "mi-8141fdbdf2b32e3c04-p003",
+              "text": "CJ ENM(대표이사 윤상현)은 지난 3일(현지시간) 싱가포르에서 열린 아시아 아카데미 크리에이티브 어워즈(AACA, Asian Academy Creative Awards)에서 티빙 오리지널 <취사병 전설이 되다>가 ‘베스트 코미디(Best Comedy)’ 부문 최종 그랜드 위너로 선정됐다고 밝혔다.",
+              "locator": "p003",
+              "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
+            },
+            {
+              "id": "mi-8141fdbdf2b32e3c04-p004",
+              "text": "AACA는 매년 아시아·태평양 지역의 우수 콘텐츠를 선정하는 대표적인 국제 콘텐츠 시상식이다. 한국을 비롯해 중국, 일본, 인도, 호주, 뉴질랜드, 홍콩, 싱가포르, 인도네시아, 베트남 등 17개 국가 및 지역에서 출품된 작품을 대상으로 심사를 진행하며, 국가별·부문별 내셔널 위너를 선정한 뒤 국제 심사위원단의 최종 심사를 거쳐 그랜드 위너를 발표한다.",
+              "locator": "p004",
+              "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
+            },
+            {
+              "id": "mi-8141fdbdf2b32e3c04-p005",
+              "text": "스튜디오드래곤이 제작한 드라마 <취사병 전설이 되다>는 공개 이후 국내외에서 뜨거운 화제를 모으며 2026년 주목받는 K-드라마로 자리매김했다. 이 작품은 가혹한 현실에서 벗어나기 위해 입대를 선택한 청년 강성재(박지훈 분)가 군 생활 중 정체불명의 가상 ‘퀘스트’ 창을 마주하면서 벌어지는 이야기를 그린다. 취사병으로서 주어진 미션을 하나씩 수행해 나가는 과정에서 군부대 내부에 감춰진 비밀들이 수면 위로 드러나며 극의 몰입도와 흥미를 한층 끌어올린다.",
+              "locator": "p005",
+              "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
+            },
+            {
+              "id": "mi-8141fdbdf2b32e3c04-p006",
+              "text": "<취사병 전설이 되다> 스튜디오드래곤 김태훈 CP는 “군대라는 특별한 공간에서 요리라는 보편적인 소재를 통해 한 사람의 성장과 도전, 그리고 사람과 사람 사이의 따뜻한 이야기를 전하고자 했다”며 “앞으로도 국경과 언어를 넘어 더 많은 시청자들의 공감을 얻을 수 있는 새로운 이야기를 만들어 나가겠다”고 전했다.",
+              "locator": "p006",
+              "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
+            },
+            {
+              "id": "mi-8141fdbdf2b32e3c04-p007",
+              "text": "CJ ENM 관계자는 “이번 수상은 CJ ENM이 선보여 온 다채로운 콘텐츠와 새로운 시도들이 국제 무대에서도 의미 있는 평가를 받고 있다는 점에서 뜻깊다”며 “앞으로도 국내외 크리에이터 및 파트너들과 협력을 확대하고, 더 많은 글로벌 시청자와 만날 수 있는 콘텐츠를 만들어 나가겠다”고 전했다.",
+              "locator": "p007",
+              "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
+            },
+            {
+              "id": "mi-8141fdbdf2b32e3c04-p008",
+              "text": "한편 지난 11월 <폭군의 셰프>와 <친애하는 X>는 아시아·태평양 지역 방송 콘텐츠를 대상으로 하는 국제 시상식 ATA(Asian Television Awards)에서 각각 ‘베스트 드라마 시리즈(Best Drama Series)’와 ‘베스트 드라마 시리즈(OTT)(Best Drama Series (OTT))’ 부문 최종 수상작으로 선정되는 성과를 거뒀다.",
+              "locator": "p008",
+              "url": "https://www.cjenm.com/ko/news/cj-enm-아시아-아카데미-크리에이티브-어워즈서-수상-쾌거-글로벌-ip-파워하우스-입증/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "mi-495a3557c5d04177e0",
@@ -572,9 +724,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/super-bowl-lxi-media-day/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "ESPN과 Disney, 슈퍼볼 LXI 미디어 데이 개최",
         "summary": "ESPN과 Disney가 뉴욕에서 슈퍼볼 LXI의 ESPN 첫 중계 준비 과정을 소개하는 미디어 데이를 열었다. Disney와 ESPN 경영진, NFL 커미셔너가 참석해 회사 간 협업과 중계 방향을 설명했다.",
@@ -680,9 +832,9 @@
       "image_source_url": "https://www.cjenm.com/ko/news/cj-enm日-tbs-공동-제작-무한루프-중남미-대표-미디어-기업-텔레비사유니비전과-첫-해외-리메이크-계약/",
       "image_attribution": "CJ ENM 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "source_updated_at": "2026-12-01",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
     },
     {
       "id": "mi-e136786ca78b28697b",
@@ -856,9 +1008,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/espn-super-bowl-imax/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "ESPN·Disney·NFL·IMAX, 사상 최초로 슈퍼볼을 IMAX 극장에서 상영",
         "summary": "ESPN, The Walt Disney Company, NFL, IMAX가 슈퍼볼을 처음으로 IMAX 극장에서 선보이는 파트너십을 체결했다. 일일 이벤트에서는 ESPN의 Super Bowl LXI 중계와 하프타임 쇼, 경기 전후 프로그램이 상영된다.",
@@ -1134,9 +1286,9 @@
       "image_source_url": "https://thewaltdisneycompany.com/news/zach-king-original-content-partnership/",
       "image_attribution": "디즈니 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "image_fetched_from": "https://thewaltdisneycompany.com/feed/",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "Zach King, The Walt Disney Company와 오리지널 콘텐츠 파트너십 체결",
         "summary": "Zach King은 Disney가 독점 배포하는 10편의 오리지널 Illusion Shorts를 제작한다. 협업에는 Disney+용 콘텐츠, 소셜 플랫폼의 비하인드 영상, Cardboard Wars의 Disney+ 공개가 포함된다.",
@@ -2177,7 +2329,7 @@
         }
       ],
       "content_hash": "f38fda16db5561ae1fec80ef2e28415b18bd6a654b26e6868dadfe57def36c13",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "Amazon, 역대 최고 영업이익률과 AWS 성장 발표",
         "summary": "Amazon은 영업이익 $28.1 billion과 영업이익률 13.9%를 기록했으며, 이는 역대 최고 영업이익률이라고 밝혔다. 또한 Amazon Ads Agent와 미국 내 광고주를 위한 Full-Funnel Campaigns를 출시했다.",
@@ -3409,9 +3561,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/10/19/skb-fall-new-programs-2026/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
     },
     {
       "id": "mi-525e4bb84089078f44",
@@ -4288,9 +4440,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/09/10/btv-plus-max-2026-kbo-postseason-ticket-event/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
     },
     {
       "id": "mi-255f40182398aa5f25",
@@ -4359,9 +4511,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/08/20/b-tv-womens-film-festival/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "image_fetched_from": "https://blog.bworld.co.kr/category/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/feed/",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
     },
     {
       "id": "mi-80a30a5f266d73b1a5",
@@ -5114,7 +5266,7 @@
         }
       ],
       "content_hash": "c2b345f02d73b7330cc03ae0d0a4a354a1091ce21eb936974e40a8821caffcf3",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "아마존 2분기 실적: 프라임 비디오 신작·NBA 시청 성과",
         "summary": "아마존은 회사 전체의 분기 실적과 함께 프라임 비디오의 미디어 성과를 발표했다. 신작 Off Campus의 초기 시청 반응과 NBA 중계 시청 성과를 소개했다.",
@@ -5292,9 +5444,9 @@
       "image_source_url": "https://blog.bworld.co.kr/2026/07/01/btv-plus-max-all-in-one-ott-subscription/",
       "image_attribution": "SK브로드밴드 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "source_updated_at": "2026-07-01",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
     },
     {
       "id": "mi-e0f0c296689441b0ae",
@@ -5398,9 +5550,9 @@
       "image_source_url": "https://news.lguplus.com/22099",
       "image_attribution": "LG유플러스 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "source_updated_at": "2026-06-19",
-      "last_checked_at": "2026-12-28T03:48:37+00:00"
+      "last_checked_at": "2026-12-29T05:12:48+00:00"
     },
     {
       "id": "mi-660f6ebda3c280ab1b",
@@ -5947,7 +6099,7 @@
         }
       ],
       "content_hash": "10f11121079894d5e410635c297e2bd2fe9c2be36687347a7420dfee8c012654",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "아마존 1분기 실적: 넷플릭스 광고 타기팅·NBA 중계",
         "summary": "아마존은 회사 전체의 분기 실적을 발표하며 넷플릭스 광고 구매에 Amazon Audiences를 추가했다고 설명했다. 프라임 비디오의 NBA 플레이인 토너먼트 중계 시청 성과도 함께 소개했다.",
@@ -6360,7 +6512,7 @@
         }
       ],
       "content_hash": "4825da0b4b4b5cddabe6f859cf349400c3e17c6e26260ba335c2060c0cfb356f",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "published_at_source": "official_feed",
       "localization": {
         "title": "Amazon 2025년 주주 서한",
@@ -6463,7 +6615,7 @@
       ],
       "content_hash": "05ac069470d7041d12fa2cd31a7bf06eb3632ffdfb0be9b462915040cb192920",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "versions": [
         {
           "content_hash": "504d2b339cc29a608621f06a549fb39d53e851375fe0edcbe39bce7a1d79c630",
@@ -6550,7 +6702,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-Declines-to-Raise-Offer-for-Warner-Bros-/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "Netflix, Warner Bros. 인수 제안 증액 거부",
         "summary": "Netflix가 Warner Bros.에 대한 제안 금액을 인상하지 않기로 결정했다. Warner Bros. Discovery 이사회가 Paramount Skydance의 최신 제안을 기존 Netflix 합병 계약상 ‘Superior Proposal’로 판단했다는 통지를 받은 데 따른 발표다.",
@@ -6790,7 +6942,7 @@
       ],
       "content_hash": "4a2b8c2217143371b92bc9097abe1eb31059fed756ba2f1ae36438389bc84fc3",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "versions": [
         {
           "content_hash": "8e3908e1efc308b6d1611c3112c14fe94bf0baaad0daad49fac8440701a5157d",
@@ -7015,7 +7167,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/WBD-Files-Definitive-Proxy-Statement-and-Schedules-Special-Meeting-for-March-20-2026-to-Approve-the-WBD-Netflix-Transaction/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "WBD, Netflix 거래 최종 위임장 제출 및 2026년 3월 20일 특별 주주총회 예정",
         "summary": "Warner Bros. Discovery가 Netflix와의 거래 승인을 위한 최종 위임장 설명서를 제출하고 2026년 3월 20일 특별 주주총회를 예정했다. Netflix와 WBD는 미국 DOJ, 주 법무장관, 유럽연합 집행위원회, 영국 CMA 등 경쟁 당국과 규제 절차를 진행 중이라고 밝혔다.",
@@ -7614,7 +7766,7 @@
       ],
       "content_hash": "317445884687100e21d6e4df531c49a79ce80af82bbd250ddf35e1c36f7091f9",
       "published_at_source": "official_feed",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "versions": [
         {
           "content_hash": "5f3f1574ff6ed065c706ddfa634a9ac58e20dfd11ddd04306765dc007e72d50e",
@@ -7785,7 +7937,7 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-and-Warner-Bros--Discovery-Amend-Agreement-to-All-Cash-Transaction/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "Netflix와 Warner Bros. Discovery, 거래를 전액 현금 방식으로 변경",
         "summary": "Netflix와 Warner Bros. Discovery가 Netflix의 Warner Bros. 인수에 관한 최종 계약을 전액 현금 거래로 수정했다. 변경된 계약은 거래 구조를 단순화하고 WBD 주주에게 가치의 확실성을 높이며 주주 투표 절차를 앞당긴다.",
@@ -7908,8 +8060,8 @@
       "image_source_url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-Supports-Warner-Bros--Discovery-Boards-Commitment-to-Merger-Agreement/default.aspx",
       "image_attribution": "넷플릭스 공식 자료",
       "image_kind": "company_logo",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "Netflix, Warner Bros. Discovery 이사회의 합병 계약 지지 표명",
         "summary": "Netflix가 Warner Bros. Discovery 이사회의 Netflix 계약 승인 권고를 지지한다고 밝혔다. 양사는 거래와 관련해 SEC 제출 서류와 WBD 주주 대상 위임장·투자설명서 절차를 진행할 예정이다.",
@@ -9588,9 +9740,9 @@
       "image_source_url": "https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video",
       "image_attribution": "아마존 공식 자료",
       "image_kind": "article_image",
-      "image_recorded_at": "2026-12-28T03:48:37+00:00",
+      "image_recorded_at": "2026-12-29T05:12:48+00:00",
       "source_updated_at": "2026-10-14",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "versions": [
         {
           "content_hash": "baa38c6950155ed542f0ab2a1c12a07707f1c370fa5bb38ae89fba1ea8c1d38c",
@@ -10787,7 +10939,7 @@
       ],
       "content_hash": "4b8f634f3a8f84ff59b6e503774fbc2c3237ebd7ad5e0d3dd710bfb98476c22e",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "디즈니 주주서한, 스트리밍 참여도와 Experiences 방문객 증가 강조",
         "summary": "디즈니는 회계연도 2026년 4분기에 전 세계 Experiences 방문객이 4% 늘고 스트리밍 플랫폼과 ESPN 네트워크 참여도가 증가했다고 밝혔다. 회사는 어려운 거시경제 환경에서도 이러한 흐름이 매출 성장과 사업 목표를 뒷받침한다고 설명했다.",
@@ -11021,7 +11173,7 @@
       ],
       "content_hash": "862037af3c5b663c00c917c2f9663eb92af4fe4cc3a19df52306bc28ee8d7064",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "디즈니 회계연도 2026년 4분기 재무조정표",
         "summary": "이 문서는 GAAP 기준 재무지표와 대응하는 비GAAP 재무지표의 조정 내용을 제시한다. 조정 대상에는 조정 EPS, 총 부문 영업이익, 잉여현금흐름, Entertainment SVOD 영업이익 및 영업이익률 등이 포함된다.",
@@ -11201,7 +11353,7 @@
       ],
       "content_hash": "986ff62a20903e8a961b8fef318249bc8fd0fc111aad679240649467d79b7f46",
       "published_at_source": "pdf_publication_unconfirmed",
-      "last_checked_at": "2026-12-28T03:48:37+00:00",
+      "last_checked_at": "2026-12-29T05:12:48+00:00",
       "localization": {
         "title": "디즈니 회계연도 2026년 4분기 재편 부문 재무정보",
         "summary": "디즈니가 미국 증권거래위원회에 제출한 Form 8-K 문서로, 재편된 부문별 재무정보와 사업별 수익·비용 항목을 설명한다. Entertainment 수익에는 극장 배급, 상품 라이선싱, 음악·공연·출판물 등 기타 수익이 포함된다.",
