@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-29T00:54:05+00:00",
+  "collected_at": "2026-12-29T04:35:25+00:00",
   "sources": {
     "kobis": {
-      "last_success_at": "2026-12-28T02:43:01+00:00",
+      "last_success_at": "2026-12-29T04:35:39+00:00",
       "state": "ok",
       "count": 10,
-      "collected_at": "2026-12-28T02:43:01+00:00",
-      "reference_date": "2026-12-27",
-      "reference_period": "2026-12-27",
+      "collected_at": "2026-12-29T04:35:39+00:00",
+      "reference_date": "2026-12-28",
+      "reference_period": "2026-12-28",
       "error": "",
       "received_count": 10,
       "valid_count": 10,
       "retained_count": 530
     },
     "netflix": {
-      "last_success_at": "2026-12-28T02:43:31+00:00",
+      "last_success_at": "2026-12-29T04:36:09+00:00",
       "state": "ok",
       "count": 20,
-      "collected_at": "2026-12-28T02:43:31+00:00",
+      "collected_at": "2026-12-29T04:36:09+00:00",
       "reference_date": "2026-12-20",
       "reference_period": "2026-12-14/2026-12-20",
       "error": "",
@@ -29,13 +29,13 @@
       "retained_count": 160
     },
     "youtube": {
-      "last_success_at": "2026-12-28T02:44:06+00:00",
+      "last_success_at": "2026-12-29T04:36:49+00:00",
       "state": "partial",
-      "count": 49,
-      "collected_at": "2026-12-28T02:44:11+00:00",
-      "reference_date": "2026-12-28",
-      "reference_period": "2026-12-28",
-      "error": "선택 대상 500개 중 8개 통계 미수신",
+      "count": 45,
+      "collected_at": "2026-12-29T04:36:54+00:00",
+      "reference_date": "2026-12-29",
+      "reference_period": "2026-12-29",
+      "error": "선택 대상 500개 중 11개 통계 미수신",
       "popular_list_state": "ok",
       "popular_successful_lists": [
         "all",
@@ -44,37 +44,40 @@
       ],
       "popular_candidate_count": 35,
       "popular_snapshots": {
-        "all": "2026-12-28T02:43:35+00:00",
-        "1": "2026-12-28T02:43:35+00:00",
-        "24": "2026-12-28T02:43:35+00:00"
+        "all": "2026-12-29T04:36:13+00:00",
+        "1": "2026-12-29T04:36:14+00:00",
+        "24": "2026-12-29T04:36:14+00:00"
       },
       "popular_failed_lists": [],
-      "popular_checked_at": "2026-12-28T02:43:35+00:00",
+      "popular_checked_at": "2026-12-29T04:36:14+00:00",
       "tracking_strategy": "current-popular/observed-impact/recent-upload",
-      "tracking_eligible_count": 2245,
+      "tracking_eligible_count": 2231,
       "tracking_selected_count": 500,
-      "tracking_omitted_count": 1745,
-      "observation_missing_count": 8,
-      "tracking_observed_count": 492,
-      "tracking_unobserved_count": 1753,
-      "retained_count": 813
+      "tracking_omitted_count": 1731,
+      "observation_missing_count": 11,
+      "tracking_observed_count": 489,
+      "tracking_unobserved_count": 1742,
+      "retained_count": 815
     },
     "news": {
       "state": "partial",
-      "count": 81,
-      "collected_at": "2026-12-29T00:54:15+00:00",
+      "count": 84,
+      "collected_at": "2026-12-29T04:35:37+00:00",
       "reference_date": "2026-12-29",
       "reference_period": "2026-12-23/2026-12-29",
-      "error": "원문 URL 미해석 81건: RSS의 발행일·매체·기사 제목 기준",
-      "rejected_count": 850,
+      "error": "원문 URL 미해석 84건: RSS의 발행일·매체·기사 제목 기준",
+      "rejected_count": 862,
       "missing_publication_date_count": 0,
-      "unresolved_original_count": 81,
-      "retained_count": 2135
+      "unresolved_original_count": 84,
+      "retained_count": 2145
     }
   },
-  "collection_scope": "news_only",
+  "collection_scope": "full",
   "updated_sources": [
-    "news"
+    "news",
+    "kobis",
+    "netflix",
+    "youtube"
   ],
   "overall_state": "partial"
 }
