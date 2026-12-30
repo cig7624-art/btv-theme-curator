@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-30T12:40:12+00:00",
+  "collected_at": "2026-12-30T23:28:13+00:00",
   "sources": {
     "kobis": {
       "last_success_at": "2026-12-30T03:17:25+00:00",
@@ -61,15 +61,15 @@
     },
     "news": {
       "state": "partial",
-      "count": 88,
-      "collected_at": "2026-12-30T12:40:21+00:00",
-      "reference_date": "2026-12-30",
-      "reference_period": "2026-12-24/2026-12-30",
-      "error": "원문 URL 미해석 88건: RSS의 발행일·매체·기사 제목 기준",
-      "rejected_count": 832,
+      "count": 90,
+      "collected_at": "2026-12-30T23:28:23+00:00",
+      "reference_date": "2026-12-31",
+      "reference_period": "2026-12-25/2026-12-31",
+      "error": "원문 URL 미해석 90건: RSS의 발행일·매체·기사 제목 기준",
+      "rejected_count": 726,
       "missing_publication_date_count": 0,
-      "unresolved_original_count": 88,
-      "retained_count": 2170
+      "unresolved_original_count": 90,
+      "retained_count": 2176
     }
   },
   "collection_scope": "news_only",
